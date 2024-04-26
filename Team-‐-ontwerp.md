@@ -16,15 +16,19 @@ Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens d
 
 
 Job stories:
-Als een gebruiker wil ik evenementen kunnen filteren op basis van locatie, zodat ik alleen evenementen in mijn stad of regio kan zien.
+1. Als een gebruiker wil ik evenementen kunnen filteren op basis van locatie, zodat ik alleen evenementen in mijn stad of regio kan zien.
 Deze Job Story richt zich op het bieden van een locatiefilter zodat gebruikers evenementen kunnen vinden die dicht bij huis plaatsvinden.
-Als een gebruiker wil ik evenementen kunnen filteren op datum, zodat ik alleen evenementen kan zien die op een bepaalde datum plaatsvinden.
+
+2. Als een gebruiker wil ik evenementen kunnen filteren op datum, zodat ik alleen evenementen kan zien die op een bepaalde datum plaatsvinden.
 Deze Job Story gaat over het aanbieden van een datumfilter waarmee gebruikers evenementen kunnen vinden die op een specifieke dag of binnen een bepaalde periode plaatsvinden.
-Als een gebruiker wil ik evenementen kunnen filteren op genre, zodat ik alleen evenementen kan zien die passen bij mijn interesses of voorkeuren.
+
+3. Als een gebruiker wil ik evenementen kunnen filteren op genre, zodat ik alleen evenementen kan zien die passen bij mijn interesses of voorkeuren.
 Deze Job Story richt zich op het aanbieden van een genre-filter waarmee gebruikers evenementen kunnen vinden die overeenkomen met hun favoriete muziekstijlen, kunstvormen, sporten, enzovoort.
-Als een gebruiker wil ik evenementen kunnen filteren op prijsklasse, zodat ik alleen evenementen kan zien die binnen mijn budget vallen.
+
+4. Als een gebruiker wil ik evenementen kunnen filteren op prijsklasse, zodat ik alleen evenementen kan zien die binnen mijn budget vallen.
 Deze Job Story gaat over het bieden van een prijsfilter waarmee gebruikers evenementen kunnen vinden die betaalbaar zijn voor hen.
-Als een gebruiker wil ik evenementen kunnen sorteren op populariteit of beoordeling, zodat ik de meest gewilde evenementen bovenaan kan zien.
+
+5. Als een gebruiker wil ik evenementen kunnen sorteren op populariteit of beoordeling, zodat ik de meest gewilde evenementen bovenaan kan zien.
 Deze Job Story richt zich op het bieden van sorteeropties waarmee gebruikers evenementen kunnen ordenen op basis van populariteit, recensies of andere relevante criteria.
 
 
