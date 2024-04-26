@@ -1,0 +1,28 @@
+# Beschrijving van mogelijke concepten
+Beschrijf (tenminste drie) verschillende ideeën en concepten voor een matching applicatie die jullie kunnen bouwen.
+
+Je kunt hierbij gebruik maken van de volgende CMD methods:
+
+* https://cmdmethods.nl/cards/stepping-stones/concept
+* https://cmdmethods.nl/cards/workshop/ideation
+
+
+Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens dit project kunnen gebruiken. Aan de hand van de API's die we zijn tegengekomen hebben we verschillende ideeën gegenereerd.
+
+1. **Vakantiebestemmingen**: Ons eerste idee was om een website te maken voor mensen die een vakantiebestemming zoekt. Denk hierbij aan het opzoek zijn naar een locatie, hotel, reis er naartoe, weersvoorspellingen, afstand enz.
+2. **Concerten zoeker**: Welk idee ons ook gaaf lijkt is een website welke gebasseerd is op een user matchen met een concert. Denk hierbij aan  matchen op artiest, muziekgenre, afstand, prijs, grootte enz.
+3. ** **:
+
+
+
+
+
+opdracht hieronder:
+Denk na over de matching site die je wilt gaan bouwen en uit welke afzonderlijke onderdelen deze kan bestaan.
+
+Denk na over een concept voor de matching site. Wie ga je matchen met wie of wat? Kun je een creatieve manier bedenken, om matches tot stand te brengen? Brainstorm over een aantal mogelijkheden. Door welke bestaande concepten kun je je laten inspireren? Documenteer je onderzoek op je wiki en kies vervolgens een concept uit om verder uit te werken.
+Denk na over je doelgroep. Wat zijn dit voor mensen, wat vinden ze leuk en wat voor functionaliteit verwachten ze? Wat zijn hun wensen en uitdagingen? Misschien kun je een aantal mensen interviewen of online informatie vinden over deze groep. Documenteer je onderzoek wederom op de wiki.
+Beschrijf op je wiki een aantal (ongeveer 5) [Job Stories](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) op om ideeën te genereren over de functionaliteit die nodig is op je matching site. Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken.
+Werk de gekozen job story op je wiki verder uit door hier een [requirements list](https://cmdmethods.nl/cards/stepping-stones/requirements-list) voor op te stellen.
+Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/stepping-stones/design-specification) om een idee te krijgen van het gebruikers interface.
+Leg al het bovenstaande vast op je wiki, zodat we je hier ook feedback op kunnen geven. Voor nu is het vooral belangrijk om meer duidelijkheid te krijgen over wat je de komende weken gaat maken.
