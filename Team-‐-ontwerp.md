@@ -11,11 +11,16 @@ Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens d
 
 1. **Vakantiebestemmingen**: Ons eerste idee was om een website te maken voor mensen die een vakantiebestemming zoekt. Denk hierbij aan het opzoek zijn naar een locatie, hotel, reis er naartoe, weersvoorspellingen, afstand enz.
 2. **Concerten zoeker**: Welk idee ons ook gaaf lijkt is een website welke gebasseerd is op een user matchen met een concert. Denk hierbij aan  matchen op artiest, muziekgenre, afstand, prijs, grootte enz.
-  * TicketMaster API: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/ 
+  * TicketMaster API: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
+  * Gebruiker matchen met bepaald concert. Gebruiker matchen met andere gebruiker -> concertmaatje zoeken, zodat ze samen naar het concert kunnen gaan (profiel).
+
 3. ** **:
 
 
-***
+
+
+
+
 
 # Onderbouwde keuze voor definitief concept
 Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
@@ -24,7 +29,7 @@ Concerten zoeker
 
 
 
-***
+
 
 
 # Beschrijving van de doelgroep
@@ -43,7 +48,9 @@ https://cmdmethods.nl/cards/field/focus-group
 Onderzoek naar vergelijkbare sites
 
 
-***
+
+
+
 
 # Onderzoek naar vergelijkbare sites
 
@@ -55,7 +62,11 @@ Je kunt hierbij gebruik maken van de volgende CMD methods:
 * https://cmdmethods.nl/cards/library/best-good-and-bad-practices
 * https://cmdmethods.nl/cards/library/competitive-analysis
 
-***
+
+
+
+
+
 Beschrijf de functionaliteit die jullie willen gaan realiseren in de vorm van meerdere job stories. Zie: https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27.
 
 
@@ -78,7 +89,7 @@ Deze Job Story richt zich op het bieden van sorteeropties waarmee gebruikers eve
 
 
 
-***
+
 
 # Wireframes en schermontwerpen
 Maak wireframes en schermontwerpen voor de verschillende pagina's in je interface. Het kan heel nuttig zijn om, voordat je gaat coderen, van de verschillende pagina's van je site een wireflow of flowchart te maken, zodat je een goed beeld krijgt hoe de gebruiker door je site heen navigeert en hoe de verschillende onderdelen van je site met elkaar samenhangen.
@@ -90,7 +101,7 @@ https://cmdmethods.nl/cards/stepping-stones/design-specification
 
 
 
-***
+
 
 
 # Stijlblad
