@@ -15,7 +15,7 @@ Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens d
 
 
 
-Job stories:
+## Job stories:
 1. Als een gebruiker wil ik evenementen kunnen filteren op basis van locatie, zodat ik alleen evenementen in mijn stad of regio kan zien.
 Deze Job Story richt zich op het bieden van een locatiefilter zodat gebruikers evenementen kunnen vinden die dicht bij huis plaatsvinden.
 
