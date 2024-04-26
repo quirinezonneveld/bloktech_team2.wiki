@@ -32,6 +32,7 @@ Deze Job Story gaat over het bieden van een prijsfilter waarmee gebruikers evene
 Deze Job Story richt zich op het bieden van sorteeropties waarmee gebruikers evenementen kunnen ordenen op basis van populariteit, recensies of andere relevante criteria.
 
 
+https://developer.ticketmaster.com/products-and-docs/apis/getting-started/ 
 
 
 opdracht hieronder:
