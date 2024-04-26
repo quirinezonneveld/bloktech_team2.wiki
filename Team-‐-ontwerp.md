@@ -16,7 +16,7 @@ Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens d
 
 
 
-***
+*
 
 ## Job stories:
 1. Als een gebruiker wil ik evenementen kunnen filteren op basis van locatie, zodat ik alleen evenementen in mijn stad of regio kan zien.
