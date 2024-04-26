@@ -11,14 +11,55 @@ Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens d
 
 1. **Vakantiebestemmingen**: Ons eerste idee was om een website te maken voor mensen die een vakantiebestemming zoekt. Denk hierbij aan het opzoek zijn naar een locatie, hotel, reis er naartoe, weersvoorspellingen, afstand enz.
 2. **Concerten zoeker**: Welk idee ons ook gaaf lijkt is een website welke gebasseerd is op een user matchen met een concert. Denk hierbij aan  matchen op artiest, muziekgenre, afstand, prijs, grootte enz.
-  > * TicketMaster API: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/ 
+  * TicketMaster API: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/ 
 3. ** **:
+
+
+***
+
+# Onderbouwde keuze voor definitief concept
+Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
+
+Concerten zoeker
 
 
 
 ***
 
-## Job stories:
+
+# Beschrijving van de doelgroep
+Beschrijf je doelgroep:
+
+* wat weten jullie over deze personen?
+* wat zijn hun wensen, doelen en uitdagingen?
+* is online meer informatie over onderzoek over deze doelgroep te vinden?
+* kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?
+
+Je kunt hierbij gebruik maken van de volgende CMD methods:
+
+https://cmdmethods.nl/cards/stepping-stones/empathy-map
+https://cmdmethods.nl/cards/field/interview
+https://cmdmethods.nl/cards/field/focus-group
+Onderzoek naar vergelijkbare sites
+
+
+***
+
+# Onderzoek naar vergelijkbare sites
+
+Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sites of wat lijkt daar juist te ontbreken? Wat kun je daaruit gebruiken om je eigen ontwerp te verbeteren?
+
+Je kunt hierbij gebruik maken van de volgende CMD methods:
+
+* https://cmdmethods.nl/cards/library/benchmark-creation
+* https://cmdmethods.nl/cards/library/best-good-and-bad-practices
+* https://cmdmethods.nl/cards/library/competitive-analysis
+
+***
+Beschrijf de functionaliteit die jullie willen gaan realiseren in de vorm van meerdere job stories. Zie: https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27.
+
+
+# Job stories:
 1. Als een gebruiker wil ik evenementen kunnen filteren op basis van locatie, zodat ik alleen evenementen in mijn stad of regio kan zien.
 Deze Job Story richt zich op het bieden van een locatiefilter zodat gebruikers evenementen kunnen vinden die dicht bij huis plaatsvinden.
 
@@ -36,39 +77,6 @@ Deze Job Story richt zich op het bieden van sorteeropties waarmee gebruikers eve
 
 
 
-***
-
-# Onderbouwde keuze voor definitief concept
-Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
-
-Concerten zoeker
-
-
-***
-
-# Beschrijving van de doelgroep
-Beschrijf je doelgroep:
-
-wat weten jullie over deze personen?
-wat zijn hun wensen, doelen en uitdagingen?
-is online meer informatie over onderzoek over deze doelgroep te vinden?
-kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?
-Je kunt hierbij gebruik maken van de volgende CMD methods:
-
-https://cmdmethods.nl/cards/stepping-stones/empathy-map
-https://cmdmethods.nl/cards/field/interview
-https://cmdmethods.nl/cards/field/focus-group
-Onderzoek naar vergelijkbare sites
-Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sites of wat lijkt daar juist te ontbreken? Wat kun je daaruit gebruiken om je eigen ontwerp te verbeteren?
-
-Je kunt hierbij gebruik maken van de volgende CMD methods:
-
-https://cmdmethods.nl/cards/library/benchmark-creation
-https://cmdmethods.nl/cards/library/best-good-and-bad-practices
-https://cmdmethods.nl/cards/library/competitive-analysis
-Job stories
-Beschrijf de functionaliteit die jullie willen gaan realiseren in de vorm van meerdere job stories. Zie: https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27.
-
 
 ***
 
@@ -81,13 +89,15 @@ https://cmdmethods.nl/cards/workshop/sketching
 https://cmdmethods.nl/cards/stepping-stones/design-specification
 
 
+
 ***
+
 
 # Stijlblad
 Leg hier gezamenlijke stijlelementen vast:
 
-gebruikte kleuren en lettertypes
-globale indeling van pagina's
-vormgeving van buttons en andere controls
-gezamenlijke iconen en navigatiestructuren
-etc.
+* gebruikte kleuren en lettertypes
+* globale indeling van pagina's
+* vormgeving van buttons en andere controls
+* gezamenlijke iconen en navigatiestructuren
+* etc.
