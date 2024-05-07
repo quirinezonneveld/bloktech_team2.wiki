@@ -29,8 +29,20 @@ Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
 
 Concerten zoeker
 
+* homepage
+* overzichtspagina
+* detailpagina
+* zoekpagina
+* inlog pagina
+* registratie pagina
+* Profiel pagina (opgeslagen, matches?)
+* 404 pagina
 
+* Zoek concertmaatjes
+* concerten opslaan
 
+vragen:
+* waarmee matchen?
 
 
 
