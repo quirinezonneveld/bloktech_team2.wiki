@@ -13,8 +13,10 @@ Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens d
 2. **Concerten zoeker**: Welk idee ons ook gaaf lijkt is een website welke gebasseerd is op een user matchen met een concert. Denk hierbij aan  matchen op artiest, muziekgenre, afstand, prijs, grootte enz.
   * TicketMaster API: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
   * Gebruiker matchen met bepaald concert. Gebruiker matchen met andere gebruiker -> concertmaatje zoeken, zodat ze samen naar het concert kunnen gaan (profiel).
+  * Zien waar je vrienden naartoe gaan enz.
 
-3. ** **:
+3. **Kledingshop**: Matchen op kledingstijl -> Pinterest achtig. Hierbij is het idee om je stijl te vinden en de kledingstukken die hierbij passen
+  * Mogelijke API: https://fakeapi.platzi.com/
 
 
 
