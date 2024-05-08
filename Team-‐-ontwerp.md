@@ -40,7 +40,7 @@ Nadat het definitieve concept vaststaat, is het tijd om onderzoek te doen naar d
   Zelf hebben wij enige ervaring met het bezoeken van concerten waardoor wij ons gemakkelijk kunnen verplaatsen in de doelgroep die we onderzoeken.
 * **wat zijn hun wensen, doelen en uitdagingen?**    
   Om ons dieper te verdiepen in de doelgroep hebben we besloten om de CMD Method 'Empathy Map' samen te stellen. De empathy map helpt ons te begrijpen wat er omgaat in het hoofd van de doelgroep, hoe ze zich voelen en wat ze doen met betrekking tot concerten en concertbezoek. Deze inzichten kunnen wij vervolgens gebruiken om de website beter af te stemmen op de behoeften en verwachtingen van de doelgroep. Zo hebben wij gekeken naar de say & do, hear, see, think & feel en de pains & gains van de doelgroep:  
-![Empathy Map](assets/empathy-map.png)
+![Empathy Map](https://github.com/quirinezonneveld/bloktech_team2/blob/main/assets/empathy-map.png)
 * **is online meer informatie over onderzoek over deze doelgroep te vinden?**  
 * **kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?**  
 
