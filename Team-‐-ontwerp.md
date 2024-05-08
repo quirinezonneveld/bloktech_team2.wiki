@@ -43,15 +43,16 @@ Nadat het definitieve concept vaststaat, is het tijd om onderzoek te doen naar d
 ![Empathy Map](assets/empathy-map.png)
 * **is online meer informatie over onderzoek over deze doelgroep te vinden?**  
 * **kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?**  
-  1. Vraag?  
+
+1. Vraag?  
      Antwoord  
-  2. Vraag?  
+1. Vraag?  
      Antwoord  
-  3. Vraag?  
+1. Vraag?  
      Antwoord  
-  4. Vraag?  
+1. Vraag?  
      Antwoord  
-  5. Vraag?  
+1. Vraag?  
      Antwoord  
 
 
