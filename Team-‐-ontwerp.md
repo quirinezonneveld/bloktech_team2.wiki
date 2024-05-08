@@ -25,17 +25,24 @@ Bij het creëren van deze concepten hebben we nagedacht over hoe we elk idee kun
 
 
 # Onderbouwde keuze voor definitief concept
-We hebben besloten om het concept van de concertmatch verder uit te werken en als definitieve keuze te selecteren. Als team hebben we voor de concertenzoeker gekozen vanwege verschillende redenen: het onderwerp sluit aan bij onze interesses, we hebben een geschikte API gevonden, dit concept biedt mogelijkheden voor zowel front-end als back-end ontwikkeling, we hadden veel ideeën voor dit concept en het was simpelweg het concept waar we allemaal het meest enthousiast over waren.
+We hebben besloten om het concept van de concertmatch verder uit te werken en als definitieve keuze te selecteren. 
+
+> Concertmatch: een platform om gebruikers te matchen met concerten op basis van hun voorkeuren.
+
+Als team hebben we voor de concertenzoeker gekozen vanwege verschillende redenen: het onderwerp sluit aan bij onze interesses, we hebben een geschikte API gevonden, dit concept biedt mogelijkheden voor zowel front-end als back-end ontwikkeling, we hadden veel ideeën voor dit concept en het was simpelweg het concept waar we allemaal het meest enthousiast over waren.
 
 
 
 # Beschrijving van de doelgroep
-Beschrijf je doelgroep:
+Nadat het definitieve concept vaststaat, is het tijd om onderzoek te doen naar de doelgroep.
 
-* wat weten jullie over deze personen?
-* wat zijn hun wensen, doelen en uitdagingen?
-* is online meer informatie over onderzoek over deze doelgroep te vinden?
-* kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?
+* wat weten jullie over deze personen?  
+  Zelf hebben wij enige ervaring met het bezoeken van concerten waardoor wij ons gemakkelijk kunnen verplaatsen in de doelgroep die we onderzoeken.
+* wat zijn hun wensen, doelen en uitdagingen?    
+  Om ons dieper te verdiepen in de doelgroep hebben we besloten om de CMD Method 'Empathy Map' samen te stellen. De empathy map helpt ons te begrijpen wat er omgaat in het hoofd van de doelgroep, hoe ze zich voelen en wat ze doen met betrekking tot concerten en concertbezoek. Deze inzichten kunnen wij vervolgens gebruiken om de website beter af te stemmen op de behoeften en verwachtingen van de doelgroep.
+
+* is online meer informatie over onderzoek over deze doelgroep te vinden?  
+* kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen?  
 
 Je kunt hierbij gebruik maken van de volgende CMD methods:
 
@@ -112,7 +119,8 @@ Leg hier gezamenlijke stijlelementen vast:
 
 
 # Bronnen
-* https://cmdmethods.nl/cards/stepping-stones/concept
+* CMD methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/concept
+* CMD methods. (z.d.-b). https://cmdmethods.nl/cards/stepping-stones/empathy-map
 
 
 # notities
