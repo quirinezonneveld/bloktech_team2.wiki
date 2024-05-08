@@ -48,16 +48,18 @@ Zo hebben wij gekeken naar de 'say & do, hear, see, think & feel en de pains & g
 
 ### kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen? 
 CMD Method https://cmdmethods.nl/cards/field/interview  
-1. Vraag?  
-     Antwoord  
-2. Vraag?  
-     Antwoord  
-3. Vraag?  
-     Antwoord  
-4. Vraag?  
-     Antwoord  
-5. Vraag?  
-     Antwoord  
+1. Wat maakt concerten voor jou zo aantrekkelijk? Wat spreekt je aan in het bijwonen van live optredens?  
+   _Antwoord_  
+2. Als je besluit om naar een concert te gaan, hoe ga je dan te werk? Waar zoek je informatie over komende concerten en waar koop je je kaartjes?  
+   _Antwoord_  
+3. Wanneer je kaartjes koopt voor een concert, welke factoren zijn dan belangrijk voor jou? Waarom zijn deze factoren van invloed op je beslissing?  
+   _Antwoord_  
+4. Wat weerhoudt je ervan om niet naar een bepaald concert te gaan, zelfs als je er interesse in hebt? Waarom vormen deze obstakels een belemmering voor jou?  
+   _Antwoord_  
+5. Als je een nieuwe functie zou kunnen toevoegen aan een concertzoekplatform, welke zou dat dan zijn? Hoe zou deze functie je helpen bij het maken van keuzes en het vinden van interessante concerten? (voel je vrij om creatief te zijn)  
+   _Antwoord_  
+
+
 
 
 
