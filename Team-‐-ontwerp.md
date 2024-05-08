@@ -29,20 +29,6 @@ Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
 
 Concerten zoeker
 
-* homepage
-* overzichtspagina
-* detailpagina
-* zoekpagina
-* inlog pagina
-* registratie pagina
-* Profiel pagina (opgeslagen, matches?)
-* 404 pagina
-
-* Zoek concertmaatjes
-* concerten opslaan
-
-vragen:
-* waarmee matchen?
 
 
 
@@ -126,3 +112,21 @@ Leg hier gezamenlijke stijlelementen vast:
 * vormgeving van buttons en andere controls
 * gezamenlijke iconen en navigatiestructuren
 * etc.
+
+
+
+
+
+# notities
+
+* homepage
+* overzichtspagina
+* detailpagina
+* zoekpagina
+* inlog pagina
+* registratie pagina
+* Profiel pagina (opgeslagen, matches?)
+* 404 pagina
+
+* Zoek concertmaatjes
+* concerten opslaan
