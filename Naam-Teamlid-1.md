@@ -1,1 +1,0 @@
-Elk teamlid maakt een eigen persoonlijke pagina.
