@@ -1,34 +1,31 @@
 # Beschrijving van mogelijke concepten
-Beschrijf (tenminste drie) verschillende ideeën en concepten voor een matching applicatie die jullie kunnen bouwen.
+Als groep hebben we samengezeten om verschillende ideeën te bedenken en concepten te ontwikkelen voor een matching applicatie die we gaan bouwen, gebruikmakend van de CMD Method genaamd 'concept'.  
 
-Je kunt hierbij gebruik maken van de volgende CMD methods:
+Bij het creëren van deze concepten hebben we nagedacht over hoe we elk idee kunnen uitwerken. We hebben bijvoorbeeld gekeken naar mogelijke API's die we tijdens dit project kunnen gebruiken, alsook naar sorteer- en filteropties die we kunnen toepassen. Daarnaast hebben we gezocht naar ideeën die gunstig zijn voor elk teamlid, waarbij iedereen genoeg ruimte heeft om eraan te werken, nieuwe dingen te leren en uitdagingen aan te gaan.  
 
-* https://cmdmethods.nl/cards/stepping-stones/concept
-* https://cmdmethods.nl/cards/workshop/ideation
-
-
-Als eerste hebben wij ons geinventariseerd naar mogelijke API's die we tijdens dit project kunnen gebruiken. Aan de hand van de API's die we zijn tegengekomen hebben we verschillende ideeën gegenereerd.
-
-1. **Vakantiebestemmingen**: Ons eerste idee was om een website te maken voor mensen die een vakantiebestemming zoekt. Denk hierbij aan het opzoek zijn naar een locatie, hotel, reis er naartoe, weersvoorspellingen, afstand enz.
-2. **Concerten zoeker**: Welk idee ons ook gaaf lijkt is een website welke gebasseerd is op een user matchen met een concert. Denk hierbij aan  matchen op artiest, muziekgenre, afstand, prijs, grootte enz.
-  * TicketMaster API: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
-  * Gebruiker matchen met bepaald concert. Gebruiker matchen met andere gebruiker -> concertmaatje zoeken, zodat ze samen naar het concert kunnen gaan (profiel).
-  * Zien waar je vrienden naartoe gaan enz.
-
-3. **Kledingshop**: Matchen op kledingstijl -> Pinterest achtig. Hierbij is het idee om je stijl te vinden en de kledingstukken die hierbij passen
-  * Mogelijke API: https://fakeapi.platzi.com/
-
-
-
-
+1. **Vakantieplanner:**
+   * Probleem: Mensen hebben moeite met het vinden van geschikte vakantiebestemmingen die aan hun wensen voldoen.
+   * Voor wie: Voor mensen die op zoek zijn naar een vakantiebestemming.
+   * Middelen: Een website die informatie biedt over verschillende vakantiebestemmingen en deze matcht aan de gebruiker, op basis van locatie, hotels, reisinformatie, weersvoorspellingen, afstand enz.
+   * Mogelijkheden: Gebruikers kunnen gemakkelijk hun ideale vakantiebestemming vinden en relevante informatie verkrijgen.
+   * Mogelijke API: ...
+2. **Concertmatch:**
+   * Probleem: Mensen hebben moeite met het vinden van concerten die aansluiten bij hun muzieksmaak en voorkeuren.
+   * Voor wie: Voor muziekliefhebbers die op zoek zijn naar concerten om bij te wonen.
+   * Middelen: Een website die gebruikers matcht met concerten op basis van artiest, muziekgenre, locatie, prijs, grootte enz.
+   * Mogelijkheden: Gebruikers kunnen gemakkelijk concerten vinden en opslaan in hun account die aan hun voorkeuren voldoen. Op deze website zou je zelfs concertmaatjes kunnen vinden om samen naar het concert te gaan. Ook kan je bijvoorbeelde opkomende, populaire en laatst bekeken concerten inzien.
+   * Mogelijke API: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
+3. **Kledingstijlmatch:**
+   * Probleem: Mensen hebben moeite met het vinden van kledingstukken die passen bij hun persoonlijke stijl.
+   * Voor wie: Voor mensen die op zoek zijn naar kleding die bij hun stijl past.
+   * Middelen: Een website die gebruikers matcht met kledingstukken op basis van hun persoonlijke stijl, vergelijkbaar met Pinterest.
+   * Mogelijkheden: Gebruikers kunnen gemakkelijk kledingstukken vinden die passen bij hun persoonlijke stijlvoorkeuren en nieuwe inspiratie opdoen voor hun garderobe.
+   * Mogelijke API: https://fakeapi.platzi.com/  
 
 
 
 # Onderbouwde keuze voor definitief concept
-Welk concept gaan jullie verder uitwerken en waarom is dit concept gekozen?
-
-Concerten zoeker
-
+We hebben besloten om het concept van de concertmatch verder uit te werken en als definitieve keuze te selecteren. Als team hebben we voor de concertenzoeker gekozen vanwege verschillende redenen: het onderwerp sluit aan bij onze interesses, we hebben een geschikte API gevonden, dit concept biedt mogelijkheden voor zowel front-end als back-end ontwikkeling, we hadden veel ideeën voor dit concept en het was simpelweg het concept waar we allemaal het meest enthousiast over waren.
 
 
 
@@ -114,7 +111,8 @@ Leg hier gezamenlijke stijlelementen vast:
 * etc.
 
 
-
+# Bronnen
+* https://cmdmethods.nl/cards/stepping-stones/concept
 
 
 # notities
