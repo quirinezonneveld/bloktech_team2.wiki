@@ -54,9 +54,9 @@ CMD Method https://cmdmethods.nl/cards/field/interview
    _Antwoord_  
 3. Wanneer je kaartjes koopt voor een concert, welke factoren zijn dan belangrijk voor jou? Waarom zijn deze factoren van invloed op je beslissing?  
    _Antwoord_  
-4. Wat weerhoudt je ervan om niet naar een bepaald concert te gaan, zelfs als je er interesse in hebt? Waarom vormen deze obstakels een belemmering voor jou?  
+4. Wat weerhoudt je ervan om naar een bepaald concert te gaan, zelfs als je er interesse in hebt? Waarom vormen deze obstakels een belemmering voor jou?  
    _Antwoord_  
-5. Als je een nieuwe functie zou kunnen toevoegen aan een concertzoekplatform, welke zou dat dan zijn? Hoe zou deze functie je helpen bij het maken van keuzes en het vinden van interessante concerten? (voel je vrij om creatief te zijn)  
+5. Als je een nieuwe functie zou kunnen toevoegen aan een concertzoekplatform, welke zou dat dan zijn? Hoe zou deze functie je helpen bij het maken van keuzes en het vinden van interessante concerten? (voel je vrij om creatief te denken)  
    _Antwoord_  
 
 
