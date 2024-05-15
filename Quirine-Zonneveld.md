@@ -12,6 +12,10 @@ Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je
 ### Welke feedback heb ik ontvangen?
 Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
 
+### Persoonlijke notitie (later verwijderen)
+* Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
+
+
 ## Week 4
 Herhaal deze structuur voor elke projectweek
 
@@ -19,6 +23,13 @@ Herhaal deze structuur voor elke projectweek
 ### Welke hulpvragen heb ik?
 ### Welke feedbackvragen heb ik?
 ### Welke feedback heb ik ontvangen?
+
+### Persoonlijke notitie (later verwijderen)
+* Onderzoek: concert sfeerbeelden, webdesign sfeerbeelden, animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
+* Design: wireframes begonnen, sitemap begonnen, stylesheet begonnen,
+* Interview vragen
+* Trello nog fixen
+
 ## Week 5
 ## Week 6
 ## Week 7
