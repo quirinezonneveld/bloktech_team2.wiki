@@ -39,10 +39,7 @@ Ik heb onderzoek gedaan naar hoe ik een connectie kan leggen tussen Visual Studi
 ### Welke feedback heb ik ontvangen?
 
 ### Persoonlijke notitie (later verwijderen)
-* Onderzoek: concert sfeerbeelden, webdesign sfeerbeelden, animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
-* Design: wireframes begonnen, sitemap begonnen, stylesheet begonnen,
-* Interview vragen
-* Trello nog fixen
+* Project bord in Github vullen met taken
 
 ## Week 5
 ## Week 6
