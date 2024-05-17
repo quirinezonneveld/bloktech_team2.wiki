@@ -40,6 +40,9 @@ Als team eisen opgesteld, ik kwam met idee om MSCW daarop te gebruiken
 * Is het handig dat ik de .env-example in de github heb staan en dat teamleden dan alleen de waardes even hoeven in te vullen
 
 ### Welke feedback heb ik ontvangen?
+Karina: "Ik vind dat je heel goed communiceert wat je aan het doen bent"
+Quirine: "Goed dat je op deze manier een basis hebt opgezet"
+Voor Mongo connectie misschien externe hulp nodig.
 
 ### Persoonlijke notitie (later verwijderen)
 * Project bord in Github vullen met taken
