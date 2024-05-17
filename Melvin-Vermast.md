@@ -30,6 +30,9 @@ In de code voor github zat ook de gitignore, hier was ik heel voorzichtig mee. I
 
 Ik heb onderzoek gedaan naar hoe ik een connectie kan leggen tussen Visual Studio en de MongoDB database
 
+Als team eisen opgesteld, ik kwam met idee om MSCW daarop te gebruiken
+
+
 ### Welke hulpvragen heb ik?
 * Ik zou hulp kunnen gebruiken om de waardes van een formulier door te sturen naar de database in MongoDB 
 
