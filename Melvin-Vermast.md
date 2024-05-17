@@ -22,8 +22,20 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 Herhaal deze structuur voor elke projectweek
 
 ### Wat heb ik deze week gedaan per competentie?
+Deze week ben ik vooral bezig geweest met het setuppen voor het eindproduct. Dit betekent dat ik heb geprobeerd een connectie te leggen tussen Visual Studio Code en Github, ik heb hier eerst ChatGPT voor gevraagd, die suggereerde een extension van VS Code. Dit lukte niet want kon niet de juiste extension vinden. Later kwam ik uit op Github Desktop. Dit werkte wel en maakte het mogelijk voor mij om de boilerplate code en een standaard formulier op de Github te zetten.
+
+In de code die ik heb geüpload naar Github, zit ook een connectie naar de database in MongoDB. Dit had ik in de les gedaan, dit lukte me best snel, ik zag al snel hoe de code die we van school hebben gekregen overeenkwam met de code die MongoDB vertelde om die connectie te leggen. Ik moest alleen even zoeken in MongoDB naar de juiste gegevens van de gebruiker, heb dit nagevraagd bij de docent. Daarna lukte connectie
+
+In de code voor github zat ook de gitignore, hier was ik heel voorzichtig mee. Ik wilde namelijk niet per ongeluk gegevens van de .env op de github zetten. Ik heb hiervoor eerst het geupload met gewoon wat random waardes zodat de echte waardes nooit op github zouden komen. Nadat ik zag dat de .env goed wordt uitgezet door de .gitignore, kon ik de juiste gegevens bij mezelf invullen. Ook heb ik de gitignore in eerste instantie automatisch laten generen door github en gecheckt of hier ook de juiste onderdelen in staan voor onze eigen doeleinden.
+
+Ik heb onderzoek gedaan naar hoe ik een connectie kan leggen tussen Visual Studio en de MongoDB database
+
 ### Welke hulpvragen heb ik?
+* Ik zou hulp kunnen gebruiken om de waardes van een formulier door te sturen naar de database in MongoDB 
+
 ### Welke feedbackvragen heb ik?
+* Is het handig dat ik de .env-example in de github heb staan en dat teamleden dan alleen de waardes even hoeven in te vullen
+
 ### Welke feedback heb ik ontvangen?
 
 ### Persoonlijke notitie (later verwijderen)
