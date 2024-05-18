@@ -48,6 +48,16 @@ Voor Mongo connectie misschien externe hulp nodig.
 * Project bord in Github vullen met taken
 
 ## Week 5
+
+### Wat heb ik deze week gedaan per competentie?
+Deze week heb ik gewerkt aan de connectie tussen Visual Studio code en MongoDB. Het is me gelukt om via een formulier gegevens in te vullen en deze terug te zien in een MongoDB database. Ik liep eerst vast maar dat kwam doordat MongoDB niet alle IP adresses toeliet, docent had geholpen. De rest van het registreren en inloggen was me gelukt door middel van ChatGPT.
+Gecheckte bronnen:
+* Hulp met formulier: https://stackoverflow.com/questions/73130775/does-the-name-and-id-need-to-be-the-same-in-a-html-form-input
+* Soorten input types: https://www.w3schools.com/html/html_form_input_types.asp
+* Proberen connecten met MongoDB: https://stackoverflow.com/questions/68461978/how-do-i-post-the-contents-of-a-form-to-mongodb-using-js-node-and-express
+
+
+
 ## Week 6
 ## Week 7
 ## Week 8
