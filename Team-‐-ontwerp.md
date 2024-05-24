@@ -48,8 +48,12 @@ Zo hebben wij gekeken naar de 'say & do, hear, see, think & feel en de pains & g
 
 ### kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen? 
 CMD Method https://cmdmethods.nl/cards/field/interview  
-1. Wat maakt concerten voor jou zo aantrekkelijk? Wat spreekt je aan in het bijwonen van live optredens?  
-   _Antwoord_  
+1. Wat maakt concerten voor jou zo aantrekkelijk en wat spreekt je aan in het bijwonen hiervan? 
+   _Ik vind het gezellig om met vrienden heen te gaan, en de hele sfeer daar is geweldig. Ook hou ik er natuurlijk van om een artiest live te horen!_  
+   _Het sfeer, de mensen en creativiteit van de mensen. Ik hou van de community die op bepaalde concerten gaat_  
+   _Het is een heel andere ervaring dan het op spotify te luisteren, puur door het enthousiasme en de saamhorigheid van een grote groep die dezelfde muziek leuk vindt._  
+   _Een gezellige crowd, muziek waar je op kan dansen en een band op het podium in plaats van alleen een zanger (es)_  
+   _Concerten ben ik nooit echt heengegaan. Maar festivals wel. Wat mij daarbij aanspreekt is de gezelligheid en de harde muziek. Lekker stampen. Puur genieten_  
 2. Als je besluit om naar een concert te gaan, hoe ga je dan te werk? Waar zoek je informatie over komende concerten en waar koop je je kaartjes?  
    _Antwoord_  
 3. Wanneer je kaartjes koopt voor een concert, welke factoren zijn dan belangrijk voor jou? Waarom zijn deze factoren van invloed op je beslissing?  
