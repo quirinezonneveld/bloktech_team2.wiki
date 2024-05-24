@@ -73,7 +73,9 @@ Combinatie code:
 * Vinden jullie het fijner om eerst backend onderdelen te hebben om daar de frontend op te maken, of juist andersom?
 
 ### Welke feedback heb ik ontvangen?
-
+Mischa: Het verschilt per situatie van of de backend of frontend handiger is om eerst te doen. 
+Karina: "Ik vond het fijn dat je iets liet weten van waar je aan heb gewerkt, dan blijft de rest up to date"
+Quirine: "Fijn dat ik ook die praktische vragen stel"
 
 ### Persoonlijke notitie (later verwijderen)
 
