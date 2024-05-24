@@ -56,6 +56,27 @@ Gecheckte bronnen:
 * Soorten input types: https://www.w3schools.com/html/html_form_input_types.asp
 * Proberen connecten met MongoDB: https://stackoverflow.com/questions/68461978/how-do-i-post-the-contents-of-a-form-to-mongodb-using-js-node-and-express
 
+Ik heb deze week ook gewerkt aan wat extra dingen die te maken hebben met het inloggen en registreren. ChatGPT kon me snel helpen met het er voor zorgen dat elk email adres uniek is door te checken of een ingevuld email adres al in de database staat.
+ChatGPT kon me alleen minder goed helpen bij het ervoor zorgen dat de gebruiker zijn naam kan veranden. De code die hij gaf werkte bij mij niet en gaf mij een error. Na wat onderzoek ben ik op een website gekomen van MongoDB zelf en heb daar wat code gevonden. Ik heb de 2 stukken code gecombineerd en nu werkt het.
+updateOne: https://www.mongodb.com/docs/drivers/node/current/usage-examples/updateOne/
+
+Code van ChatGPT:
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/2d2cf9cb-5809-4a89-9267-02b493453d9f)
+
+Combinatie code:
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/9a2df16e-a7d4-4216-bd45-d65d4bde547d)
+
+### Welke hulpvragen heb ik?
+* Ik heb op het moment nog niet met iets nieuws begonnen, maar misschien wat hulp bij inlogsessies
+
+### Welke feedbackvragen heb ik?
+* Vinden jullie het fijner om eerst backend onderdelen te hebben om daar de frontend op te maken, of juist andersom?
+
+### Welke feedback heb ik ontvangen?
+
+
+### Persoonlijke notitie (later verwijderen)
+
 
 
 ## Week 6
