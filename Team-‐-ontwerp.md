@@ -105,17 +105,17 @@ CMD Method https://cmdmethods.nl/cards/field/interview
    * _Leuke plaatjes van de artiest of vorige concerten. Duidelijk de prijzen en de type kaartjes die beschikbaar zijn._  
    * _Licht aan de genre, voor rock, hardcore etc.... wat donkere en "agresievere" kleuren. En bij feestelijke muziek weer feestelijke kleuren etc... de kleuren die gebruikt worden moeten passen bij de algemene vibe die het concert/festival af wilt geven. Voorbeeld: bij masters of hardcore werden er gebruik gemaakt van donkere kleuren (het was daar een soort hardcore bunker). En bij een festival dat op het strand werd gehouden (ben naam kwijt) waren het zomerse en feestelijke kleuren. (Vrolijkere vibe was daar ook)_  
    * _Very punkrock, misschien meer zwart, rood, groen. Zou leuk zijn om thema's te maken voor genres die je aanpassen kan of voor elke genre een vast Thema al_  
-   * _
-Zwarte donkere kleuren met vel licht (velgroen ofzo), goede positieve, vrije en gezellige sfeer, meeschreeuwen, bonding met elkaar en andere mensen bij het concert._  
+   * _Zwarte donkere kleuren met vel licht (velgroen ofzo), goede positieve, vrije en gezellige sfeer, meeschreeuwen, bonding met elkaar en andere mensen bij het concert._  
    * _groen door spotify en blauw door ticketmaster oeps_ 
 11. Als je een nieuwe functie zou kunnen toevoegen aan een concertzoekplatform, welke zou dat dan zijn?  
    * _Melding wanneer artiest een nieuw concert aankondigt, aanbevolen concerten die bij jou smaak passen._  
    * _Jou topartiesten/concerten opslaan en dat hij nieuwe concerten van die herkend_  
    * _Soort artiesten filter die gelijk alles laat zien wat jij leuk vind_  
    * _Een functie om je kaartje makkelijk te verkopen voor een eerlijke prijs zodat dit niet gebeurd bij een 3e partij voor gigantisch hoge prijzen._  
-   * _Als je echt fan dat je automatisch een kaartje koopt (kan je aan -en uitzetten)_ 
-
-
+   * _Als je echt fan dat je automatisch een kaartje koopt (kan je aan -en uitzetten)_   
+   
+**Conclusie**. 
+De resultaten laten zien dat concerten vooral aantrekkelijk zijn vanwege de sfeer en live muziekervaring. Mensen geven de voorkeur aan het boeken van tickets via betrouwbare en gebruiksvriendelijke platformen zoals Ticketmaster, en ze waarderen functies die hen helpen bij het vinden van concerten die passen bij hun smaak. Factoren zoals prijs en beschikbaarheid van gezelschap zijn belangrijke overwegingen bij het beslissen om een concert bij te wonen.
 
 
 
