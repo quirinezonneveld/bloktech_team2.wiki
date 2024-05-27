@@ -49,19 +49,71 @@ Zo hebben wij gekeken naar de 'say & do, hear, see, think & feel en de pains & g
 ### kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen? 
 CMD Method https://cmdmethods.nl/cards/field/interview  
 1. Wat maakt concerten voor jou zo aantrekkelijk en wat spreekt je aan in het bijwonen hiervan? 
-   _Ik vind het gezellig om met vrienden heen te gaan, en de hele sfeer daar is geweldig. Ook hou ik er natuurlijk van om een artiest live te horen!_  
-   _Het sfeer, de mensen en creativiteit van de mensen. Ik hou van de community die op bepaalde concerten gaat_  
-   _Het is een heel andere ervaring dan het op spotify te luisteren, puur door het enthousiasme en de saamhorigheid van een grote groep die dezelfde muziek leuk vindt._  
-   _Een gezellige crowd, muziek waar je op kan dansen en een band op het podium in plaats van alleen een zanger (es)_  
-   _Concerten ben ik nooit echt heengegaan. Maar festivals wel. Wat mij daarbij aanspreekt is de gezelligheid en de harde muziek. Lekker stampen. Puur genieten_  
-2. Als je besluit om naar een concert te gaan, hoe ga je dan te werk? Waar zoek je informatie over komende concerten en waar koop je je kaartjes?  
-   _Antwoord_  
-3. Wanneer je kaartjes koopt voor een concert, welke factoren zijn dan belangrijk voor jou? Waarom zijn deze factoren van invloed op je beslissing?  
-   _Antwoord_  
-4. Wat weerhoudt je ervan om naar een bepaald concert te gaan, zelfs als je er interesse in hebt? Waarom vormen deze obstakels een belemmering voor jou?  
-   _Antwoord_  
-5. Als je een nieuwe functie zou kunnen toevoegen aan een concertzoekplatform, welke zou dat dan zijn? Hoe zou deze functie je helpen bij het maken van keuzes en het vinden van interessante concerten? (voel je vrij om creatief te denken)  
-   _Antwoord_  
+   * _Ik vind het gezellig om met vrienden heen te gaan, en de hele sfeer daar is geweldig. Ook hou ik er natuurlijk van om een artiest live te horen!_  
+   * _Het sfeer, de mensen en creativiteit van de mensen. Ik hou van de community die op bepaalde concerten gaat_  
+   * _Het is een heel andere ervaring dan het op spotify te luisteren, puur door het enthousiasme en de saamhorigheid van een grote groep die dezelfde muziek leuk vindt._  
+   * _Een gezellige crowd, muziek waar je op kan dansen en een band op het podium in plaats van alleen een zanger (es)_  
+   * _Concerten ben ik nooit echt heengegaan. Maar festivals wel. Wat mij daarbij aanspreekt is de gezelligheid en de harde muziek. Lekker stampen. Puur genieten_  
+2. Met welk device boek jij je concert tickets? En waarom??  
+   * _telefoon of pc omdat ik deze het vaakst gebruikt_  
+   * _Telefoon, in 2 klikken gedaan_  
+   * _Mobiel meestal omdat tickets kopen over het algemeen zsm moet ivm uitverkopen_  
+   * _Meestal koopt iemand kaartjes voor me oeps, maar als ik ze zelf koop dan het liefst laptop (en anders telefoon voor onderweg)_  
+   * _Mobiel of koop ik bij de ingang, het is de snelste_  
+3. Als je besluit om naar een concert te gaan, hoe ga je dan te werk?  
+   * _Als er meerdere dagen zijn, pak ik de datum waarop ik en de entourage beschikbaar zijn. Tevens kijk ik ook naar het tijdatip (nachtfestival 1x gedaan, maar nie zo'n fan van). Daarnaast word er naar het vervoer gekeken. Is het te doen met het ov of kan ik beter met de auto gaan_  
+   * _Google, ticketmaster, vrienden regelen het vaak voor me, familie regelt dit ook vaak voor me_  
+   * _Meestal kom ik het concert ergens tegen op insta of vis de mail bv. Dan spreekt het me aan, kijk ik of ik kan. Wat de prijs is en als alles goed klinkt koop ik gelijk kaarten_  
+   * _Nieuwsbrieven van Mojo, nieuwsbrieven van artiesten self, seated meldingen en Instagram_  
+   * _Koop tickets, regel mensen, ga er heen met de oto tot zover mogelijk, desnoods laatste stukje ov_  
+4. Met wie boek je je concerttickets? En met wie ga je naar het concert??  
+   * _Ik boek eigenlijk altijd samen met vrienden (dat 1 iemand voor iedereen haalt) en ga dan ook samen met hun heen._  
+   * _Meestal vraag ik eerst vrienden want alleen naar een concert lijkt me niks_  
+   * _Met vrienden (soms alleen)_  
+   * _Vrienden en familie_  
+5. Is er een website die je graag gebruikt? Geef een voorbeeld en vertel waarom.  
+   * _Nee, vrijwel elk festival heeft zn eigen website waar je tickets op kunt bestellen. Soms wanneer de kaartjes snel zijn uitverkocht gebruik ik ticketswap. (Een van de grotere websites waar je via via kaartjes kan regelen)_  
+   * _Het ligt er aan waar de artiest waar ik graag naartoe wil gaat spelen, en waar ik dus de kaartjes kan kopen. Maar heb geen goede website voor waar ik kan zoeken, ik hoor het altijd van vrienden lol_  
+   * _elk festival heeft een andere website, maar voor concerten vaak ticketmaster omdat dit de enige plek is waar de kaarten verkocht worden._  
+   * _Ticketmaster, erg makkelijk in gebruik en staat samen vaak met ticketswap. Voor een festival vaak de website van het festival omdat het betrouwbaar is. En ticketswap._  
+   * _Ticketmaster want dat werkt redelijk en 90% van de concerten staan daarop_  
+6. Is er een website die je liever niet gebruikt? Geef een voorbeeld en vertel waarom.  
+   * _vaak weinig keus in verschillende websites om een specifiek kaartje te kopen dus nee._  
+   * _Ik vind ze eigenlijk allemaal niet geweldig. Ik weet nooit goed (bij artiesten of bands die ik niet ken) welke concerten ik leuk zou vinden en vind het lastig om te zien wanneer wat eraan komt_  
+   * _Marktplaats, Facebook, Snap_  
+   * _Niet perse. Als hij maar enigsinds makkelijk via mobiel te bedienen is_  
+   * _Nee zolang ik een kaartje kan krijgen maakt het mij niks uit._  
+7. Wanneer je kaartjes koopt voor een concert, welke factoren zijn dan belangrijk voor jou? En, waarom zijn deze factoren van invloed op je beslissing?  
+   * _Artiest, datum, prijs. In volgorde van belang. Locatie maakt me meestal niet veel uit. In de buurt is voorkeur maar vind het ook niet erg om het land door te touren. Buitenland zou ik niet aan beginnen_  
+   * _Tijdstip, datum, dat zijn de enige. Ik en de entourage moeten wel beschikbaar zijn wanneer dat festival/concert gaande is._  
+   * _Prijs, Afstand, Drukte, Temperatuur_  
+   * _Opties voor zowel zitten als staan, bij zitplekken naast elkaar kunnen zitten_  
+   * _Of ik de artiest of artiesten leuk vind, de prijs is ook belangrijk natuurlijk._ 
+8. Wat weerhoudt je ervan om naar een bepaald concert te gaan, zelfs als je er interesse in hebt?  
+   * _Soms zijn de kaartjes best duur, maar dat is niet het ergste. Eten en drinken is ook ongeloofelijk duur soms._  
+   * _Als het te duur is of als niemand diezelfde artiest ook leuk vind en dus niet mee wil_  
+   * _Als ik weet dat het een onrustig concert wordt waar ik op mezelf moet letten_  
+   * _de afstand om er te komen of de prijs._  
+   * _Als ik niet kan, als het duur is of als niemand van mijn vrienden mee wil of kan._ 
+9. Welke gegevens zou je op jouw profiel willen zien als je een account op zo'n website hebt aangemaakt?  
+   * _Concerten vergelijkbaar met concerten waar ik ben geweest als aanrader. Opgeslagen concerten, opgeslagen artiesten, instellingen, voorkeuren aangeven._  
+   * _kaarten in bezit en eventuele toekomstige concerten/festivals waar ik in geinteresseerd kan zijn._  
+   * _Het liefst helemaal niks, ik heb geen zin om een account te maken. Mijn concert info verkrijg ik ook niet via de verkoop website maar eerder van social media._  
+   * _Misschien een herrinering als een van mijn favoriete artiesten een concert in de buurt heeft. Dus een optie voor favo artiesten_  
+   * _Geschiedenis. Soort koppeling tussen spotify en de website zodat je je meest beluisterde artiesten ziet. Spotify zelf doet dit al erg goed tho. Je tickets voor aankomende events_ 
+10. Wat associeer je met een concertticketwebsite?  
+   * _Leuke plaatjes van de artiest of vorige concerten. Duidelijk de prijzen en de type kaartjes die beschikbaar zijn._  
+   * _Licht aan de genre, voor rock, hardcore etc.... wat donkere en "agresievere" kleuren. En bij feestelijke muziek weer feestelijke kleuren etc... de kleuren die gebruikt worden moeten passen bij de algemene vibe die het concert/festival af wilt geven. Voorbeeld: bij masters of hardcore werden er gebruik gemaakt van donkere kleuren (het was daar een soort hardcore bunker). En bij een festival dat op het strand werd gehouden (ben naam kwijt) waren het zomerse en feestelijke kleuren. (Vrolijkere vibe was daar ook)_  
+   * _Very punkrock, misschien meer zwart, rood, groen. Zou leuk zijn om thema's te maken voor genres die je aanpassen kan of voor elke genre een vast Thema al_  
+   * _
+Zwarte donkere kleuren met vel licht (velgroen ofzo), goede positieve, vrije en gezellige sfeer, meeschreeuwen, bonding met elkaar en andere mensen bij het concert._  
+   * _groen door spotify en blauw door ticketmaster oeps_ 
+11. Als je een nieuwe functie zou kunnen toevoegen aan een concertzoekplatform, welke zou dat dan zijn?  
+   * _Melding wanneer artiest een nieuw concert aankondigt, aanbevolen concerten die bij jou smaak passen._  
+   * _Jou topartiesten/concerten opslaan en dat hij nieuwe concerten van die herkend_  
+   * _Soort artiesten filter die gelijk alles laat zien wat jij leuk vind_  
+   * _Een functie om je kaartje makkelijk te verkopen voor een eerlijke prijs zodat dit niet gebeurd bij een 3e partij voor gigantisch hoge prijzen._  
+   * _Als je echt fan dat je automatisch een kaartje koopt (kan je aan -en uitzetten)_ 
 
 
 
