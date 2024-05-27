@@ -82,5 +82,24 @@ Quirine: "Fijn dat ik ook die praktische vragen stel"
 
 
 ## Week 6
+### Wat heb ik deze week gedaan per competentie?
+Ik ben deze week begonnen met het er voor zorgen dat de wachtwoorden gehasht worden, dit met behulp van ChatGPT
+Daarna heb ik gewerkt aan het maken van sessions, dit onder andere met hulp van ChatGPT maar ook van de website:
+https://expressjs.com/en/resources/middleware/session.html
+
+Ik heb ook gewerkt aan het opzetten van de profielpagina, dus ervoor zorgen dat hij alleen bereikt kan worden als de persoon is ingelogd en dat er gegevens op de profielpagina te zien zijn.
+
+Het is me niet gelukt om een profielfoto toe te voegen. ChatGPT vertelde dat ik daar multer voor moest gebruiken, maar ik bleef maar tegen errors oplopen en voor me gevoel was er een makkelijkere manier. Dus daar ga ik later nog naar kijken
+
+### Welke hulpvragen heb ik?
+
+### Welke feedbackvragen heb ik?
+
+### Welke feedback heb ik ontvangen?
+
+
+### Persoonlijke notitie (later verwijderen)
+* 
+
 ## Week 7
 ## Week 8
