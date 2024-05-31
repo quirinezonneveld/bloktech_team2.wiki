@@ -181,6 +181,25 @@ Leg hier gezamenlijke stijlelementen vast:
 * etc.
 
 
+
+#Testplan
+1. Wanneer je naar de homepagina kijkt, wat denk je te kunnen vinden op deze website?  
+Waarom: Deze vraag helpt om te begrijpen of het doel en de inhoud van de website direct duidelijk zijn voor de gebruiker.
+
+2. Navigatie: Hoe duidelijk vind je de navigatie op de pagina? Weet je wat alles betekent?  
+Waarom: Dit helpt om te beoordelen of de navigatie intuïtief is en of de benaming begrijpelijk is voor de gebruiker.
+
+3. Evenement zoeken: Stel je voor, je wilt een evenement vinden op basis van jouw voorkeuren. Hoe ga je hiernaar op zoek? Onderbouw waarom je deze keuzes maakt.  
+Waarom: Hiermee test je de zoekfunctionaliteit en de gebruiksvriendelijkheid van de website bij het uitvoeren hiervan.
+
+4. Contact: Stel je voor, je hebt een vraag en wilt op zoek naar meer informatie over deze website. Hoe ga je aan de slag?  
+Waarom: Deze vraag test hoe gemakkelijk gebruikers contactinformatie kunnen vinden en hoe duidelijk de contactopties zijn.
+
+5. Verwachte elementen: Zijn er elementen of functies die je verwachtte te vinden maar niet kon vinden?  
+Waarom: Dit helpt om te identificeren of er ontbrekende functies zijn die gebruikers wel graag willen terugzien.
+
+
+
 # Bronnen
 * CMD methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/concept
 * CMD methods. (z.d.-b). https://cmdmethods.nl/cards/stepping-stones/empathy-map
