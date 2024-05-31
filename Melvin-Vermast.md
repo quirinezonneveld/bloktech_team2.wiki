@@ -89,11 +89,14 @@ https://expressjs.com/en/resources/middleware/session.html
 
 Ik heb ook gewerkt aan het opzetten van de profielpagina, dus ervoor zorgen dat hij alleen bereikt kan worden als de persoon is ingelogd en dat er gegevens op de profielpagina te zien zijn.
 
-Het is me niet gelukt om een profielfoto toe te voegen. ChatGPT vertelde dat ik daar multer voor moest gebruiken, maar ik bleef maar tegen errors oplopen en voor me gevoel was er een makkelijkere manier. Dus daar ga ik later nog naar kijken
+Het is me niet gelukt om een profielfoto toe te voegen. ChatGPT vertelde dat ik daar multer voor moest gebruiken, maar ik bleef maar tegen errors oplopen en voor me gevoel was er een makkelijkere manier. Dus daar ga ik later nog naar kijken.
+Ik heb er op de donderdag nog naar gekeken, nu lukte het wel. Ik heb elke keer mijn code goed gecheckt en elke error steeds gevraagd aan ChatGPT, het lukt nu om afbeeldingen toe te voegen, op te laten slaan in de database en weer te laten zien op de profielpagina
 
 ### Welke hulpvragen heb ik?
+* Het zou handig zijn als de API het komende weekend zou werken, want dan heb ik nog tijd om de favorieten pagina te maken. Het is voor mij namelijk makkelijker als dat eerst geregeld is zodat ik geen placeholder cards zelf hoef te maken.
 
 ### Welke feedbackvragen heb ik?
+* Wat vinden jullie van mijn manier van werken, hebben jullie dingen die ik zou moeten veranderen?
 
 ### Welke feedback heb ik ontvangen?
 
