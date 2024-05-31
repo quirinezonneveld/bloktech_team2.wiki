@@ -99,8 +99,8 @@ Ik heb er op de donderdag nog naar gekeken, nu lukte het wel. Ik heb elke keer m
 * Wat vinden jullie van mijn manier van werken, hebben jullie dingen die ik zou moeten veranderen?
 
 ### Welke feedback heb ik ontvangen?
-Quirrine: "Ik vind dat je chill werkt, wat fijn werkt in groepsverband". En het is fijn dat je gewoon laat weten waar je mee bezig bent, en of iets weel of niet lukt. Keep up the good work!"
-Karina: "Ik vind dat ik altijd bij je terecht kan als ik vragen heb, dat je dan ook meteen onderzoek gaat doen als dat mogelijk is. Dat je goed mogelijkheden afweegt."
+* Quirrine: "Ik vind dat je chill werkt, wat fijn werkt in groepsverband". En het is fijn dat je gewoon laat weten waar je mee bezig bent, en of iets weel of niet lukt. Keep up the good work!"
+* Karina: "Ik vind dat ik altijd bij je terecht kan als ik vragen heb, dat je dan ook meteen onderzoek gaat doen als dat mogelijk is. Dat je goed mogelijkheden afweegt."
 
 ### Persoonlijke notitie (later verwijderen)
 * 
