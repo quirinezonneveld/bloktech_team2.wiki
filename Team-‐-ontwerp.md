@@ -198,7 +198,20 @@ Waarom: Deze vraag test hoe gemakkelijk gebruikers contactinformatie kunnen vind
 5. Verwachte elementen: Zijn er elementen of functies die je verwachtte te vinden maar niet kon vinden?  
 Waarom: Dit helpt om te identificeren of er ontbrekende functies zijn die gebruikers wel graag willen terugzien.
 
+6. Profieloverzicht: Kun je alle belangrijke informatie over jouw account gemakkelijk vinden en begrijpen?
+Waarom: Dit helpt om te beoordelen of het ontwerp van de accountpagina gebruikersvriendelijk is en of alle essentiële informatie duidelijk wordt gepresenteerd.
 
+7. Inlogproces: Hoe eenvoudig vind je het om in te loggen op je account?
+Waarom: Dit helpt om te bepalen of het inlogproces intuïtief en gebruiksvriendelijk is.
+
+8. Registerproces: Heb je het gevoel dat je gegevens van jezelf mist bij registreren om je bezoek op de website prettier te laten verlopen.
+Waarom: Stel we zouden bijvoorbeeld voorkeuren van gebruikers hieraan toevoegen dan wil ik graag weten wanneer en waar we dat kunnen vragen.
+
+9: 404-pagina: Weet je wat je moet doen als je op een 404 terecht komt?
+Waarom: Een 404 moet gebruikers niet afschrikken, hierbij willen we zo goed mogelijk helpen om gebruikers weer terug te krijgen op de werkende site.
+
+10: Homepage: Is het duidelijk dat je meerdere keuzes hebt om welke evenementen je wilt zien?
+Waarom: Dan weten we of we al willen filteren op de homepagina. 
 
 # Bronnen
 * CMD methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/concept
