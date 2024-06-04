@@ -106,4 +106,24 @@ Ik heb er op de donderdag nog naar gekeken, nu lukte het wel. Ik heb elke keer m
 * 
 
 ## Week 7
+### Wat heb ik deze week gedaan per competentie?
+Ik heb deze week gewerkt aan het toevoegen en het verwijderen van favorieten in de database. Hier had ik veel moeite mee. Ik had eerst veel met ChatGPT gedaan, maar kwam daar niet uit. Ik kwam erachter dat het inladen van de favorieten namelijk waarschijnlijk niet lukte omdat hij te veel requests tegelijk deed en daardoor vast liep. Ik heb geprobeerd dit op te lossen met de module "limiter" en "node-cache", maar deze snapte ik te weinig waardoor ik de code niet goed begreep en daardoor niet goed kon aanpassen. Later kwam ik het idee om een functie te maken die simpel gewoon een timeout stopt tussen de requests. Dit werkte wel meteen. 
+
+Ik had alleen nog steeds problemen met het verwijderen van de favorieten. Hij verwijderde wel uit de database, maar het lukte niet om de pagina te herladen waar de gebruiker zich op dat moment al bevindt. Uiteindelijk was het gelukt met behulp van de volgende link:
+https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-express-js
+
+
+
+### Welke hulpvragen heb ik?
+Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+
+### Welke feedbackvragen heb ik?
+Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+### Welke feedback heb ik ontvangen?
+Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+
+### Persoonlijke notitie (later verwijderen)
+* Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
+
 ## Week 8
