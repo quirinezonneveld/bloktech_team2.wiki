@@ -127,7 +127,10 @@ Aangezien ik niet veel ervaring met de API zelf heb, en Karina wel, leek het me 
 Wat vinden jullie van de huidige stijl van de error pagina en de vervanging van het fontawesome icoontje.
 
 ### Welke feedback heb ik ontvangen?
-
+Leuk icoontje
+Karina:"Je bent super actief, misschien soms teveel. Je bent altijd bezig met het project. Ik vind het goed dat je altijd deelt waarmee je bezig bent, je staat altijd klaar om te helpen. Geeft uitgebreid feedback. Goed dat je altijd een taakverdeling maakt tussen backend en frontend"
+Mischa: "Reageert snel en staat altijd klaar om te helpen"
+Querrine: "Laat altijd weten waarmee je bezig, je ziet dat je het ook leuk vind om aan te vinden. Chill dat je altijd zegt dat je beschikbaar bent en dat we vragen kunnen stellen."
 
 ### Persoonlijke notitie (later verwijderen)
 * Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
