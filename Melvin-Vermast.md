@@ -121,13 +121,13 @@ Ik heb deze week ook gewerkt aan het laten zien van de profile afbeelding op elk
 
 
 ### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+Aangezien ik niet veel ervaring met de API zelf heb, en Karina wel, leek het me handig dat als we een paar van de events in onze database willen opslaan als backup, dat we daar dan samen naar gaan kijken.
 
 ### Welke feedbackvragen heb ik?
 Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
 
 ### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+
 
 ### Persoonlijke notitie (later verwijderen)
 * Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
