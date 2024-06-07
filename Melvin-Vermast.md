@@ -111,9 +111,12 @@ Ik heb deze week gewerkt aan het toevoegen en het verwijderen van favorieten in 
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/a3fd0b6d-7ead-4a3f-a985-9f94611fd91e)
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/67363ec6-e351-4be4-a42a-0b6105d8fd2c)
 
-
 Ik had alleen nog steeds problemen met het verwijderen van de favorieten. Hij verwijderde wel uit de database, maar het lukte niet om de pagina te herladen waar de gebruiker zich op dat moment al bevindt. Uiteindelijk was het gelukt met behulp van de volgende link:
 https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-express-js
+
+Ik heb deze week ook gewerkt aan het laten zien van de profile afbeelding op elke pagina als een klein icoontje binnen de profielknop rechtsboven in het scherm. Aangezien dit dan bij elke route steeds meegegeven moet worden leek het me handig om dit via een functie te doen die ik elke keer opnieuw kan aanroepen. Dit zou namelijk veel regels code schelen.
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/3fef5a9b-6edd-48e8-9843-92a42dd3baa5)
+
 
 
 
