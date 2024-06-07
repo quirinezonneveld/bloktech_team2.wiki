@@ -117,14 +117,14 @@ https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-expre
 Ik heb deze week ook gewerkt aan het laten zien van de profile afbeelding op elke pagina als een klein icoontje binnen de profielknop rechtsboven in het scherm. Aangezien dit dan bij elke route steeds meegegeven moet worden leek het me handig om dit via een functie te doen die ik elke keer opnieuw kan aanroepen. Dit zou namelijk veel regels code schelen.
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/3fef5a9b-6edd-48e8-9843-92a42dd3baa5)
 
-
+Ik heb ook nog gewerkt op de vrijdag ochtend aan het stylen van de error pagina. Hier had ik wel een ander fontawesome icon voor gebruikt. Voor de rest heb ik de navigatiebalk gefixt qua functionaliteit en gekopieerd naar elke template.
 
 
 ### Welke hulpvragen heb ik?
 Aangezien ik niet veel ervaring met de API zelf heb, en Karina wel, leek het me handig dat als we een paar van de events in onze database willen opslaan als backup, dat we daar dan samen naar gaan kijken.
 
 ### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+Wat vinden jullie van de huidige stijl van de error pagina en de vervanging van het fontawesome icoontje.
 
 ### Welke feedback heb ik ontvangen?
 
