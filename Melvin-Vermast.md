@@ -116,5 +116,5 @@ Leuk icoontje
 
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
-Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb geprobeerd de CSS zo op te stellen dat je de class "button" aan het element kan geven en dat de styling dat altijd klopt, ook als er een <img> of <i> element in staat.
+Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb geprobeerd de CSS zo op te stellen dat je de class "button" aan het element kan geven en dat de styling dat altijd klopt, ook als er een img of i element in staat.
 Daarbuiten heb ik ook gewerkt aan het verbeteren van de like button. In eerste instantie werkte tijdens namelijk alleen door op de homepagina te liken en dan bij de profiel pagina weer te disliken, maar dan kon je dus nooit op de homepagina weer disliken. Ik heb de 2 routes samengevoegd naar een gecombineerd route, alleen werkte dit dan nog steeds niet voor de profiel pagina, dus daar gebruik ik dan nog wel de dislike route.
