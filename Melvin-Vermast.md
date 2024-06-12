@@ -94,7 +94,7 @@ Ik had alleen nog steeds problemen met het verwijderen van de favorieten. Hij ve
 https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-express-js
 
 Ik heb deze week ook gewerkt aan het laten zien van de profile afbeelding op elke pagina als een klein icoontje binnen de profielknop rechtsboven in het scherm. Aangezien dit dan bij elke route steeds meegegeven moet worden leek het me handig om dit via een functie te doen die ik elke keer opnieuw kan aanroepen. Dit zou namelijk veel regels code schelen.
-![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/3fef5a9b-6edd-48e8-9843-92a42dd3baa5)
+* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/3fef5a9b-6edd-48e8-9843-92a42dd3baa5)
 
 Ik heb ook nog gewerkt op de vrijdag ochtend aan het stylen van de error pagina. Hier had ik wel een ander fontawesome icon voor gebruikt. Voor de rest heb ik de navigatiebalk gefixt qua functionaliteit en gekopieerd naar elke template.
 
