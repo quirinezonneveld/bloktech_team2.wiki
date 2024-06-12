@@ -111,9 +111,6 @@ Leuk icoontje
 * Mischa: "Reageert snel en staat altijd klaar om te helpen"
 * Querine: "Laat altijd weten waarmee je bezig bent, je ziet dat je het ook leuk vind om aan te werken. Chill dat je altijd zegt dat je beschikbaar bent en dat we vragen kunnen stellen."
 
-### Persoonlijke notitie 
-* Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
-
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
 Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb geprobeerd de CSS zo op te stellen dat je de class "button" aan het element kan geven en dat de styling dat altijd klopt, ook als er een img of i element in staat.
