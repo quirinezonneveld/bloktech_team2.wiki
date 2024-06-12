@@ -87,8 +87,8 @@ Ik heb er op de donderdag nog naar gekeken, nu lukte het wel. Ik heb elke keer m
 ## Week 7
 ### Wat heb ik deze week gedaan per competentie?
 Ik heb deze week gewerkt aan het toevoegen en het verwijderen van favorieten in de database. Hier had ik veel moeite mee. Ik had eerst veel met ChatGPT gedaan, maar kwam daar niet uit. Ik kwam erachter dat het inladen van de favorieten namelijk waarschijnlijk niet lukte omdat hij te veel requests tegelijk deed en daardoor vast liep. Ik heb geprobeerd dit op te lossen met de module "limiter" en "node-cache", maar deze snapte ik te weinig waardoor ik de code niet goed begreep en daardoor niet goed kon aanpassen. Later kwam ik het idee om een functie te maken die simpel gewoon een timeout stopt tussen de requests. Dit werkte wel meteen. 
-![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/a3fd0b6d-7ead-4a3f-a985-9f94611fd91e)
-![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/67363ec6-e351-4be4-a42a-0b6105d8fd2c)
+* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/a3fd0b6d-7ead-4a3f-a985-9f94611fd91e)
+* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/67363ec6-e351-4be4-a42a-0b6105d8fd2c)
 
 Ik had alleen nog steeds problemen met het verwijderen van de favorieten. Hij verwijderde wel uit de database, maar het lukte niet om de pagina te herladen waar de gebruiker zich op dat moment al bevindt. Uiteindelijk was het gelukt met behulp van de volgende link:
 https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-express-js
