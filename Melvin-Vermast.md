@@ -86,15 +86,15 @@ Ik heb er op de donderdag nog naar gekeken, nu lukte het wel. Ik heb elke keer m
 
 ## Week 7
 ### Wat heb ik deze week gedaan per competentie?
-Ik heb deze week gewerkt aan het toevoegen en het verwijderen van favorieten in de database. Hier had ik veel moeite mee. Ik had eerst veel met ChatGPT gedaan, maar kwam daar niet uit. Ik kwam erachter dat het inladen van de favorieten namelijk waarschijnlijk niet lukte omdat hij te veel requests tegelijk deed en daardoor vast liep. Ik heb geprobeerd dit op te lossen met de module "limiter" en "node-cache", maar deze snapte ik te weinig waardoor ik de code niet goed begreep en daardoor niet goed kon aanpassen. Later kwam ik het idee om een functie te maken die simpel gewoon een timeout stopt tussen de requests. Dit werkte wel meteen. 
-* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/a3fd0b6d-7ead-4a3f-a985-9f94611fd91e)
-* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/67363ec6-e351-4be4-a42a-0b6105d8fd2c)
+Ik heb deze week gewerkt aan het toevoegen en het verwijderen van favorieten in de database. Hier had ik veel moeite mee. Ik had eerst veel met ChatGPT gedaan, maar kwam daar niet uit. Ik kwam erachter dat het inladen van de favorieten namelijk waarschijnlijk niet lukte omdat hij te veel requests tegelijk deed en daardoor vast liep. Ik heb geprobeerd dit op te lossen met de module "limiter" en "node-cache", maar deze snapte ik te weinig waardoor ik de code niet goed begreep en daardoor niet goed kon aanpassen. Later kwam ik het idee om een functie te maken die simpel gewoon een timeout stopt tussen de requests. Dit werkte wel meteen. <br>
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/a3fd0b6d-7ead-4a3f-a985-9f94611fd91e) <br>
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/67363ec6-e351-4be4-a42a-0b6105d8fd2c)
 
 Ik had alleen nog steeds problemen met het verwijderen van de favorieten. Hij verwijderde wel uit de database, maar het lukte niet om de pagina te herladen waar de gebruiker zich op dat moment al bevindt. Uiteindelijk was het gelukt met behulp van de volgende link:
 https://stackoverflow.com/questions/15825333/how-to-reload-current-page-in-express-js
 
-Ik heb deze week ook gewerkt aan het laten zien van de profile afbeelding op elke pagina als een klein icoontje binnen de profielknop rechtsboven in het scherm. Aangezien dit dan bij elke route steeds meegegeven moet worden leek het me handig om dit via een functie te doen die ik elke keer opnieuw kan aanroepen. Dit zou namelijk veel regels code schelen.
-* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/3fef5a9b-6edd-48e8-9843-92a42dd3baa5)
+Ik heb deze week ook gewerkt aan het laten zien van de profile afbeelding op elke pagina als een klein icoontje binnen de profielknop rechtsboven in het scherm. Aangezien dit dan bij elke route steeds meegegeven moet worden leek het me handig om dit via een functie te doen die ik elke keer opnieuw kan aanroepen. Dit zou namelijk veel regels code schelen. <br>
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/3fef5a9b-6edd-48e8-9843-92a42dd3baa5)
 
 Ik heb ook nog gewerkt op de vrijdag ochtend aan het stylen van de error pagina. Hier had ik wel een ander fontawesome icon voor gebruikt. Voor de rest heb ik de navigatiebalk gefixt qua functionaliteit en gekopieerd naar elke template.
 
@@ -119,7 +119,7 @@ Leuk icoontje
 Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb geprobeerd de CSS zo op te stellen dat je de class "button" aan het element kan geven en dat de styling dat altijd klopt, ook als er een img of i element in staat.
 Daarbuiten heb ik ook gewerkt aan het verbeteren van de like button. In eerste instantie werkte tijdens namelijk alleen door op de homepagina te liken en dan bij de profiel pagina weer te disliken, maar dan kon je dus nooit op de homepagina weer disliken. Ik heb de 2 routes samengevoegd naar een gecombineerd route, alleen werkte dit dan nog steeds niet voor de profiel pagina, dus daar gebruik ik dan nog wel de dislike route.
 Ik heb ook een nieuwe route aangemaakt voor de error page, dit ging eerst steeds handmatig, maar het leek me handiger om hier een aparte route voor te maken omdat het dan beter zou werken met de navigatiebalk van die pagina, hij moest namelijk het variabel van IsLoggedIn meekrijgen voor bepaalde knoppen in de nav. Door hiervoor 10 regels code toe te voegen scheelde het ongeveer 45 regels code voor de complete server.js <br>
-Hoe we eerst de errors deden:
+Hoe we eerst de errors deden: <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/60c38e00-02e1-435d-ab3b-f210f14d5c9c)<br>
 Hoe we ze nu doen: <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/c30bb428-141a-4492-aaa1-434e8cb40b47) <br>
