@@ -216,18 +216,3 @@ Waarom: Dan weten we of we al willen filteren op de homepagina.
 # Bronnen
 * CMD methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/concept
 * CMD methods. (z.d.-b). https://cmdmethods.nl/cards/stepping-stones/empathy-map
-
-
-# notities
-
-* homepage
-* overzichtspagina
-* detailpagina
-* zoekpagina
-* inlog pagina
-* registratie pagina
-* Profiel pagina (opgeslagen, matches?)
-* 404 pagina
-
-* Zoek concertmaatjes
-* concerten opslaan
