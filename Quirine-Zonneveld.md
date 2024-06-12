@@ -80,6 +80,7 @@ Herhaal deze structuur voor elke projectweek
 * Like animation
 * Footer (animation with ShaderGradient)
 * Hovers toegvoegd
+* Testvragen
 
 ## Week 7
 * scroll animation
