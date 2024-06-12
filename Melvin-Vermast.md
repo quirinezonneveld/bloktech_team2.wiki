@@ -27,7 +27,7 @@ Karina: "Ik vind dat je heel goed communiceert wat je aan het doen bent"
 Quirine: "Goed dat je op deze manier een basis hebt opgezet"
 Voor Mongo connectie misschien externe hulp nodig.
 
-### Persoonlijke notitie (later verwijderen)
+### Persoonlijke notitie 
 * Project bord in Github vullen met taken
 
 ## Week 5
@@ -60,8 +60,6 @@ Mischa: Het verschilt per situatie van of de backend of frontend handiger is om 
 Karina: "Ik vond het fijn dat je iets liet weten van waar je aan heb gewerkt, dan blijft de rest up to date"
 Quirine: "Fijn dat ik ook die praktische vragen stel"
 
-### Persoonlijke notitie (later verwijderen)
-
 
 
 ## Week 6
@@ -85,8 +83,6 @@ Ik heb er op de donderdag nog naar gekeken, nu lukte het wel. Ik heb elke keer m
 * Quirrine: "Ik vind dat je chill werkt, wat fijn werkt in groepsverband". En het is fijn dat je gewoon laat weten waar je mee bezig bent, en of iets weel of niet lukt. Keep up the good work!"
 * Karina: "Ik vind dat ik altijd bij je terecht kan als ik vragen heb, dat je dan ook meteen onderzoek gaat doen als dat mogelijk is. Dat je goed mogelijkheden afweegt."
 
-### Persoonlijke notitie (later verwijderen)
-* 
 
 ## Week 7
 ### Wat heb ik deze week gedaan per competentie?
@@ -115,7 +111,7 @@ Karina:"Je bent super actief, misschien soms teveel. Je bent altijd bezig met he
 Mischa: "Reageert snel en staat altijd klaar om te helpen"
 Querrine: "Laat altijd weten waarmee je bezig, je ziet dat je het ook leuk vind om aan te vinden. Chill dat je altijd zegt dat je beschikbaar bent en dat we vragen kunnen stellen."
 
-### Persoonlijke notitie (later verwijderen)
+### Persoonlijke notitie 
 * Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
 
 ## Week 8
