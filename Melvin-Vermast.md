@@ -40,13 +40,13 @@ Gecheckte bronnen:
 * Proberen connecten met MongoDB: https://stackoverflow.com/questions/68461978/how-do-i-post-the-contents-of-a-form-to-mongodb-using-js-node-and-express
 
 Ik heb deze week ook gewerkt aan wat extra dingen die te maken hebben met het inloggen en registreren. ChatGPT kon me snel helpen met het er voor zorgen dat elk email adres uniek is door te checken of een ingevuld email adres al in de database staat.
-ChatGPT kon me alleen minder goed helpen bij het ervoor zorgen dat de gebruiker zijn naam kan veranden. De code die hij gaf werkte bij mij niet en gaf mij een error. Na wat onderzoek ben ik op een website gekomen van MongoDB zelf en heb daar wat code gevonden. Ik heb de 2 stukken code gecombineerd en nu werkt het.
+ChatGPT kon me alleen minder goed helpen bij het ervoor zorgen dat de gebruiker zijn naam kan veranden. De code die hij gaf werkte bij mij niet en gaf mij een error. Na wat onderzoek ben ik op een website gekomen van MongoDB zelf en heb daar wat code gevonden. Ik heb de 2 stukken code gecombineerd en nu werkt het. <br>
 updateOne: https://www.mongodb.com/docs/drivers/node/current/usage-examples/updateOne/
 
-Code van ChatGPT:
+Code van ChatGPT: <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/2d2cf9cb-5809-4a89-9267-02b493453d9f)
 
-Combinatie code:
+Combinatie code: <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/9a2df16e-a7d4-4216-bd45-d65d4bde547d)
 
 ### Welke hulpvragen heb ik?
@@ -120,9 +120,9 @@ Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb ge
 Daarbuiten heb ik ook gewerkt aan het verbeteren van de like button. In eerste instantie werkte tijdens namelijk alleen door op de homepagina te liken en dan bij de profiel pagina weer te disliken, maar dan kon je dus nooit op de homepagina weer disliken. Ik heb de 2 routes samengevoegd naar een gecombineerd route, alleen werkte dit dan nog steeds niet voor de profiel pagina, dus daar gebruik ik dan nog wel de dislike route.
 Ik heb ook een nieuwe route aangemaakt voor de error page, dit ging eerst steeds handmatig, maar het leek me handiger om hier een aparte route voor te maken omdat het dan beter zou werken met de navigatiebalk van die pagina, hij moest namelijk het variabel van IsLoggedIn meekrijgen voor bepaalde knoppen in de nav. Door hiervoor 10 regels code toe te voegen scheelde het ongeveer 45 regels code voor de complete server.js <br>
 Hoe we eerst de errors deden:
-* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/60c38e00-02e1-435d-ab3b-f210f14d5c9c)<br>
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/60c38e00-02e1-435d-ab3b-f210f14d5c9c)<br>
 Hoe we ze nu doen: <br>
-* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/c30bb428-141a-4492-aaa1-434e8cb40b47)
-* ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/e10c9a08-a597-4a0a-b624-5a1ce5a46b6e)
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/c30bb428-141a-4492-aaa1-434e8cb40b47) <br>
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/e10c9a08-a597-4a0a-b624-5a1ce5a46b6e)
 
 
