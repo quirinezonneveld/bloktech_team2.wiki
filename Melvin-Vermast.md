@@ -23,8 +23,8 @@ Als team eisen opgesteld, ik kwam met idee om MSCW daarop te gebruiken
 * Is het handig dat ik de .env-example in de github heb staan en dat teamleden dan alleen de waardes even hoeven in te vullen
 
 ### Welke feedback heb ik ontvangen?
-Karina: "Ik vind dat je heel goed communiceert wat je aan het doen bent"
-Quirine: "Goed dat je op deze manier een basis hebt opgezet"
+* Karina: "Ik vind dat je heel goed communiceert wat je aan het doen bent"
+* Quirine: "Goed dat je op deze manier een basis hebt opgezet"
 Voor Mongo connectie misschien externe hulp nodig.
 
 ### Persoonlijke notitie 
@@ -56,9 +56,9 @@ Combinatie code:
 * Vinden jullie het fijner om eerst backend onderdelen te hebben om daar de frontend op te maken, of juist andersom?
 
 ### Welke feedback heb ik ontvangen?
-Mischa: Het verschilt per situatie van of de backend of frontend handiger is om eerst te doen. 
-Karina: "Ik vond het fijn dat je iets liet weten van waar je aan heb gewerkt, dan blijft de rest up to date"
-Quirine: "Fijn dat ik ook die praktische vragen stel"
+* Mischa: Het verschilt per situatie van of de backend of frontend handiger is om eerst te doen. 
+* Karina: "Ik vond het fijn dat je iets liet weten van waar je aan heb gewerkt, dan blijft de rest up to date"
+* Quirine: "Fijn dat ik ook die praktische vragen stel"
 
 
 
@@ -107,11 +107,14 @@ Wat vinden jullie van de huidige stijl van de error pagina en de vervanging van 
 
 ### Welke feedback heb ik ontvangen?
 Leuk icoontje
-Karina:"Je bent super actief, misschien soms teveel. Je bent altijd bezig met het project. Ik vind het goed dat je altijd deelt waarmee je bezig bent, je staat altijd klaar om te helpen. Geeft uitgebreid feedback. Goed dat je altijd een taakverdeling maakt tussen backend en frontend"
-Mischa: "Reageert snel en staat altijd klaar om te helpen"
-Querrine: "Laat altijd weten waarmee je bezig, je ziet dat je het ook leuk vind om aan te vinden. Chill dat je altijd zegt dat je beschikbaar bent en dat we vragen kunnen stellen."
+* Karina:"Je bent super actief, misschien soms teveel. Je bent altijd bezig met het project. Ik vind het goed dat je altijd deelt waarmee je bezig bent, je staat altijd klaar om te helpen. Geeft uitgebreid feedback. Goed dat je altijd een taakverdeling maakt tussen backend en frontend"
+* Mischa: "Reageert snel en staat altijd klaar om te helpen"
+* Querine: "Laat altijd weten waarmee je bezig bent, je ziet dat je het ook leuk vind om aan te werken. Chill dat je altijd zegt dat je beschikbaar bent en dat we vragen kunnen stellen."
 
 ### Persoonlijke notitie 
 * Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
 
 ## Week 8
+### Wat heb ik deze week gedaan per competentie?
+Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb geprobeerd de CSS zo op te stellen dat je de class "button" aan het element kan geven en dat de styling dat altijd klopt, ook als er een <img> of <i> element in staat.
+Daarbuiten heb ik ook gewerkt aan het verbeteren van de like button. In eerste instantie werkte tijdens namelijk alleen door op de homepagina te liken en dan bij de profiel pagina weer te disliken, maar dan kon je dus nooit op de homepagina weer disliken. Ik heb de 2 routes samengevoegd naar een gecombineerd route, alleen werkte dit dan nog steeds niet voor de profiel pagina, dus daar gebruik ik dan nog wel de dislike route.
