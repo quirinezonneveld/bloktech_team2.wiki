@@ -19,7 +19,7 @@ Om mijn aantekeningen gemakkelijk terug te vinden, heb ik een Notion-pagina aang
   
 ## ✨ Week 3
 
-### Ontwikkeling (Wat heb ik deze week gedaan per competentie?)
+### Waar ben ik mee bezig geweest?
 Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en wij een begin konden maken met de opdracht.
 
 * Zelf een repo opgezet voor ons team :)
@@ -41,7 +41,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 ## ✨ Week 4
 
-### Ontwikkeling
+### Waar ben ik mee bezig geweest?
 * Onderzoek gedaan naar de sfeer op evenementen en concerten. Op basis hiervan heb ik sfeerbeelden samengevoegd om een duidelijk beeld te creëren.
 ![Concert Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/concert-sfeerbeelden.png)
 * Vanuit deze sfeerbeelden heb ik webdesign voorbeelden opgezocht waar de event sfeer in terugkomt. Wat mij vooral opviel, is dat deze websites vaak donkere kleuren als basis gebruiken met een velle detailkleur. Daarnaast zijn de websites creatief vormgegeven met grote lettertypes, en komen de gradients veel terug.
@@ -75,6 +75,8 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 5
+
+### Waar ben ik mee bezig geweest?
 * Lo-Fi Wireframes gemaakt voor de homepage, overzichtspagina, detailpagina en de about us pagina, aan de hand van het onderzoek. 
 ![Wireframes](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/wireframes.png)
 * Aan de hand van het Stijlblad heb ik een :root aangemaakt in CSS. Hierdoor kan het gehele team dezelfde waarden gebruiken, waardoor de website consistent wordt. Ook kunnen we hierdoor gemakkelijk iets op de gehele website aanpassen.  
@@ -101,6 +103,8 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 6
+
+### Waar ben ik mee bezig geweest?
 * Ik heb de een route aangemaakt voor de detailpagina en deze opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)
 ![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api.png)
 * Like animation  
@@ -122,6 +126,9 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 7
+
+### Waar ben ik mee bezig geweest?
+
 * scroll animation
 * text content
 * Favicon
@@ -131,7 +138,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 hulpvraag
 * Hamburgermenu
 
-## Feedback
+## Hulp & Feedback
 * Karina: "Je hebt oog voor proporties, alle pagina's die je maakt zijn consistent. Wees niet bang om kritiek te geven of om iemand te vragen iets aan te passen. Leuk dat je altijd een mini presentatie houdt, en altijd visuals hebt om te laten zien. Goed dat je in detail op elementen ingaat en ervoor zorgt dat alles werkend is voordat je pushed."
 * Melvin: "Gemerkt dat opviel dat je meer ging vragen om hulp en meer liet weten waar je mee bezig was"
 * Mischa: "Goed tempootje"
@@ -142,11 +149,14 @@ hulpvraag
 
 
 ## ✨ Week 8
+
+### Waar ben ik mee bezig geweest?
 * like cards -> Melvin
 * responsive
 * Back-up Spline
 * Dev naar de Main gemerged
 
+Hulp & feedback
 
 ***
 
