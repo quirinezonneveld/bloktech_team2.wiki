@@ -80,6 +80,7 @@ De groep vindt dat ik voldoende hulp bied en genoeg feedback geef, dus ik ga de 
 
 Orienteren en begrijpen:
 
+Filters toegevoegd; routing (server) aangepast. Css classes naamgeving aangepast. Responsiviteit zoekbalk aangepast.
 
 
 ### Feedbacksessie
@@ -99,21 +100,77 @@ Deze week heb ik minder gedaan dan vorige week, maar ik ben wel bezig geweest me
 Volgende week zal ik de groep meer laten weten wat ik aan het doen ben.
 
 ## Week 7
+
+### Wat heb ik deze week gedaan per competentie?
+
+Verbeelden en maken:
+Hamburgermenu ontwerp (verticaal) + sluitknop.
+
+
+Prototypen en uitwerken:
+
+Hamburgermenu werkend gemaakt
+
+Zoekfunctie toegevoegd.
+
+Evalueren:
+Functionaliteitstest uitgevoerd met de groep.
+Draaiboek gemaakt voor een test met de doegroepgebruiker.
+
+
+### Feedbacksessie
+
+### Welke hulpvragen heb ik?
+Ik heb een vraag over het stylen en positioneren van de hamburgermenu-knop. Nu heb ik een toggle-knop die bij bepaalde breakpoints anders gepositioneerd moet worden. Is het beter om het zo te laten of een sluitknop voor het menu aan te maken?
+
+Feedback:
+Hoewel dit iets meer code zal opleveren, het is toch beter om een closing-button toe te voegen om problemen met positioneren te voorkomen.
+
+### Welke feedbackvragen heb ik?
+Wat vinden jullie van mijn functioneren tot nu toe?
+
+### Welke feedback heb ik ontvangen?
+
+“Volgens mij loopt alles soepel”, 
+“Fijn dat je werk met API overneemt, maar je kan meer uitleggen over de API.” Mischa. 
+“Fijn dat je wilde helpen met het hamburgermenu”, Quirine.
+
+Ik moet groepsgenoten vaker vragen of zij uitleg willen over mijn gedeelte.
+
+
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
-Deze week heb ik de laatste wijzigingen doorgevoerd.
+Deze week heb ik de laatste wijzigingen doorgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed. 
+
 ### Geen feedbacksessie
 
+
 # Technisch onderzoek
+## Naam onderwerp
+
+Beschrijf het volgende:
+
+* Welk technisch onderwerp heb je onderzocht?
+Werken met Spline
+* Welke bronnen heb je geraadpleegd?
+
+* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
+* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, * verschillende manieren om je data te organiseren etc.
+* Welke oplossing heb je gekozen en waarom?
+
+
 ## Naam onderwerp
 Beschrijf het volgende:
 
 * Welk technisch onderwerp heb je onderzocht?
+Werken met een api
 * Welke bronnen heb je geraadpleegd?
+Ticketmaster api documentatie: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
+Lijst met openbare api's: https://github.com/public-apis/public-apis; 
 * Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
 * Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, * verschillende manieren om je data te organiseren etc.
+Ik heb naar andere api's gekeken. Het blijkt dat zij erg van elkaar kunnen verschillen in inhoud, toegankelijkheid, documentatie, limitaties, prijs etc, wat veel invloed op het ontwerpproces heeft.
 * Welke oplossing heb je gekozen en waarom?
-## Naam onderwerp
 ## Naam onderwerp
 Vul naar behoefte aan met meer onderwerpen
 
