@@ -51,6 +51,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ![Functionele Research](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/research.png)
 * Begin gemaakt aan Lo-Fi Wireframes, Sitemap & Styleblad.
 * Interviewvragen afnemen bij event-liefhebbers en resultaten analyseren.
+* Store verwijderen van Repo
 * Trello op GitHub opgezet (issues/projects)
 
 
@@ -63,10 +64,8 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 * Ik heb samen met Mischa (Front-ender) samengezeten om het stijlblad op te stellen, hierbij kan je denken aan een kleurenpalet (voor zowel dark als light modus), lettertypes, radius, afbeeldingen & merk-elementen.
 ![Stijlblad](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/stijlblad-2.png)
-
-* Karina: "Je luistert goed naar feedback over bijvoorbeeld de auto-layout en de grid. Ook goed dat je feedback hebt gevraagd over de interviewvragen!"
-* 
-
+* Karina: "Je luistert goed naar feedback over bijvoorbeeld de auto-layout en de grid. Ook goed dat je feedback hebt gevraagd over de interviewvragen."
+* Melvin: "Je zou ook nog sfeerbeelden van TicketMaster zelf kunnen opzoeken, en van het overzicht met verschillende functies. Goed bezig, je levert veel op!
 
 
 
@@ -91,6 +90,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ### Hulp & Feedback
+* Vraag gesteld over GitHub, pushen, pull-request & mergen. Melvin heeft mij GitHub Desktop aangeraden
 * Met Karina gekeken naar welke data wij kunnen pakken uit de API voor in de cards, detailpagina en het sorteren. Samen hebben wij een keuze gemaakt in welke data wij gaan toepassen op de website.
 * Melvin: "Wees niet bang om vragen te stellen"
 
@@ -141,6 +141,25 @@ hulpvraag
 * like cards -> Melvin
 * responsive
 * Back-up Spline
+* Dev naar de Main gemerged
+
+
+***
+
+
+## Bronnen  
+Skip to main content:   
+https://www.youtube.com/watch?v=287mLmuamoM   
+https://www.youtube.com/watch?v=jDDaOFr9nqQ  
+
+Scroll-animation:  
+https://www.youtube.com/watch?v=huVJW23JHKQ   
+https://youtu.be/huVJW23JHKQ?si=iJcgi2joHmCez_Jo  
+
+TextContent:  
+https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent  
+
+
 
 
 # Technisch onderzoek
