@@ -81,9 +81,9 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ![Dark/light modus](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
 * Deze week ben ik begonnen met het coderen van de homepage, ik begon hierbij met de navigatiebalk.
 
-* card sliders met buttons gemaakt. Karina heeft de API hierop toegevoegd.
+* card sliders met buttons gemaakt. Karina heeft de API hierop toegevoegd.  
 ![Card](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/card.png)
-* Animatie event slider.
+* Animatie event slider.  
 ![Event Slider](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/slider.png)
 * Background image -> oranje gradient op de pagina's geplaatst.
 
