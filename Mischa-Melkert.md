@@ -62,3 +62,84 @@ Niet-functionele eisen
 
 Deze week hebben we gekeken naar de wireframes en de stijl van de site. Quirine heeft al een goed moodboard gemaakt waardoor we samen hebben gezeten om te kijken wat we willen. Hieruit is een stijlblad gekomen met daarin een donkere en een lichte modus van onze site. Ook hebben we gekeken naar wireframes van de pagina zodat we deze later kunnen laten testen.
 <img width="751" alt="Screenshot 2024-06-13 at 23 42 24" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/3b0972b9-9d10-49df-adf0-ba20fa9c4885">
+
+Feedback:
+
+Goed begin van de wireframes. Juiste standpunten voor de opbouwing van de site.
+
+
+## Week 5
+
+### Wat heb ik deze week gedaan per competentie?
+
+Deze week heb ik gekeken naar de eerste code. Hierin voelde ik mij zelf wat meer op mijn gemak doordat ik eindelijk kon doen waarvoor ik in de les kwam. Ik ben begonnen deze week met inhoud van de pagina's invullen. Bijvoorbeeld de About-us pagina, en een beetje css voor de Log-in pagina. 
+<img width="810" alt="Screenshot 2024-06-13 at 23 48 04" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/36138a00-d003-4b79-903f-69fda00a842e">
+
+Ook heb ik de css van de log in pagina gemaakt maar dit kwam door het mergen telkens een beetje anders uit waardoor het voor mij een moment was om de stylesheet op te schonen door de juiste selectors te gebruiken.
+
+Deze week heb ik ook een test gedaan met een testpersoon die in onze doelgroep viel. Hiervoor was een testplan opgeschreven namelijk onderstaande:
+
+Wanneer je naar de homepagina kijkt, wat denk je te kunnen vinden op deze website?
+Waarom: Deze vraag helpt om te begrijpen of het doel en de inhoud van de website direct duidelijk zijn voor de gebruiker.
+
+Navigatie: Hoe duidelijk vind je de navigatie op de pagina? Weet je wat alles betekent?
+Waarom: Dit helpt om te beoordelen of de navigatie intuïtief is en of de benaming begrijpelijk is voor de gebruiker.
+
+Evenement zoeken: Stel je voor, je wilt een evenement vinden op basis van jouw voorkeuren. Hoe ga je hiernaar op zoek? Onderbouw waarom je deze keuzes maakt.
+Waarom: Hiermee test je de zoekfunctionaliteit en de gebruiksvriendelijkheid van de website bij het uitvoeren hiervan.
+
+Contact: Stel je voor, je hebt een vraag en wilt op zoek naar meer informatie over deze website. Hoe ga je aan de slag?
+Waarom: Deze vraag test hoe gemakkelijk gebruikers contactinformatie kunnen vinden en hoe duidelijk de contactopties zijn.
+
+Verwachte elementen: Zijn er elementen of functies die je verwachtte te vinden maar niet kon vinden?
+Waarom: Dit helpt om te identificeren of er ontbrekende functies zijn die gebruikers wel graag willen terugzien.
+
+Profieloverzicht: Kun je alle belangrijke informatie over jouw account gemakkelijk vinden en begrijpen? Waarom: Dit helpt om te beoordelen of het ontwerp van de accountpagina gebruikersvriendelijk is en of alle essentiële informatie duidelijk wordt gepresenteerd.
+
+Inlogproces: Hoe eenvoudig vind je het om in te loggen op je account? Waarom: Dit helpt om te bepalen of het inlogproces intuïtief en gebruiksvriendelijk is.
+
+Registerproces: Heb je het gevoel dat je gegevens van jezelf mist bij registreren om je bezoek op de website prettier te laten verlopen. Waarom: Stel we zouden bijvoorbeeld voorkeuren van gebruikers hieraan toevoegen dan wil ik graag weten wanneer en waar we dat kunnen vragen.
+
+9: 404-pagina: Weet je wat je moet doen als je op een 404 terecht komt? Waarom: Een 404 moet gebruikers niet afschrikken, hierbij willen we zo goed mogelijk helpen om gebruikers weer terug te krijgen op de werkende site.
+
+10: Homepage: Is het duidelijk dat je meerdere keuzes hebt om welke evenementen je wilt zien? Waarom: Dan weten we of we al willen filteren op de homepagina.
+
+Daar kwamen de volgende punten uit:
+
+1. Op de homepagina denk ik een uitleg te krijgen over de website en een aantal producten.
+
+2. De namen spreken opzich wel voor zich, er zijn niet veel keuzes bovenaan de pagina dus houdt het simpel
+
+3. Toen ik op de homepagina kwam zag ik al een optie om meteen te zoeken. Als ik naar een specifiek evenement zoek dan zoek ik bovenaan de pagina in de zoekbalk.
+
+4. Dan ga ik naar de about us pagina.
+
+5. Ik verwachtte een duidelijker beeld van de evenement pagina te krijgen.
+
+6. In mijn account staan niet heel veel gegevens maar zo veel heb je ook niet nodig lijkt mij.
+
+7. Inloggen is gemakkelijk aangegeven.
+
+8. Nee de nodige informatie voor een account is gevraagd. Misschien is achternaam ook nog overbodig.
+
+9. Ik zou zelf op de home knop drukken of op het logo links boven om terug te gaan naar home.
+
+10. Het zoeken op de home pagina valt het meeste op, daardoor heb ik wat minder opgelet als ik naar beneden scroll.
+
+
+Feedback: 
+Log-in pagina ziet er goed en functioneel al uit. Is snel afgemaakt. Ook goed gekeken naar responsiveness.
+
+## Week 6
+
+### Wat heb ik deze week gedaan per competentie?
+
+Deze week heb ik me gefocust op de all-events pagina. Er is namelijk een filter div waarin meerdere opties staan om in te filteren alleen is het belangrijk dat dit op elk formaat scherm mooi uit komt. Dat heb ik als volgt gedaan:
+<img width="405" alt="Screenshot 2024-06-13 at 23 55 26" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/73b0b62e-b7e9-4518-94e1-cdcf532e749f">
+<img width="260" alt="Screenshot 2024-06-13 at 23 55 20" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/5b0ad5aa-0c62-490c-859d-efc55f7381d2">
+
+
+Ik heb gebruik gemaakt van media queries om ervoor te zorgen dat het soepeltjes verloopt:
+<img width="476" alt="Screenshot 2024-06-13 at 23 56 10" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/f3aea75b-fda0-4c33-9615-9a7615d7850d">
+<img width="846" alt="Screenshot 2024-06-13 at 23 56 03" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/e5ae2f78-6514-45ea-893a-b4cb1957d5e9">
+
