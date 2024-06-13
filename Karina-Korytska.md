@@ -80,7 +80,7 @@ De groep vindt dat ik voldoende hulp bied en genoeg feedback geef, dus ik ga de 
 
 Orienteren en begrijpen:
 
-Filters toegevoegd; routing (server) aangepast. Css classes naamgeving aangepast. Responsiviteit zoekbalk aangepast.
+Filters toegevoegd; routing (server) aangepast. Css classes naamgeving aangepast. Responsiviteit en layout zoekbalk aangepast.
 
 
 ### Feedbacksessie
@@ -104,7 +104,7 @@ Volgende week zal ik de groep meer laten weten wat ik aan het doen ben.
 ### Wat heb ik deze week gedaan per competentie?
 
 Verbeelden en maken:
-Hamburgermenu ontwerp (verticaal) + sluitknop.
+Hamburgermenu ontwerp (verticale sectie) + sluitknop.
 
 
 Prototypen en uitwerken:
@@ -140,7 +140,7 @@ Ik moet groepsgenoten vaker vragen of zij uitleg willen over mijn gedeelte.
 
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
-Deze week heb ik de laatste wijzigingen doorgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed. 
+Deze week heb ik de laatste wijzigingen doorgevoerd. Functionaliteitstest gezamenlijk met de groep uitgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed. 
 
 ### Geen feedbacksessie
 
@@ -190,5 +190,10 @@ Beschrijf het volgende:
 * Op welke manieren heb je je prototype geevalueerd? Benoem gebruikte [CMD methods](https://cmdmethods.nl/)
 Ik heb een draaiboek opgesteld en het product met een doelgroepgebruiker getest m.b.v. thinking aloud methode. Daarnaast heb ik met de groep het product gezamenlijk getest op alle noodzakelijke functionaliteit, waar ik een paar problemen (met responsiviteit en een bug bij het toevoegen aan favorieten) heb gevonden
 * Beschrijf de aanpak van je test / evaluatie
+Ik heb de elke pagina van de app getest in browser op errors en responsiviteit. Ook heb ik gekeken of er dingen uit het lijstje met eisen ontbreken en of alle knopen het wel doen.
+Daarnaast heb ik een usability test uitgevoerd met een doelgroepgebruiker. Hoewel er te weinig tijd is voor veranderingen, zal ik de resultaten gebruiken voor de evaluatie van het ontwerp.
 * Beschrijf de resultaten van je test / evaluatie
+De tests lieten zien dat er enige problemen waren met responsiviteit. Dit heeft ertoe geleid dat iedereen die verantwoordelijk was voor de ene of andere pagina dit gingen fixen. Daarnast werden er problemen tijdens het aanpassen van de navigatie van de header op verschillende pagina's. Melvin gaf tips hoe ik deze fouten kan oplossen.
+De usability test heeft bevestigt dat de website zijn hoofddoel bereikt, maar nog niet optimaal genoeg is om het product te verkopen. Er ontbreken gegevens die de gebruiker graag op de website had willen zien. Wij missen: evenementenbeschrijving, beschikbaarheid per prijs, exacte tijd en data, de duur. De gebruiker zou graag evenementen in Nederland willen zien, dit vindt hij relevanter. Ook ontbreekt er een like knop op de detailpagina.
 * Hoe ga je deze resultaten gebruiken om je prototype verder te verbeteren? Elk teamlid maakt een eigen persoonlijke pagina.
+De laatste tests hebben veel informatie opgeleverd. Helaas is het niet mogelijk om alles te verwerken vanwege de naderende deadline. De bovengenoemde punten zouden wij willen verwerken als we meer tijd hadden. Toch vind ik dat wij een mooie mvp hebben opgeleverd.
