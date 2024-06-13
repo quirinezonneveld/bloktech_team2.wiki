@@ -29,7 +29,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Interview vragen opgesteld, om grip en een beter beeld te krijgen op het probleem.
 
 
-### Hulp- en feedbackvragen (ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.)
+### Hulp & feedback (ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.)
 * Ik had interview vragen opgesteld, en hier feedback op gevraagd bij mijn groepje. Karina had mij hierbij feedback gegeven met een aantal aanvullingen met betrekking tot het gebruikersgemak. Deze feedback heb ik verwerkt en daarna nog een laatste check gedaan bij mijn groepje. Toen alle vragen compleet waren, was het tijd om de interviews af te nemen.
 
 
@@ -47,25 +47,22 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ![Webdesign Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/webdesign-sfeerbeelden.png)
 * Ideeën opgedaan voor animation mogelijkheden. Ook heb ik een woordweb met sfeerwoorden gemaakt, zodat we een overzicht hebben over wat er allemaal komt kijken bij een event en wij hierdoor ons project een bijpassende naam kunnen geven.
 ![Animation Ideeën & Sfeerwoorden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/animation-sfeerwoorden.png)
-* Onderzoek gebruiksvriendelijke applicaties. Ik heb gekeken naar andere bedrijven/concurrenten, om te zien hoe hun navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit zien.
-
-* Design: begin gemaakt aan Lo-Fi Wireframes, Sitemap & Stylesheet.
+* Onderzoek gebruiksvriendelijke applicaties. Ik heb gekeken naar andere bedrijven/concurrenten, om te zien hoe hun navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit zien.  
+![Functionele Research](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/research.png)
+* Begin gemaakt aan Lo-Fi Wireframes, Sitemap & Styleblad.
 * Interviewvragen afnemen bij event-liefhebbers en resultaten analyseren.
 * Trello op GitHub opgezet (issues/projects)
 
 
+### Hulp & Feedback
+* Om de opbouw van de website overzichtelijk te houden, heb ik hulp gevraagd aan mijn team om samen de opbouw van de website vast te leggen in een Sitemap. Hierdoor weten we welke pagina's we gaan maken en kunnen we vanuit hier taken verdelen.
+![Sitemap](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/sitemap.png)
+* Aan de hand van de sfeerwoorden die ik heb gemaakt, hebben we samen een naam vastgesteld, namelijk 'Ticket+'.
 
-### Vragen
-* Sitemap (hulp nodig van het gehele team voor de opbouw van de website)   
-* Aan de hand van de sfeerwoorden die ik heb gemaakt, gezamelijk naam & logo bedenken
-* Onderzoek delen en bespreken, en hier hun mening over vragen
-* sfeerbeelden -> sommige mensen vinden light fijner
-* Paginastructuur Wireframes
-* Gitignore
-* Stylesheet (kleurenpalet)
-* Wiki image toevoegen
+* Mijn onderzoek delen en bespreken, en hier hun mening over vragen. Na het laten zien van de sfeerbeelden gaf Karina mij als tip dat er ook mensen zijn die juist een lichte website fijner vinden. Daarom hebben we er als team voor besloten om onze website in zowel dark als light modus te creëren. Hierdoor krijgt iedereen de versie van de website te zien, die ze zelf het fijnst vinden om te bekijken.
 
-### Feedback
+* Ik heb samen met Mischa (Front-ender) samengezeten om het stijlblad op te stellen, hierbij kan je denken aan een kleurenpalet (voor zowel dark als light modus), lettertypes, radius, afbeeldingen & merk-elementen.
+![Stijlblad](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/stijlblad-2.png)
 
 
 
@@ -75,16 +72,20 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 5
-* Lo-Fi Wireframes. 
+* Lo-Fi Wireframes gemaakt voor de homepage, overzichtspagina, detailpagina en de about us pagina. 
 ![Wireframes](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/wireframes.png)
-* :root aangemaakt  
-* Dark/light modes ingesteld. 
-![Stijlblad](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/stijlblad-2.png)
+* Aan de hand van het Stijlblad heb ik een :root aangemaakt in CSS.  
+* Dark/light modus ingesteld.  
+![Dark/light modus](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
 * homepage
 * card sliders with buttons
 * event slider
 * Background image
 
+
+
+### Hulp & Feedback
+* Met karina gekeken naar welke data wij kunnen pakken uit de API voor in de cards, detailpagina en het sorteren. Samen hebben wij een keuze gemaakt in welke data wij gaan toepassen op de website.
 
 
 ***
