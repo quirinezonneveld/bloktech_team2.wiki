@@ -24,12 +24,13 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 * Zelf een repo opgezet voor ons team :)
 * Onderzoek gedaan: Beschrijving van mogelijke concepten uitgeschreven, onderbouwde keuze voor definitief concept uitgeschreven, beschrijving van de doelgroep.
-* Empathy Map opgesteld (say & do, hear, see, think & feel, pains en gains).
+* Empathy Map opgesteld (say & do, hear, see, think & feel, pains en gains).  
+![Empathy Map](assets/empathy-map.png)
 * Interview vragen opgesteld, om grip en een beter beeld te krijgen op het probleem.
 
 
 ### Hulp- en feedbackvragen (ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.)
-* interview vragen
+* Ik had interview vragen opgesteld, en hier feedback op gevraagd bij mijn groepje. Karina had mij hierbij feedback gegeven met een aantal aanvullingen met betrekking tot het gebruikersgemak. Deze feedback heb ik verwerkt en daarna nog een laatste check gedaan bij mijn groepje. Toen alle vragen compleet waren, was het tijd om de interviews af te nemen.
 
 
 
@@ -40,13 +41,22 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ## ✨ Week 4
 
 ### Ontwikkeling
-* Onderzoek: concert sfeerbeelden, webdesign sfeerbeelden, animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
-* Design: Lo-Fi Wireframes begonnen, Sitemap begonnen, Stylesheet begonnen.
-* Interviewvragen afnemen en analyseren
+* Onderzoek: event/concert sfeerbeelden 
+![Concert Sfeerbeelden](assets/concert-sfeerbeelden.png)
+* webdesign sfeerbeelden,   
+![Webdesign Sfeerbeelden](assets/webdesign-sfeerbeelden.png)
+* animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
+![Animation Ideeën & Sfeerwoorden](assets/animation-sfeerwoorden.png)
+* Onderzoek gebruiksvriendelijke applicaties (hoe zien navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit bij andere bedrijven). 
+
+* Design: begin gemaakt aan Lo-Fi Wireframes, Sitemap & Stylesheet.
+* Interviewvragen afnemen bij event-liefhebbers en resultaten analyseren
 * Trello op GitHub opgezet
 
+
+
 ### Vragen
-* Sitemap (hulp nodig van het gehele team voor de opbouw van de website)
+* Sitemap (hulp nodig van het gehele team voor de opbouw van de website)   
 * Aan de hand van de sfeerwoorden die ik heb gemaakt, gezamelijk naam & logo bedenken
 * Onderzoek delen en bespreken, en hier hun mening over vragen
 * Paginastructuur Wireframes
@@ -96,6 +106,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * text content
 * Favicon
 * Like pop-up
+* Go to main content button
 
 hulpvraag
 * Hamburgermenu
