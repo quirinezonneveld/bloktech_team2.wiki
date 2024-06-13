@@ -9,7 +9,7 @@ Daarom ben ik helemaal de tech-wereld ingedoken door alle nieuwe termen op te zo
 
 Om mijn aantekeningen gemakkelijk terug te vinden, heb ik een Notion-pagina aangemaakt waar ik een aantal dingen heb genoteerd om later op terug te kunnen kijken.
 
-👉 Via deze link zou je een kijkje kunnen nemen :)
+👉 Via [deze link](https://nonstop-sesame-e82.notion.site/blok-tech-cedff013a05b4f38bdbbe97546158078?pvs=4) zou je een kijkje kunnen nemen :)
   
   
 
@@ -43,13 +43,13 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ### Ontwikkeling
 * Onderzoek gedaan naar de sfeer op evenementen en concerten. Op basis hiervan heb ik sfeerbeelden samengevoegd om een duidelijk beeld te creëren.
 ![Concert Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/concert-sfeerbeelden.png)
-* Vanuit deze sfeerbeelden heb ik webdesign voorbeelden opgezocht waar de event sfeer in terugkomt. Wat mij vooral opviel, is dat deze websites vaak donkere kleuren als basis gebruiken met een velle detailkleur gebruiken. Daarnaast zijn de websites speels vormgegeven met grote lettertypes, en komen de gradients veel terug.
+* Vanuit deze sfeerbeelden heb ik webdesign voorbeelden opgezocht waar de event sfeer in terugkomt. Wat mij vooral opviel, is dat deze websites vaak donkere kleuren als basis gebruiken met een velle detailkleur. Daarnaast zijn de websites creatief vormgegeven met grote lettertypes, en komen de gradients veel terug.
 ![Webdesign Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/webdesign-sfeerbeelden.png)
 * Ideeën opgedaan voor animation mogelijkheden. Ook heb ik een woordweb met sfeerwoorden gemaakt, zodat we een overzicht hebben over wat er allemaal komt kijken bij een event en wij hierdoor ons project een bijpassende naam kunnen geven.
 ![Animation Ideeën & Sfeerwoorden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/animation-sfeerwoorden.png)
 * Onderzoek gebruiksvriendelijke applicaties. Ik heb gekeken naar andere bedrijven/concurrenten, om te zien hoe hun navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit zien.  
 ![Functionele Research](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/research.png)
-* Begin gemaakt aan Lo-Fi Wireframes, Sitemap & Styleblad.
+* Begin gemaakt aan Lo-Fi Wireframes, Sitemap & Stijlblad.
 * Interviewvragen afnemen bij event-liefhebbers en resultaten analyseren.
 * Store verwijderen van Repo
 * Trello op GitHub opgezet (issues/projects)
@@ -64,7 +64,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 * Ik heb samen met Mischa (Front-ender) samengezeten om het stijlblad op te stellen, hierbij kan je denken aan een kleurenpalet (voor zowel dark als light modus), lettertypes, radius, afbeeldingen & merk-elementen.
 ![Stijlblad](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/stijlblad-2.png)
-* Karina: "Je luistert goed naar feedback over bijvoorbeeld de auto-layout en de grid. Ook goed dat je feedback hebt gevraagd over de interviewvragen."
+* Karina: "Je luistert goed naar feedback (bijvoorbeeld de auto-layout en de grid). Ook goed dat je feedback hebt gevraagd over de interviewvragen."
 * Melvin: "Je zou ook nog sfeerbeelden van TicketMaster zelf kunnen opzoeken, en van het overzicht met verschillende functies. Goed bezig, je levert veel op!
 
 
@@ -81,16 +81,16 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ![Dark/light modus](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
 * Deze week ben ik begonnen met het coderen van de homepage, ik begon hierbij met de navigatiebalk.
 
-* card sliders met buttons gemaakt. Karina heeft de API hierop toegevoegd.  
+* Card sliders met behulp van buttons gemaakt.  
 ![Card](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/card.png)
 * Animatie event slider.  
 ![Event Slider](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/slider.png)
-* Background image -> oranje gradient op de pagina's geplaatst.
+* Background image: oranje gradient op de pagina's geplaatst.
 
 
 
 ### Hulp & Feedback
-* Vraag gesteld over GitHub, pushen, pull-request & mergen. Melvin heeft mij GitHub Desktop aangeraden
+* Vraag gesteld over GitHub, pushen, pull-request & mergen. Melvin heeft mij GitHub Desktop aangeraden, welke ik nu gebruik.
 * Met Karina gekeken naar welke data wij kunnen pakken uit de API voor in de cards, detailpagina en het sorteren. Samen hebben wij een keuze gemaakt in welke data wij gaan toepassen op de website.
 * Melvin: "Wees niet bang om vragen te stellen"
 
@@ -100,17 +100,19 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 6
-* detailpagina, gegevens ingeladen uit API.
+* Ik heb de detailpagina opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)
 ![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api.png)
-* Like animation
-* Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken.
+* Like animation  
 
-* Hovers toegevoegd
+* Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken. Maar na verschillende effecten uitgetest te hebben, ben ik erg blij met het resultaat!
+![Footer](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/footer.png)
+* Hovers toegevoegd op buttons en links.
 * Testvragen gemaakt over zelfgemaakte Wireframes. Ook heb ik aan het team gevraagd of de back-end iets wilde testen.
 
 
 ### Hulp & Feedback
-* detail -> back-up
+* Omdat ik het erg lastig vind om de website responsive te maken, krijg ik een aantal goede tips van Karina.
+* Na het laten zien van de detail page, kreeg ik als feedback om ook rekening te houden voor wanneer er data ontbreekt. Daarom heb ik een back-up gezet in de code, aan de hand van if else statements.  
 
 
 ***
