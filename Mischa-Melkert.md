@@ -143,3 +143,27 @@ Ik heb gebruik gemaakt van media queries om ervoor te zorgen dat het soepeltjes 
 <img width="476" alt="Screenshot 2024-06-13 at 23 56 10" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/f3aea75b-fda0-4c33-9615-9a7615d7850d">
 <img width="846" alt="Screenshot 2024-06-13 at 23 56 03" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/e5ae2f78-6514-45ea-893a-b4cb1957d5e9">
 
+Ook de login pagina was na afgelopen week gefixt. Door de merging in github kwam er met regelmaat een probleem dat er css stijlen overschreven werden. De selectors zijn nu allemaal recht getrokken waardoor de login pagina er als volgt uit ziet:
+<img width="371" alt="Screenshot 2024-06-13 at 23 58 52" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/901e65c5-6733-4712-8f67-4f9489ae0c59">
+<img width="505" alt="Screenshot 2024-06-13 at 23 58 42" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/e7e572a9-0b51-47f1-963d-f332d04e5a77">
+<img width="849" alt="Screenshot 2024-06-13 at 23 58 30" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/02e9633d-6e2b-448c-9958-cf95baeb43e0">
+<img width="917" alt="Screenshot 2024-06-13 at 23 58 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/e2a136b7-c3e0-4663-b777-b3014c0342a8">
+
+Feedback: 
+De responsiveness pak je goed op. De content is goed aangevuld zodat we lekker aan de slag kunnen nu.
+
+
+## Week 7
+
+### Wat heb ik deze week gedaan per competentie?
+
+Dit was voor mij de grootste experiment week doordat ik ging kijken naar de loading state. Ik begon met een loading state die ik maakte als SVG.
+
+![microphone-_1_ (1)css](https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/27e709dc-5004-4139-8e63-0d376bdbd79d)
+
+Deze was in progress totdat ik bedacht dat ik wel iets met de API wilde uitwerken. Daarvoor heb ik een afbeelding laten draaien uit de API maar die werkte voor mij ook nog niet helemaal.
+
+Uiteindelijk ben ik met de volgende opgekomen. Het ticket+ logo in beeld met daarachter evenement afbeeldingen die er achter vandaan komen.
+<img width="789" alt="Screenshot 2024-06-14 at 00 05 39" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/d8cd924c-1f7a-46b7-b8c8-eca0fb4a9fee">
+
+Ook was de code voor mij volledig nieuw 
