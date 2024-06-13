@@ -152,6 +152,8 @@ Ook de login pagina was na afgelopen week gefixt. Door de merging in github kwam
 Feedback: 
 De responsiveness pak je goed op. De content is goed aangevuld zodat we lekker aan de slag kunnen nu.
 
+Een andere feedback punt op mijn samenwerking was dat ik wat meer moest tonen waar ik mee bezig was en meer moet durven vragen.
+
 
 ## Week 7
 
@@ -166,4 +168,33 @@ Deze was in progress totdat ik bedacht dat ik wel iets met de API wilde uitwerke
 Uiteindelijk ben ik met de volgende opgekomen. Het ticket+ logo in beeld met daarachter evenement afbeeldingen die er achter vandaan komen.
 <img width="789" alt="Screenshot 2024-06-14 at 00 05 39" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/d8cd924c-1f7a-46b7-b8c8-eca0fb4a9fee">
 
-Ook was de code voor mij volledig nieuw 
+Ook was de code voor mij volledig nieuw ik dacht namelijk dat ik mijn code af had totdat ik besefte dat ik er gewoon een setTimeOut functie in had waardoor je eigenlijk een geforceerder laadscherm maakte.
+<img width="631" alt="Screenshot 2024-06-14 at 00 07 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/45b94dd1-eeb9-4edc-9937-a220e505a2bd">
+
+Uiteraard was dit niet de bedoeling en heb ik de volgende code geschreven:
+<img width="715" alt="Screenshot 2024-06-14 at 00 08 20" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/86ac8e92-b17f-4986-9028-eb9d61983208">
+
+Hierin maak je gebruik van de async, await en fetch functie waardoor je in de tijd dat de API gefetched wordt je het laad scherm toont.
+
+Feedback:
+Lekker bezig geweest, profiel pagina en inlog en registratie is top.
+Overzicht gecreëerd, en getest.
+Meer actiever dan afgelopen week. Goed feedback opgepakt ook met classes veranderen. 
+
+Meer experimenteren.
+
+## Week 8
+
+### Wat heb ik deze week gedaan per competentie?
+
+Het einde is al in zicht en nu is het moment om nog belangrijke toevoegingen te doen. Het belangrijkste is een card-grid op de All-events pagina. Hier staat nu nog een slider in zoals het begin maar deze moet beter uitgewerkt worden. 
+
+Hiervoor heb ik als eerst een grid gemaakt met daarin de cards. deze worden op groot beeld met 4 naast elkaar getoond. Daarna was het voor mij belangrijk om te kijken naar de responsiveness aangezien ik daar meer mee bezig ben op de site.
+
+Daaruit is het volgende uitgekomen:
+<img width="557" alt="Screenshot 2024-06-13 at 22 27 42" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/4f2a976c-9ac4-4575-9686-67bb58d24641">
+<img width="811" alt="Screenshot 2024-06-13 at 22 27 31" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/5d81a29e-fe04-4e18-9e79-c6b196ee5144">
+<img width="1166" alt="Screenshot 2024-06-13 at 22 27 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/8ba97a95-8bf3-4aba-885c-d591df00451b">
+
+<img width="460" alt="Screenshot 2024-06-13 at 22 43 08" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/3c1a84ee-50f9-41c7-b164-5ee0296becc1">
+<img width="413" alt="Screenshot 2024-06-13 at 22 42 47" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/d17218c4-389d-4084-9950-e12991650aca">
