@@ -50,8 +50,8 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Onderzoek gebruiksvriendelijke applicaties (hoe zien navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit bij andere bedrijven). 
 
 * Design: begin gemaakt aan Lo-Fi Wireframes, Sitemap & Stylesheet.
-* Interviewvragen afnemen bij event-liefhebbers en resultaten analyseren
-* Trello op GitHub opgezet
+* Interviewvragen afnemen bij event-liefhebbers en resultaten analyseren.
+* Trello op GitHub opgezet (issues/projects)
 
 
 
@@ -113,7 +113,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 hulpvraag
 * Hamburgermenu
 
-
+##
 
 ***
 
