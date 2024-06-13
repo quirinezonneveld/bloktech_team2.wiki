@@ -24,7 +24,7 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
   
   
 ## ✨ Week 1 & 2
-In de eerste twee weken heb ik mij tijdens en naast de lessen gefocust op het bijspijkeren van mijn basiskennis. Ik merkte namelijk tijdens de lessen dat ik het lastig vond om de stof te begrijpen omdat zoveel informatie nieuw voor mij was.
+In de eerste twee weken heb ik mij tijdens en naast de lessen gefocust op het **bijspijkeren van mijn basiskennis**. Ik merkte namelijk tijdens de lessen dat ik het lastig vond om de stof te begrijpen omdat zoveel informatie nieuw voor mij was.
 
 Daarom ben ik helemaal de tech-wereld ingedoken door alle nieuwe termen op te zoeken, rond te vragen, mij in te lezen, tutorials te volgen en natuurlijk de les oefenopdrachten te maken.
 
@@ -41,18 +41,20 @@ Om mijn aantekeningen gemakkelijk terug te vinden, heb ik een Notion-pagina aang
 ## ✨ Week 3
 
 ### Ontwikkeling (Wat heb ik deze week gedaan per competentie?)
-Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa), en wij een begin konden maken1 met de opdracht.
+Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en wij een begin konden maken met de opdracht.
 
-* Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
-* Repo opgezet
+* Zelf een repo opgezet voor ons team :)
+* Onderzoek gedaan: Beschrijving van mogelijke concepten uitgeschreven, onderbouwde keuze voor definitief concept uitgeschreven, beschrijving van de doelgroep.
+* Empathy Map opgesteld (say & do, hear, see, think & feel, pains en gains).
+* Interview vragen opgesteld, om grip en een beter beeld te krijgen op het probleem.
 
 
 ### Hulp- en feedbackvragen (ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.)
 * interview vragen
 
 
-### Feedback
 
+***
 
 
 
@@ -63,17 +65,21 @@ Herhaal deze structuur voor elke projectweek
 * Wireframes Lo-Fi
 ### Welke hulpvragen heb ik?
 ### Welke feedbackvragen heb ik?
-### Welke feedback heb ik ontvangen?
+### Feedback
+* Interviewvragen
+* Onderzoek
 
 ### Persoonlijke notitie (later verwijderen)
 * Onderzoek: concert sfeerbeelden, webdesign sfeerbeelden, animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
 * Design: wireframes begonnen, sitemap begonnen, stylesheet begonnen,
-* Interview vragen
+* Interview vragen opgesteld
 * Trello op GitHub opgezet
 * :root aangemaakt
 * Dark/light modes ingesteld
 
 
+
+***
 
 
 
@@ -83,6 +89,12 @@ Herhaal deze structuur voor elke projectweek
 * event slider
 * Background image
 
+
+
+***
+
+
+
 ## ✨ Week 6
 * detailpage, gegevens ingeladen uit API
 * Like animation
@@ -90,13 +102,26 @@ Herhaal deze structuur voor elke projectweek
 * Hovers toegvoegd
 * Testvragen
 
+
+
+***
+
+
+
 ## ✨ Week 7
 * scroll animation
 * text content
 * Favicon
 * Like pop-up
 
-* 
+hulpvraag
+* Hamburgermenu
+
+
+
+***
+
+
 
 ## ✨ Week 8
 * like cards
