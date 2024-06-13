@@ -86,7 +86,10 @@ Ik heb er op de donderdag nog naar gekeken, nu lukte het wel. Ik heb elke keer m
 
 ## Week 7
 ### Wat heb ik deze week gedaan per competentie?
-Ik heb deze week gewerkt aan het toevoegen en het verwijderen van favorieten in de database. Hier had ik veel moeite mee. Ik had eerst veel met ChatGPT gedaan, maar kwam daar niet uit. Ik kwam erachter dat het inladen van de favorieten namelijk waarschijnlijk niet lukte omdat hij te veel requests tegelijk deed en daardoor vast liep. Ik heb geprobeerd dit op te lossen met de module "limiter" en "node-cache", maar deze snapte ik te weinig waardoor ik de code niet goed begreep en daardoor niet goed kon aanpassen. Later kwam ik met het idee om een functie te maken die simpel gewoon een timeout stopt tussen de requests. Dit werkte wel meteen. <br>
+Ik heb deze week gewerkt aan het toevoegen en het verwijderen van favorieten in de database. Hier had ik veel moeite mee. Ik had eerst veel met ChatGPT gedaan, maar kwam daar niet uit. Ik kwam erachter dat het inladen van de favorieten namelijk waarschijnlijk niet lukte omdat hij te veel requests tegelijk deed en daardoor vast liep. Ik heb geprobeerd dit op te lossen met de module "limiter" en "node-cache", maar deze snapte ik te weinig waardoor ik de code niet goed begreep en daardoor niet goed kon aanpassen. Ik had wat gegoogled en kwam op deze stackoverflow pagina terecht:
+<br>
+https://stackoverflow.com/questions/39256689/how-to-slow-down-this-node-looping-http-request <br>
+Deze gebruikte setTimeOut om wat meer tijd te gunnen tussen de requests. Met wat hulp van ChatGPT kwam hier een functie uit die ervoor zorgde dat het daarna wel werkte.
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/a3fd0b6d-7ead-4a3f-a985-9f94611fd91e) <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/67363ec6-e351-4be4-a42a-0b6105d8fd2c)
 
