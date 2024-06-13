@@ -125,6 +125,6 @@ Hoe we ze nu doen: <br>
 Deze week heb ik ook nog veel geholpen met het oplossen van merge conflicts en bugs in het algemeen bij teamgenoten. Ik heb ook de ReadMe geschreven op de woensdag. Ik had even aan ChatGPT gevraagd wat er gebruikelijk is om in een README te zetten in combinatie met die informatie van deze link: <br>
 https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
 
-Nadat ik de kopjes had een wat hulp met markdown van ChatGPT heb ik zelf de informatie gevuld.
+Nadat ik de kopjes had met wat hulp voor markdown van ChatGPT, heb ik zelf de informatie gevuld binnen de kopjes.
 
 
