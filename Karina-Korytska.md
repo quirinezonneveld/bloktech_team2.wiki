@@ -18,9 +18,20 @@ Deze week waren wij nog bezig met de theorie en hebben alleen een api gekozen.
 
 Orienteren en begrijpen:
 
-Functionele-en niet-functionele eisen opgesteld. Klein onderzoek verricht naar inspiratie voor het ontwerp. Idee om 3d elementen te gebruiken uitgewerkt. Onderzoek naar 3d in browser verricht (Three.js vs Spline). Three.js vind ik moeilijk en ik ben niet bereid om daar moeite in te stoppen vanwege de grootte van het project. Spline in tegendeel bevat nauwelijks code en is relatief makkelijk aan te sluiten.
+Functionele-en niet-functionele eisen opgesteld. 
+<img width="777" alt="Screenshot 2024-06-14 at 01 46 56" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/3b20a461-af03-4c5a-b207-ddad19053bfc">
+<img width="802" alt="Screenshot 2024-06-14 at 01 47 23" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b9aecba9-cdd4-4f2f-a09d-6712a687cd3e">
+
+Klein onderzoek verricht naar inspiratie voor het ontwerp. 
+<img width="695" alt="Screenshot 2024-06-14 at 01 48 29" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/e338ea49-6049-4cb2-b56f-11c3cfd192ca">
+
+Idee om 3d elementen te gebruiken uitgewerkt. Onderzoek naar 3d in browser verricht (Three.js vs Spline). Three.js vind ik moeilijk en ik ben niet bereid om daar moeite in te stoppen vanwege de grootte van het project. Spline in tegendeel bevat nauwelijks code en is relatief makkelijk aan te sluiten.
 Ticketmaster api aan de praat gekregen, beoordeeld of deze werkt en voldoende informatie geeft, zoals type evenement, artiest, locatie etc. (Postman). 
+<img width="1435" alt="Screenshot 2024-06-14 at 01 52 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b2a059dc-67f6-4d30-b237-5549a4d7506e">
 Frames met grid in Figma opgezet voor consistentie van het ontwerp. Structuur van de homepagina en elementen op papier uitgetekend voor de frontend.
+![20240614_003358](https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b74de7e3-2faf-4ef8-b2d4-5d93aee8eb06)
+
+
 
 ### Feedbacksessie
 Deze week waren wij nog bezig met de theorie en hebben alleen een api gekozen.
