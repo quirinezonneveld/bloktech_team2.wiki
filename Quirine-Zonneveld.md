@@ -25,7 +25,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Zelf een repo opgezet voor ons team :)
 * Onderzoek gedaan: Beschrijving van mogelijke concepten uitgeschreven, onderbouwde keuze voor definitief concept uitgeschreven, beschrijving van de doelgroep.
 * Empathy Map opgesteld (say & do, hear, see, think & feel, pains en gains).  
-![Empathy Map](assets/empathy-map.png)
+![Empathy Map](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/empathy-map.png)
 * Interview vragen opgesteld, om grip en een beter beeld te krijgen op het probleem.
 
 
@@ -42,11 +42,11 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 ### Ontwikkeling
 * Onderzoek: event/concert sfeerbeelden   
-![Concert Sfeerbeelden](assets/concert-sfeerbeelden.png)
+![Concert Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/concert-sfeerbeelden.png)
 * webdesign sfeerbeelden,   
-![Webdesign Sfeerbeelden](assets/webdesign-sfeerbeelden.png)
+![Webdesign Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/webdesign-sfeerbeelden.png)
 * animation ideeën opgedaan, Naam & logo (sfeerwoorden),   
-![Animation Ideeën & Sfeerwoorden](assets/animation-sfeerwoorden.png)
+![Animation Ideeën & Sfeerwoorden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/animation-sfeerwoorden.png)
 * Onderzoek gebruiksvriendelijke applicaties (hoe zien navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit bij andere bedrijven). 
 
 * Design: begin gemaakt aan Lo-Fi Wireframes, Sitemap & Stylesheet.
@@ -75,10 +75,10 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 ## ✨ Week 5
 * Lo-Fi Wireframes. 
-![Wireframes](assets/wireframes.png)
+![Wireframes](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/wireframes.png)
 * :root aangemaakt  
 * Dark/light modes ingesteld. 
-![Stijlblad](assets/stijlblad-2.png)
+![Stijlblad](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/stijlblad-2.png)
 * homepage
 * card sliders with buttons
 * event slider
