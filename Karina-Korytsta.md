@@ -151,12 +151,18 @@ Deze week heb ik de laatste wijzigingen doorgevoerd. Samen met Quirine naar resp
 Beschrijf het volgende:
 
 * Welk technisch onderwerp heb je onderzocht?
-Werken met Spline
+Werken met 3D op de websites
 * Welke bronnen heb je geraadpleegd?
-
+website van Spline: https://spline.design/;
+https://viewer.spline.design/;
+https://docs.spline.design/67b4c8ec0d2b46dd8588a99a7e94db6e;
+website van Three.js incl docs: https://threejs.org/
 * Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
+Ik heb geleerd dat er verschillende manieren zijn om 3D aan de websites toe te voegen en dat er verschillende skills nodig hebben. Ik heb geleerd dat Spline een relatief nieuwe tool is die het mogelijk maakt om 3D objecten makkelijk op de website te plaatsen zonder te hoeven coderen.
 * Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, * verschillende manieren om je data te organiseren etc.
+Ik heb wat informatie over Three.js opgezocht, maar ik ontdekte snel dat dit niet de makkelijkste manier is om mijn doelen te bereiken.
 * Welke oplossing heb je gekozen en waarom?
+Ik heb gekozen om in Spline te werken. Hiervoor heb ik een model in Blender moeten maken om mijn werk efficienter te doen. Modelleren in Spline was niet zo makkelijk als ik dacht.
 
 
 ## Naam onderwerp
@@ -167,17 +173,22 @@ Werken met een api
 * Welke bronnen heb je geraadpleegd?
 Ticketmaster api documentatie: https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
 Lijst met openbare api's: https://github.com/public-apis/public-apis; 
+https://github.com/hogeschoolnovi/frontend-api-list;
+https://fakeapi.platzi.com/;
+Daarnaast heb ik gebruikgemaakt van ChatGPT die mij met de code heeft geholpen voor het ophalen van evenementen op frontend (wat inmiddels niet wordt gebruikt).
 * Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
-* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, * verschillende manieren om je data te organiseren etc.
 Ik heb naar andere api's gekeken. Het blijkt dat zij erg van elkaar kunnen verschillen in inhoud, toegankelijkheid, documentatie, limitaties, prijs etc, wat veel invloed op het ontwerpproces heeft.
+* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, * verschillende manieren om je data te organiseren etc.
+Ik heb naar andere api's gekeken en aangezien de groep graag Ticketmaster wilde gebruiken, heb ik onderzocht of deze gratis is, genoeg informatie biedt en genoeg vrijheid heeft (voldoende verzoeken).
 * Welke oplossing heb je gekozen en waarom?
-## Naam onderwerp
-Vul naar behoefte aan met meer onderwerpen
+Ik heb Ticketmaster api gecontroleerd en ingestemd met de groep.
+
 
 # Evaluatie
 Beschrijf het volgende:
 
 * Op welke manieren heb je je prototype geevalueerd? Benoem gebruikte [CMD methods](https://cmdmethods.nl/)
+Ik heb een draaiboek opgesteld en het product met een doelgroepgebruiker getest m.b.v. thinking aloud methode. Daarnaast heb ik met de groep het product gezamenlijk getest op alle noodzakelijke functionaliteit, waar ik een paar problemen (met responsiviteit en een bug bij het toevoegen aan favorieten) heb gevonden
 * Beschrijf de aanpak van je test / evaluatie
 * Beschrijf de resultaten van je test / evaluatie
 * Hoe ga je deze resultaten gebruiken om je prototype verder te verbeteren? Elk teamlid maakt een eigen persoonlijke pagina.
