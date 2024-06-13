@@ -75,6 +75,29 @@ Geef ik genoeg (constructieve) feedback en bied ik genoeg ondersteuning in dinge
 De groep vindt dat ik voldoende hulp bied en genoeg feedback geef, dus ik ga de komende weken zo door. Echter, ik zal proberen om sneller te reageren op iemands verzoeken om iets te mergen.
 
 ## Week 6
+
+### Wat heb ik deze week gedaan per competentie?
+
+Orienteren en begrijpen:
+
+
+
+### Feedbacksessie
+
+### Welke hulpvragen heb ik?
+Wij gebruiken uitsluitend .ejs bestanden, maar niet van al onze bestanden bevat dynamische data. Is het niet beter om statische html bestanden te gebruiken?
+
+Feedback:
+Wij konden geen goede antwoord vinden en zijn naar Ivo met deze vraag gegaan. Hij heeft ons aangeraden om betanden zo te laten, omdat er een kans is dat de app verder wordt uitgebreid en er dynamische data geïmplementeerd zou moeten worden.
+
+### Welke feedbackvragen heb ik?
+Deze week heb ik minder gedaan dan vorige week, maar ik ben wel bezig geweest met mijn deel. Wat vinden jullie van mijn functioneren tot nu toe?
+
+### Welke feedback heb ik ontvangen?
+“Probeer om ons meer te laten weten waar je mee bezig bent” Melvin.
+
+Volgende week zal ik de groep meer laten weten wat ik aan het doen ben.
+
 ## Week 7
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
