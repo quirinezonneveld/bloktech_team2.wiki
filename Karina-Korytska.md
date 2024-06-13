@@ -142,6 +142,13 @@ Ik moet groepsgenoten vaker vragen of zij uitleg willen over mijn gedeelte.
 ### Wat heb ik deze week gedaan per competentie?
 Deze week heb ik de laatste wijzigingen doorgevoerd. Functionaliteitstest gezamenlijk met de groep uitgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed. 
 
+<img width="305" alt="Screenshot 2024-06-14 at 01 44 08" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/27e63587-d600-4fb0-9279-befaa30d075c">
+<img width="296" alt="Screenshot 2024-06-14 at 01 44 20" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/58436168-440b-4dff-86c0-e47b9affc696">
+<img width="297" alt="Screenshot 2024-06-14 at 01 44 37" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/f3bc5867-747c-4021-9852-f525ba062057">
+
+
+
+
 ### Geen feedbacksessie
 
 
