@@ -113,7 +113,11 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 hulpvraag
 * Hamburgermenu
 
-##
+## Feedback
+Karina: "Oog hebt voor proporties, pagina's die je maakt zijn consistent. Wees niet bang om kritiek te geven of om iemand te vragen om iets aan te passen. Leuk dat je altijd een mini presentatie houdt, en altijd visuals hebt om te laten zien. Goed dat je in detail op elementen ingaat en ervoor zorgt dat alles werkend is voordat je pushed."
+Melvin: "Gemerkt dat opviel dat je meer ging vragen om hulp en meer liet weten waar je mee bezig was
+Mischa: "Goed tempootje"
+
 
 ***
 
