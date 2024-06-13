@@ -23,18 +23,26 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 
   
   
-## Week 1 & 2
-* Basiskennis opspijkeren
-* tutorials
-* notion pagina met aantekeningen
+## ✨ Week 1 & 2
+In de eerste twee weken heb ik mij tijdens en naast de lessen gefocust op het bijspijkeren van mijn basiskennis. Ik merkte namelijk tijdens de lessen dat ik het lastig vond om de stof te begrijpen omdat zoveel informatie nieuw voor mij was.
 
+Daarom ben ik helemaal de tech-wereld ingedoken door alle nieuwe termen op te zoeken, rond te vragen, mij in te lezen, tutorials te volgen en natuurlijk de les oefenopdrachten te maken.
 
+Om mijn aantekeningen gemakkelijk terug te vinden, heb ik een Notion-pagina aangemaakt waar ik een aantal dingen heb genoteerd om later op terug te kunnen kijken.
 
+👉 Via deze link zou je een kijkje kunnen nemen :)
   
   
-## Week 3
+
+***
+  
+  
+  
+## ✨ Week 3
 
 ### Ontwikkeling (Wat heb ik deze week gedaan per competentie?)
+Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa), en wij een begin konden maken1 met de opdracht.
+
 * Team Onderzoek: Beschrijving van mogelijke concepten, Onderbouwde keuze voor definitief concept, Beschrijving van de doelgroep met Empathy Map.
 * Repo opgezet
 
@@ -48,7 +56,7 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 
 
 
-## Week 4
+## ✨ Week 4
 Herhaal deze structuur voor elke projectweek
 
 ### Wat heb ik deze week gedaan per competentie?
@@ -69,20 +77,20 @@ Herhaal deze structuur voor elke projectweek
 
 
 
-## Week 5
+## ✨ Week 5
 * homepage
 * card sliders with buttons
 * event slider
 * Background image
 
-## Week 6
+## ✨ Week 6
 * detailpage, gegevens ingeladen uit API
 * Like animation
 * Footer (animation with ShaderGradient)
 * Hovers toegvoegd
 * Testvragen
 
-## Week 7
+## ✨ Week 7
 * scroll animation
 * text content
 * Favicon
@@ -90,7 +98,7 @@ Herhaal deze structuur voor elke projectweek
 
 * 
 
-## Week 8
+## ✨ Week 8
 * like cards
 * responsive
 * Back-up Spline
