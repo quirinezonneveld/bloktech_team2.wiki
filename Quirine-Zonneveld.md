@@ -41,11 +41,11 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ## ✨ Week 4
 
 ### Ontwikkeling
-* Onderzoek: event/concert sfeerbeelden 
+* Onderzoek: event/concert sfeerbeelden   
 ![Concert Sfeerbeelden](assets/concert-sfeerbeelden.png)
 * webdesign sfeerbeelden,   
 ![Webdesign Sfeerbeelden](assets/webdesign-sfeerbeelden.png)
-* animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
+* animation ideeën opgedaan, Naam & logo (sfeerwoorden),   
 ![Animation Ideeën & Sfeerwoorden](assets/animation-sfeerwoorden.png)
 * Onderzoek gebruiksvriendelijke applicaties (hoe zien navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit bij andere bedrijven). 
 
@@ -74,9 +74,11 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 5
-* Lo-Fi Wireframes
-* :root aangemaakt
-* Dark/light modes ingesteld
+* Lo-Fi Wireframes. 
+![Wireframes](assets/wireframes.png)
+* :root aangemaakt  
+* Dark/light modes ingesteld. 
+![Stijlblad](assets/stijlblad-2.png)
 * homepage
 * card sliders with buttons
 * event slider
