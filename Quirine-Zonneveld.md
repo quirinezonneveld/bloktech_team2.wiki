@@ -98,13 +98,17 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 6
-* detailpage, gegevens ingeladen uit API
+* detailpagina, gegevens ingeladen uit API.
+![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api.png)
 * Like animation
 * Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken.
 
 * Hovers toegevoegd
 * Testvragen gemaakt over zelfgemaakte Wireframes. Ook heb ik aan het team gevraagd of de back-end iets wilde testen.
 
+
+### Hulp & Feedback
+* detail -> back-up
 
 
 ***
@@ -116,7 +120,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * text content
 * Favicon
 * Like pop-up
-* Go to main content button
+* Go to main content button, ik heb deze button erin gebouwd voor mensen die gebruik maken van screenreaders.
 
 hulpvraag
 * Hamburgermenu
