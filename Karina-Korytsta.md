@@ -20,7 +20,7 @@ Orienteren en begrijpen:
 
 Functionele-en niet-functionele eisen opgesteld. Klein onderzoek verricht naar inspiratie voor het ontwerp. Idee om 3d elementen te gebruiken uitgewerkt. Onderzoek naar 3d in browser verricht (Three.js vs Spline). Three.js vind ik moeilijk en ik ben niet bereid om daar moeite in te stoppen vanwege de grootte van het project. Spline in tegendeel bevat nauwelijks code en is relatief makkelijk aan te sluiten.
 Ticketmaster api aan de praat gekregen, beoordeeld of deze werkt en voldoende informatie geeft, zoals type evenement, artiest, locatie etc. (Postman). 
-Frames met grid in Figma opgezet voor consistentie van het ontwerp.
+Frames met grid in Figma opgezet voor consistentie van het ontwerp. Structuur van de homepagina en elementen op papier uitgetekend voor de frontend.
 
 ### Feedbacksessie
 Deze week waren wij nog bezig met de theorie en hebben alleen een api gekozen.
@@ -37,18 +37,41 @@ Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je 
 “Het is goed dat je zelf veel initiatief neemt, je zegt altijd mond op mond of appt”;
 ”Je hebt de bruikbaarheid van de api’s uitgezocht, dat is handig.” Quirine.
 
-Ik kreeg te horen dan ik het goed doe: ik neem voldoende initiatief en hod genoeg contact met de groep, dus ik ga de komende weken zo door.
+Ik kreeg te horen dan ik het goed doe: ik neem voldoende initiatief en houd genoeg contact met de groep, dus ik ga de komende weken zo door.
 
-
-
-
-### Welke hulpvragen heb ik?
-### Welke feedbackvragen heb ik?
-### Welke feedback heb ik ontvangen?
 
 
 
 ## Week 5
+
+### Wat heb ik deze week gedaan per competentie?
+
+Orienteren en begrijpen:
+
+Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volledige breedte geven. 
+Spline animatie maken en de viewer implementeren.
+Api aansluiten & data doorgeven aan de kaartjes. 
+onClick Id ophalen als basis voor de backend. 
+De thema van de website ter discussie gebracht. Witte tekst op zwarte achtergrond kan moeilijk leesbaar en vermoeiend zijn voor de ogen.
+
+
+### Feedbacksessie
+Deze week waren wij nog bezig met de theorie en hebben alleen een api gekozen.
+
+### Welke hulpvragen heb ik?
+Het is mij niet gelukt om de frame van Spline in hoogte en breedte aan te passen. Ik weet niet hoe ik dat kan aanpakken.
+Oplossing: de frame binnen Spline zelf aanpassen ipv code schrijven, omdat de viewer alleen via js aangepast kan worden. Dit is moeilijk en zorgt voor meer regels code.
+
+### Welke feedbackvragen heb ik?
+Geef ik genoeg (constructieve) feedback en bied ik genoeg ondersteuning in dingen waarin ik competent ben?
+
+### Welke feedback heb ik ontvangen?
+“Je biedt genoeg ondersteuning”, Mischa.
+“Als er een poolrequest is, dan wordt deze ook later gemerged door jou” Melvin,
+“Je geeft genoeg feedback. Hoe meer feedback hoe beter”, Melvin
+
+De groep vindt dat ik voldoende hulp bied en genoeg feedback geef, dus ik ga de komende weken zo door. Echter, ik zal proberen om sneller te reageren op iemands verzoeken om iets te mergen.
+
 ## Week 6
 ## Week 7
 ## Week 8
