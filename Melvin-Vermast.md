@@ -126,5 +126,5 @@ Deze week heb ik ook nog veel geholpen met het oplossen van merge conflicts en b
 https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
 
 Nadat ik de kopjes had met wat hulp voor markdown van ChatGPT, heb ik zelf de informatie gevuld binnen de kopjes.
-
+Ook heb ik de wiki gevuld over de manier van ons github gebruik en het competentieverslag ingevuld
 
