@@ -1,28 +1,44 @@
 # Verslag per week
 ## Week 3
 ### Wat heb ik deze week gedaan per competentie?
+
+Orienteren en begrijpen:
 Bronnen api's verzamelen. Api's filteren & met de groep delen. Thema applicatie met de groep bedenken, takken en verantwoordelijkheden verduidelijken & verdelen.
 
 ### Geen feedbacksessie
-
-### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
-
-### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
-
-### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+Deze week waren wij nog bezig met de theorie en hebben alleen een api gekozen.
 
 
 
 
 ## Week 4
-Herhaal deze structuur voor elke projectweek
+
 
 ### Wat heb ik deze week gedaan per competentie?
-Orienteren en begrijpen: 
-Functionele- en niet functionele eisen voor de webapp opgesteld. Inspiratiebeelden verzameld. Idee om 3d elementen te gebruiken -> onderzoek (Three.js vs Spline). Three.js te veel code & hoge drempel, Spline geen code. Ticketmaster api aan de praat krijgen, beoordelen of het werkt & voldoende info biedt, zoals type evenement, artiest, locatie etc.
+
+Orienteren en begrijpen:
+
+Functionele-en niet-functionele eisen opgesteld. Klein onderzoek verricht naar inspiratie voor het ontwerp. Idee om 3d elementen te gebruiken uitgewerkt. Onderzoek naar 3d in browser verricht (Three.js vs Spline). Three.js vind ik moeilijk en ik ben niet bereid om daar moeite in te stoppen vanwege de grootte van het project. Spline in tegendeel bevat nauwelijks code en is relatief makkelijk aan te sluiten.
+Ticketmaster api aan de praat gekregen, beoordeeld of deze werkt en voldoende informatie geeft, zoals type evenement, artiest, locatie etc. (Postman). 
+Frames met grid in Figma opgezet voor consistentie van het ontwerp.
+
+### Feedbacksessie
+Deze week waren wij nog bezig met de theorie en hebben alleen een api gekozen.
+
+### Welke hulpvragen heb ik?
+Ik heb de functionele-en niet functionele eisen opgesteld om de punten waaraan we moeten werken te verduidelijken. Wat vinden jullie hiervan? Zijn er punten die weg moeten en is de lijst compleet?
+
+### Welke feedbackvragen heb ik?
+Vinden jullie dat ik proactief ben of moet ik meet betrokkenheid tonen?
+
+### Welke feedback heb ik ontvangen?
+Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
+“De eisen die je hebt opgesteld zijn uitgebreid en compleet” Melvin.
+“Het is goed dat je zelf veel initiatief neemt, je zegt altijd mond op mond of appt”;
+”Je hebt de bruikbaarheid van de api’s uitgezocht, dat is handig.” Quirine.
+
+Ik kreeg te horen dan ik het goed doe: ik neem voldoende initiatief en hod genoeg contact met de groep, dus ik ga de komende weken zo door.
+
 
 
 
@@ -30,11 +46,7 @@ Functionele- en niet functionele eisen voor de webapp opgesteld. Inspiratiebeeld
 ### Welke feedbackvragen heb ik?
 ### Welke feedback heb ik ontvangen?
 
-### Persoonlijke notitie (later verwijderen)
-* Onderzoek: concert sfeerbeelden, webdesign sfeerbeelden, animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
-* Design: wireframes begonnen, sitemap begonnen, stylesheet begonnen,
-* Interview vragen
-* Trello nog fixen
+
 
 ## Week 5
 ## Week 6
