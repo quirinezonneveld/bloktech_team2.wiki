@@ -64,6 +64,8 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Ik heb samen met Mischa (Front-ender) samengezeten om het stijlblad op te stellen, hierbij kan je denken aan een kleurenpalet (voor zowel dark als light modus), lettertypes, radius, afbeeldingen & merk-elementen.
 ![Stijlblad](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/stijlblad-2.png)
 
+* Karina: "Je luistert goed naar feedback over bijvoorbeeld de auto-layout en de grid. Ook goed dat je feedback hebt gevraagd over de interviewvragen!"
+* 
 
 
 
@@ -90,7 +92,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 ### Hulp & Feedback
 * Met Karina gekeken naar welke data wij kunnen pakken uit de API voor in de cards, detailpagina en het sorteren. Samen hebben wij een keuze gemaakt in welke data wij gaan toepassen op de website.
-* 
+* Melvin: "Wees niet bang om vragen te stellen"
 
 
 ***
@@ -126,9 +128,9 @@ hulpvraag
 * Hamburgermenu
 
 ## Feedback
-Karina: "Je hebt oog voor proporties, alle pagina's die je maakt zijn consistent. Wees niet bang om kritiek te geven of om iemand te vragen iets aan te passen. Leuk dat je altijd een mini presentatie houdt, en altijd visuals hebt om te laten zien. Goed dat je in detail op elementen ingaat en ervoor zorgt dat alles werkend is voordat je pushed."
-Melvin: "Gemerkt dat opviel dat je meer ging vragen om hulp en meer liet weten waar je mee bezig was"
-Mischa: "Goed tempootje"
+* Karina: "Je hebt oog voor proporties, alle pagina's die je maakt zijn consistent. Wees niet bang om kritiek te geven of om iemand te vragen iets aan te passen. Leuk dat je altijd een mini presentatie houdt, en altijd visuals hebt om te laten zien. Goed dat je in detail op elementen ingaat en ervoor zorgt dat alles werkend is voordat je pushed."
+* Melvin: "Gemerkt dat opviel dat je meer ging vragen om hulp en meer liet weten waar je mee bezig was"
+* Mischa: "Goed tempootje"
 
 
 ***
