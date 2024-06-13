@@ -122,4 +122,9 @@ Hoe we ze nu doen: <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/c30bb428-141a-4492-aaa1-434e8cb40b47) <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/e10c9a08-a597-4a0a-b624-5a1ce5a46b6e)
 
+Deze week heb ik ook nog veel geholpen met het oplossen van merge conflicts en bugs in het algemeen bij teamgenoten. Ik heb ook de ReadMe geschreven op de woensdag. Ik had even aan ChatGPT gevraagd wat er gebruikelijk is om in een README te zetten in combinatie met die informatie van deze link: <br>
+https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
+
+Nadat ik de kopjes had een wat hulp met markdown van ChatGPT heb ik zelf de informatie gevuld.
+
 
