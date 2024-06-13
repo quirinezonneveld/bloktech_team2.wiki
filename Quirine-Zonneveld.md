@@ -27,6 +27,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Empathy Map opgesteld (say & do, hear, see, think & feel, pains en gains).  
 ![Empathy Map](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/empathy-map.png)
 * Interview vragen opgesteld, om grip en een beter beeld te krijgen op het probleem.
+* Samen met mijn groepje hebben we de MOSCOW toegepast op onze beschreven functionaliteiten.
 
 
 ### Hulp & feedback (ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.)
@@ -100,11 +101,11 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 6
-* Ik heb de detailpagina opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)
+* Ik heb de een route aangemaakt voor de detailpagina en deze opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)
 ![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api.png)
 * Like animation  
 
-* Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken. Maar na verschillende effecten uitgetest te hebben, ben ik erg blij met het resultaat!
+* Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken. Maar na verschillende effecten uitgetest te hebben, ben ik erg blij met het resultaat!  
 ![Footer](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/footer.png)
 * Hovers toegevoegd op buttons en links.
 * Testvragen gemaakt over zelfgemaakte Wireframes. Ook heb ik aan het team gevraagd of de back-end iets wilde testen.
@@ -113,6 +114,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ### Hulp & Feedback
 * Omdat ik het erg lastig vind om de website responsive te maken, krijg ik een aantal goede tips van Karina.
 * Na het laten zien van de detail page, kreeg ik als feedback om ook rekening te houden voor wanneer er data ontbreekt. Daarom heb ik een back-up gezet in de code, aan de hand van if else statements.  
+![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api-2.png)
 
 
 ***
