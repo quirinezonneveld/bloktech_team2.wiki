@@ -1,25 +1,4 @@
-# Verslag per week
-
-
-
-
-
-
-### Wat heb ik deze week gedaan per competentie?
-
-Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
-
-
-### Welke hulpvragen heb ik?
-Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
-
-### Welke feedbackvragen heb ik?
-Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
-
-### Welke feedback heb ik ontvangen?
-Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
-
-
+# console.log("Welcome to my Wiki");
 
   
   
@@ -59,23 +38,24 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 ## ✨ Week 4
-Herhaal deze structuur voor elke projectweek
 
-### Wat heb ik deze week gedaan per competentie?
-* Wireframes Lo-Fi
-### Welke hulpvragen heb ik?
-### Welke feedbackvragen heb ik?
-### Feedback
-* Interviewvragen
-* Onderzoek
-
-### Persoonlijke notitie (later verwijderen)
+### Ontwikkeling
 * Onderzoek: concert sfeerbeelden, webdesign sfeerbeelden, animation ideeën opgedaan, Naam & logo (sfeerwoorden), 
-* Design: wireframes begonnen, sitemap begonnen, stylesheet begonnen,
-* Interview vragen opgesteld
+* Design: Lo-Fi Wireframes begonnen, Sitemap begonnen, Stylesheet begonnen.
+* Interviewvragen afnemen en analyseren
 * Trello op GitHub opgezet
-* :root aangemaakt
-* Dark/light modes ingesteld
+
+### Vragen
+* Sitemap (hulp nodig van het gehele team voor de opbouw van de website)
+* Aan de hand van de sfeerwoorden die ik heb gemaakt, gezamelijk naam & logo bedenken
+* Onderzoek delen en bespreken, en hier hun mening over vragen
+* Paginastructuur Wireframes
+* Gitignore
+* Stylesheet (kleurenpalet)
+* Wiki image toevoegen
+
+### Feedback
+
 
 
 
@@ -84,6 +64,9 @@ Herhaal deze structuur voor elke projectweek
 
 
 ## ✨ Week 5
+* Lo-Fi Wireframes
+* :root aangemaakt
+* Dark/light modes ingesteld
 * homepage
 * card sliders with buttons
 * event slider
@@ -148,4 +131,29 @@ Beschrijf het volgende:
 * Op welke manieren heb je je prototype geevalueerd? Benoem gebruikte [CMD methods](https://cmdmethods.nl/)
 * Beschrijf de aanpak van je test / evaluatie
 * Beschrijf de resultaten van je test / evaluatie
-* Hoe ga je deze resultaten gebruiken om je prototype verder te verbeteren?
+* Hoe ga je deze resultaten gebruiken om je prototype verder te verbeteren?  
+
+
+
+
+
+# Verslag per week
+
+
+
+
+
+
+### Wat heb ik deze week gedaan per competentie?
+
+Beschrijf wat je deze week hebt gedaan in termen van de competenties waaraan we in dit project werken. Je zult niet elke week aan elke competentie werken, maar in het hele project komen ze als het goed is wel allemaal aan de orde. De voorbeeldvragen die zijn genoemd bij de [uitleg over de wiki op DLO](https://dlo.mijnhva.nl/d2l/le/content/537749/Home) kunnen je hierbij helpen.
+
+
+### Welke hulpvragen heb ik?
+Welke dingen zijn nog niet duidelijk of moeilijk, waarbij kun je hulp gebruiken?
+
+### Welke feedbackvragen heb ik?
+Benoem concrete vragen over het werk wat je deze week hebt gedaan, die je aan je teamgenoten en/of docenten wilt stellen
+
+### Welke feedback heb ik ontvangen?
+Beschrijf de feedback die je hebt ontvangen en hoe je deze gaat gebruiken om je werk verder te verbeteren.
