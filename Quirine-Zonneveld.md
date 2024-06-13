@@ -41,13 +41,13 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ## ✨ Week 4
 
 ### Ontwikkeling
-* Onderzoek: event/concert sfeerbeelden   
+* Onderzoek gedaan naar de sfeer op evenementen en concerten. Op basis hiervan heb ik sfeerbeelden samengevoegd om een duidelijk beeld te creëren.
 ![Concert Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/concert-sfeerbeelden.png)
-* webdesign sfeerbeelden,   
+* Vanuit deze sfeerbeelden heb ik webdesign voorbeelden opgezocht waar de event sfeer in terugkomt. Wat mij vooral opviel, is dat deze websites vaak donkere kleuren als basis gebruiken met een velle detailkleur gebruiken. Daarnaast zijn de websites speels vormgegeven met grote lettertypes, en komen de gradients veel terug.
 ![Webdesign Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/webdesign-sfeerbeelden.png)
-* animation ideeën opgedaan, Naam & logo (sfeerwoorden),   
+* Ideeën opgedaan voor animation mogelijkheden. Ook heb ik een woordweb met sfeerwoorden gemaakt, zodat we een overzicht hebben over wat er allemaal komt kijken bij een event en wij hierdoor ons project een bijpassende naam kunnen geven.
 ![Animation Ideeën & Sfeerwoorden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/animation-sfeerwoorden.png)
-* Onderzoek gebruiksvriendelijke applicaties (hoe zien navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit bij andere bedrijven). 
+* Onderzoek gebruiksvriendelijke applicaties. Ik heb gekeken naar andere bedrijven/concurrenten, om te zien hoe hun navigatiemenu's, zoekbalken, overzichtpagina's, detailpagina's enz. eruit zien.
 
 * Design: begin gemaakt aan Lo-Fi Wireframes, Sitemap & Stylesheet.
 * Interviewvragen afnemen bij event-liefhebbers en resultaten analyseren.
@@ -59,6 +59,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Sitemap (hulp nodig van het gehele team voor de opbouw van de website)   
 * Aan de hand van de sfeerwoorden die ik heb gemaakt, gezamelijk naam & logo bedenken
 * Onderzoek delen en bespreken, en hier hun mening over vragen
+* sfeerbeelden -> sommige mensen vinden light fijner
 * Paginastructuur Wireframes
 * Gitignore
 * Stylesheet (kleurenpalet)
