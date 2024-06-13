@@ -52,6 +52,8 @@ Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volle
 Spline animatie maken en de viewer implementeren.
 Api aansluiten & data doorgeven aan de kaartjes. 
 onClick Id ophalen als basis voor de backend. 
+Feedback gegeven op de vragenlijst voor de doelgroepgebruikers en aangevuld met extra verduidelijkende en relevante voor ons product vragen.
+Planning in Trello aangemaakt die wij vervolgens naar Issues hebben verplaatst.
 De thema van de website ter discussie gebracht. Witte tekst op zwarte achtergrond kan moeilijk leesbaar en vermoeiend zijn voor de ogen.
 
 
@@ -75,6 +77,10 @@ De groep vindt dat ik voldoende hulp bied en genoeg feedback geef, dus ik ga de 
 ## Week 6
 ## Week 7
 ## Week 8
+### Wat heb ik deze week gedaan per competentie?
+Deze week heb ik de laatste wijzigingen doorgevoerd.
+### Geen feedbacksessie
+
 # Technisch onderzoek
 ## Naam onderwerp
 Beschrijf het volgende:
