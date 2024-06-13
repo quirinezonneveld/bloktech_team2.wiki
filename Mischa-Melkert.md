@@ -197,4 +197,7 @@ Daaruit is het volgende uitgekomen:
 <img width="1166" alt="Screenshot 2024-06-13 at 22 27 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/8ba97a95-8bf3-4aba-885c-d591df00451b">
 
 <img width="460" alt="Screenshot 2024-06-13 at 22 43 08" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/3c1a84ee-50f9-41c7-b164-5ee0296becc1">
-<img width="413" alt="Screenshot 2024-06-13 at 22 42 47" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/d17218c4-389d-4084-9950-e12991650aca">
+
+<img width="573" alt="Screenshot 2024-06-14 at 00 13 24" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/da291bee-513f-4dde-8f68-f52639991a4b">
+
+Daarnaast wilde ik nog kijken naar pagination op deze pagina en hiervoor heb ik zelfs met hulp van chatgpt geen oplossing kunnen vinden in de tijd die ik er voor beschikbaar had.
