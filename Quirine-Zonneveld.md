@@ -67,25 +67,30 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 
 
+
 ***
 
 
 
 ## ✨ Week 5
-* Lo-Fi Wireframes gemaakt voor de homepage, overzichtspagina, detailpagina en de about us pagina. 
+* Lo-Fi Wireframes gemaakt voor de homepage, overzichtspagina, detailpagina en de about us pagina, aan de hand van het onderzoek. 
 ![Wireframes](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/wireframes.png)
-* Aan de hand van het Stijlblad heb ik een :root aangemaakt in CSS.  
-* Dark/light modus ingesteld.  
+* Aan de hand van het Stijlblad heb ik een :root aangemaakt in CSS. Hierdoor kan het gehele team dezelfde waarden gebruiken, waardoor de website consistent wordt. Ook kunnen we hierdoor gemakkelijk iets op de gehele website aanpassen.  
+* Door gekregen feedback heb ik in CSS een dark/light modus ingesteld.  
 ![Dark/light modus](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
-* homepage
-* card sliders with buttons
-* event slider
-* Background image
+* Deze week ben ik begonnen met het coderen van de homepage, ik begon hierbij met de navigatiebalk.
+
+* card sliders met buttons gemaakt. Karina heeft de API hierop toegevoegd.
+![Card](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/card.png)
+* Animatie event slider.
+![Event Slider](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/slider.png)
+* Background image -> oranje gradient op de pagina's geplaatst.
 
 
 
 ### Hulp & Feedback
-* Met karina gekeken naar welke data wij kunnen pakken uit de API voor in de cards, detailpagina en het sorteren. Samen hebben wij een keuze gemaakt in welke data wij gaan toepassen op de website.
+* Met Karina gekeken naar welke data wij kunnen pakken uit de API voor in de cards, detailpagina en het sorteren. Samen hebben wij een keuze gemaakt in welke data wij gaan toepassen op de website.
+* 
 
 
 ***
@@ -95,9 +100,10 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ## ✨ Week 6
 * detailpage, gegevens ingeladen uit API
 * Like animation
-* Footer (animation with ShaderGradient)
-* Hovers toegvoegd
-* Testvragen
+* Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken.
+
+* Hovers toegevoegd
+* Testvragen gemaakt over zelfgemaakte Wireframes. Ook heb ik aan het team gevraagd of de back-end iets wilde testen.
 
 
 
@@ -126,7 +132,7 @@ Mischa: "Goed tempootje"
 
 
 ## ✨ Week 8
-* like cards
+* like cards -> Melvin
 * responsive
 * Back-up Spline
 
