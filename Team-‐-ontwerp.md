@@ -8,7 +8,6 @@ Bij het creëren van deze concepten hebben we nagedacht over hoe we elk idee kun
    * Voor wie: Voor mensen die op zoek zijn naar een vakantiebestemming.
    * Middelen: Een website die informatie biedt over verschillende vakantiebestemmingen en deze matcht aan de gebruiker, op basis van locatie, hotels, reisinformatie, weersvoorspellingen, afstand enz.
    * Mogelijkheden: Gebruikers kunnen gemakkelijk hun ideale vakantiebestemming vinden en relevante informatie verkrijgen.
-   * Mogelijke API: ...
 2. **Concertmatch:**
    * Probleem: Mensen hebben moeite met het vinden van concerten die aansluiten bij hun muzieksmaak en voorkeuren.
    * Voor wie: Voor muziekliefhebbers die op zoek zijn naar concerten om bij te wonen.
@@ -42,7 +41,7 @@ Nadat het definitieve concept vaststaat, is het tijd om onderzoek te doen naar d
   Om ons dieper te verdiepen in de doelgroep hebben we besloten om de CMD Method 'Empathy Map' samen te stellen. De empathy map helpt ons te begrijpen wat er omgaat in het hoofd van de doelgroep, hoe ze zich voelen en wat ze doen met betrekking tot concerten en concertbezoek. Deze inzichten kunnen wij vervolgens gebruiken om de website beter af te stemmen op de behoeften en verwachtingen van de doelgroep.  
 
 Zo hebben wij gekeken naar de 'say & do, hear, see, think & feel en de pains & gains' van de doelgroep:  
-![Empathy Map](https://github.com/quirinezonneveld/bloktech_team2/blob/main/assets/empathy-map.png)
+![Empathy Map](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/empathy-map.png)
 
 ### is online meer informatie over onderzoek over deze doelgroep te vinden?  
 
