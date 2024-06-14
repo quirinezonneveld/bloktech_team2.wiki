@@ -156,4 +156,5 @@ https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/#even
 * Front-end en back-end van de like-functie op de cards in orde gemaakt. Samen met Melvin hebben we de cards en de like-functie verbeterd aan zowel de front-end als back-end kant. We kwamen verschillende bugs tegen, die we één voor één hebben opgelost.
 * Samen met Karina hebben we gekeken naar de back-up Spline mogelijkheden en deze toegevoegd in de code.
 * De gehele website testen en werken aan de laatste details. Zo heb ik samen met Karina naar de responsiveness van de cards op de detailpagina gekeken en de problemen opgelost.
+* Karina: “Ik vind dat je je gekregen feedback goed verwerkt, je kijkt altijd eerst kritisch naar de feedback en verwerkt het vervolgens. Ik vind dat je hier een hele fijne aanpak in hebt, dit is erg fijn werken in teamverband. Ook heb je ontzettend veel werk gedaan deze weken, en was je continu bezig.”
 * Dev naar de Main gemerged :)
