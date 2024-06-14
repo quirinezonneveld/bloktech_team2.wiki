@@ -202,7 +202,7 @@ Waarom: Een 404 moet gebruikers niet afschrikken, hierbij willen we zo goed moge
 Waarom: Dan weten we of we al willen filteren op de homepagina. 
 
 
-Daar kwamen de volgende punten uit:
+**Daar kwamen de volgende punten uit:**
 
 * Op de homepagina denk ik een uitleg te krijgen over de website en een aantal producten.
 
