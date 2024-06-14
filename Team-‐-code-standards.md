@@ -2,7 +2,21 @@
 
 ## Inhoudsopgave
 1. [Inleiding](#inleiding)
-2. [Root](#root)
+2. [Taal Specifieke Richtlijnen](#richtlijnen)
+3. [Root](#root)
 
-## :Root
+## Taal Specifieke Richtlijnen
+### JavaScript
+- **Indents**: We gebruiken een tab voor de indents
+- **Quotes**: We gebruiken alleen maar enkelvoudige '' voor het aangeven van strings
+- **Semicolons**: Er staat geen enkele onnodige semicolon in de code
+- **CamelCase**: CamelCase wordt gebruikt om de variabels aan te geven
+
+### CSS
+- **Hoofdkopjes en subkopjes**: Hoofdkopjes zijn voor de pagina's, subkopjes zijn voor specifieke functionaliteiten per pagina
+- **Pixels**: Nergens worden onnodig pixels gebruikt, voorrang aan em waarde
+- **Binnen CSS**: Alle styling staat binnen het CSS bestand, nergens in-line styling
+
+
+### :Root
 ![Root](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
