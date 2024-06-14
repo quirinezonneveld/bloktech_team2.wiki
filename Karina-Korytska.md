@@ -155,11 +155,15 @@ Hamburgermenu werkend gemaakt
 <img width="909" alt="Screenshot 2024-06-14 at 02 10 19" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/854059b5-0180-4667-8ff7-656e552681b5">
 
 Zoekfunctie toegevoegd.
+<img width="871" alt="Screenshot 2024-06-14 at 02 13 10" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/c70bfac8-36a8-4e17-aace-be50dbbc0b96">
+<img width="594" alt="Screenshot 2024-06-14 at 02 13 47" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/5b8ff672-c771-41ba-9075-7311ee75203c">
+
 
 Evalueren:
 Functionaliteitstest uitgevoerd met de groep.
 Draaiboek gemaakt voor een test met de doegroepgebruiker.
-
+<img width="335" alt="Screenshot 2024-06-14 at 02 15 04" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/52267696-9707-46b9-a963-765cfb5c8f02">
+(zie eindtest)
 
 ### Feedbacksessie
 
