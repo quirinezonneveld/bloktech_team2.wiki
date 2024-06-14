@@ -113,8 +113,14 @@ Leuk icoontje
 
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
-Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb geprobeerd de CSS zo op te stellen dat je de class "button" aan het element kan geven en dat de styling dat altijd klopt, ook als er een img of i element in staat.
-Daarbuiten heb ik ook gewerkt aan het verbeteren van de like button. In eerste instantie werkte tijdens namelijk alleen door op de homepagina te liken en dan bij de profiel pagina weer te disliken, maar dan kon je dus nooit op de homepagina weer disliken. Ik heb de 2 routes samengevoegd naar een gecombineerd route, alleen werkte dit dan nog steeds niet voor de profiel pagina, dus daar gebruik ik dan nog wel de dislike route.
+Ik heb deze week gewerkt aan het proberen te verbetern van de buttons. Ik heb geprobeerd de CSS zo op te stellen dat je de class "button" aan het element kan geven en dat de styling dan altijd klopt, ook als er een img of i element in staat.
+<br>
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/c24bf545-8d78-48f2-ab95-53aaddeae5f3)
+<br>
+Daarbuiten heb ik ook gewerkt aan het verbeteren van de like button. In eerste instantie werkte de knoppen alleen door op de homepagina te liken en dan bij de profiel pagina weer te disliken, maar dan kon je dus nooit op de homepagina weer disliken. Ik heb de 2 routes samengevoegd naar een gecombineerd route, alleen werkte dit dan nog steeds niet voor de profiel pagina, dus daar gebruik ik dan nog wel de dislike route.
+<br>
+![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/6693f485-593a-4012-8f49-b13a575ec45e)
+<br>
 Ik heb ook een nieuwe route aangemaakt voor de error page, dit ging eerst steeds handmatig, maar het leek me handiger om hier een aparte route voor te maken omdat het dan beter zou werken met de navigatiebalk van die pagina, hij moest namelijk het variabel van IsLoggedIn meekrijgen voor bepaalde knoppen in de nav. Door hiervoor 10 regels code toe te voegen scheelde het ongeveer 45 regels code voor de complete server.js <br>
 Hoe we eerst de errors deden: <br>
 ![image](https://github.com/quirinezonneveld/bloktech_team2/assets/143947718/60c38e00-02e1-435d-ab3b-f210f14d5c9c)<br>
