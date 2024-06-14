@@ -1,6 +1,5 @@
 # Verslag per week
 ## Week 4
-Herhaal deze structuur voor elke projectweek
 
 ### Wat heb ik deze week gedaan per competentie?
 Deze week ben ik vooral bezig geweest met het setuppen voor het eindproduct. Dit betekent dat ik heb geprobeerd een connectie te leggen tussen Visual Studio Code en Github, ik heb hier eerst ChatGPT voor gevraagd, die suggereerde een extension van VS Code. Dit lukte niet want kon niet de juiste extension vinden. Later kwam ik uit op Github Desktop. Dit werkte wel en maakte het mogelijk voor mij om de boilerplate code en een standaard formulier op de Github te zetten.
