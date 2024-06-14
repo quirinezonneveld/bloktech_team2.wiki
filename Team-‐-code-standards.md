@@ -5,6 +5,7 @@
 2. [Taal Specifieke Richtlijnen](#richtlijnen)
 3. [Root](#root)
 4. [Versie beheer](#versiebeheer)
+5. [Documentatie](#documentatie)
 
 ## Taal Specifieke Richtlijnen
 ### JavaScript
@@ -27,3 +28,7 @@ We maken gebruik van de root voor verschillende variabelen die worden herhaald i
 - **Branches**: Wij maken gebruik van branches om de code op te splitsen zodat mensen lokaal aan hun functionaliteiten kunnen werken
 - **Commits**: Commits zijn altijd voorzien van een titel om aan te geven wat er in die commit gebeurt
 - **Pull Requests**: Pull requests worden altijd door iemand toegestaan om problemen te reduceren.
+
+### Documentatie
+- **Inline comments**: Comments worden gebruikt om blokken code aan te duiden
+- **Project Documentatie**: Het project wordt gedocumenteerd binnen de readme en een uitgebreide Wiki
