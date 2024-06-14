@@ -201,6 +201,29 @@ Waarom: Een 404 moet gebruikers niet afschrikken, hierbij willen we zo goed moge
 10: Homepage: Is het duidelijk dat je meerdere keuzes hebt om welke evenementen je wilt zien?
 Waarom: Dan weten we of we al willen filteren op de homepagina. 
 
+
+Daar kwamen de volgende punten uit:
+
+Op de homepagina denk ik een uitleg te krijgen over de website en een aantal producten.
+
+De namen spreken opzich wel voor zich, er zijn niet veel keuzes bovenaan de pagina dus houdt het simpel
+
+Toen ik op de homepagina kwam zag ik al een optie om meteen te zoeken. Als ik naar een specifiek evenement zoek dan zoek ik bovenaan de pagina in de zoekbalk.
+
+Dan ga ik naar de about us pagina.
+
+Ik verwachtte een duidelijker beeld van de evenement pagina te krijgen.
+
+In mijn account staan niet heel veel gegevens maar zo veel heb je ook niet nodig lijkt mij.
+
+Inloggen is gemakkelijk aangegeven.
+
+Nee de nodige informatie voor een account is gevraagd. Misschien is achternaam ook nog overbodig.
+
+Ik zou zelf op de home knop drukken of op het logo links boven om terug te gaan naar home.
+
+Het zoeken op de home pagina valt het meeste op, daardoor heb ik wat minder opgelet als ik naar beneden scroll.
+
 # Bronnen
 * CMD methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/concept
 * CMD methods. (z.d.-b). https://cmdmethods.nl/cards/stepping-stones/empathy-map
