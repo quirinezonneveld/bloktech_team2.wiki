@@ -2,7 +2,8 @@
 
 ### Inhoudsopgave
 1. Persoonlijke Wiki's
-2. Team - Code Standards
+2. Code Standards
+3. Git Strategie
 
 ### Wat is Ticket+ ?
 >Een platform om gebruikers te matchen met concerten op basis van hun voorkeuren.  
