@@ -83,7 +83,6 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Door gekregen feedback heb ik in CSS een dark/light modus ingesteld.  
 ![Dark/light modus](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
 * Deze week ben ik begonnen met het coderen van de homepage, ik begon hierbij met de navigatiebalk.
-
 * Card sliders met behulp van buttons gemaakt.  
 ![Card](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/card.png)
 * Animatie event slider.  
@@ -95,7 +94,7 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ### Hulp & Feedback
 * Vraag gesteld over GitHub, pushen, pull-request & mergen. Melvin heeft mij GitHub Desktop aangeraden, welke ik nu gebruik.
 * Met Karina gekeken naar welke data wij kunnen pakken uit de API voor in de cards, detailpagina en het sorteren. Samen hebben wij een keuze gemaakt in welke data wij gaan toepassen op de website.
-* Melvin: "Wees niet bang om vragen te stellen"
+* Melvin: "Wees niet bang om vragen te stellen, ook als we vanuit huis werken."
 
 
 ***
@@ -105,19 +104,18 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ## ✨ Week 6
 
 ### Waar ben ik mee bezig geweest?
-* Ik heb de een route aangemaakt voor de detailpagina en deze opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)
+* Ik heb een route aangemaakt voor de detailpagina en deze opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)
 ![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api.png)
-* Like animation  
-
+* Like animation, ik heb een animation gemaakt voor wanneer de gebruiker een evenement wilt opslaan. Het hartje beweegt en kleurt in -> gebruiker krijgt feedback.  
 * Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken. Maar na verschillende effecten uitgetest te hebben, ben ik erg blij met het resultaat!  
 ![Footer](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/footer.png)
 * Hovers toegevoegd op buttons en links.
-* Testvragen gemaakt over zelfgemaakte Wireframes. Ook heb ik aan het team gevraagd of de back-end iets wilde testen.
+* Ik heb samen met Mischa de testvragen gemaakt (ook heb ik aan de back-enders gevraagd welke dingen voor hun belangrijk zijn om te testen).
 
 
 ### Hulp & Feedback
 * Omdat ik het erg lastig vind om de website responsive te maken, krijg ik een aantal goede tips van Karina.
-* Na het laten zien van de detail page, kreeg ik als feedback om ook rekening te houden voor wanneer er data ontbreekt. Daarom heb ik een back-up gezet in de code, aan de hand van if else statements.  
+* Na het laten zien van de detail page, kreeg ik als feedback om ook rekening te houden voor wanneer er data ontbreekt. Daarom heb ik een back-up gezet in de code, aan de hand van if/else statements.  
 ![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api-2.png)
 
 
@@ -129,14 +127,15 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 ### Waar ben ik mee bezig geweest?
 
-* scroll animation
-* text content
-* Favicon
-* Like pop-up
-* Go to main content button, ik heb deze button erin gebouwd voor mensen die gebruik maken van screenreaders.
+* Scroll animation toegevoegd op alle pagina's (slide-in animation & fade-in animation).
+* Review animation gemaakt. Aan de hand van text content, heb ik er voor gezorgd dat je verschillende reviews te zien krijgt op de detail pagina.  
+![Review](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/review.png)
+* Favicon ontworpen en toegevoegd.
+* Bezig geweest met het responsive maken van de homepage en detailpagina.
+* Like pop-up toegevoegd die verschijnt wanneer een gebruiker een evenement leuk vindt, voor gebruikersvriendelijkheid. Hierdoor weten de gebruikers waar ze hun favorieten kunnen terugvinden.  
+![Like Pop-up](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/pop-up.png)
+* Go to main content button, ik heb deze button erin gebouwd voor mensen die gebruik maken van screenreaders, zodat zij direct naar de hoofdinhoud kunnen springen.
 
-hulpvraag
-* Hamburgermenu
 
 ## Hulp & Feedback
 * Karina: "Je hebt oog voor proporties, alle pagina's die je maakt zijn consistent. Wees niet bang om kritiek te geven of om iemand te vragen iets aan te passen. Leuk dat je altijd een mini presentatie houdt, en altijd visuals hebt om te laten zien. Goed dat je in detail op elementen ingaat en ervoor zorgt dat alles werkend is voordat je pushed."
@@ -151,14 +150,10 @@ hulpvraag
 ## ✨ Week 8
 
 ### Waar ben ik mee bezig geweest?
-* like cards -> Melvin
-* responsive
-* Back-up Spline
-* Dev naar de Main gemerged
-
-Hulp & feedback
-
-***
+* Front-end en back-end van de like-functie op de cards in orde gemaakt. Samen met Melvin hebben we de cards en de like-functie verbeterd aan zowel de front-end als back-end kant. We kwamen verschillende bugs tegen, die we één voor één hebben opgelost.
+* Samen met Karina hebben we gekeken naar de back-up Spline mogelijkheden en deze toegevoegd in de code.
+* De gehele website testen en werken aan de laatste details. Zo heb ik samen met Karina naar de responsiveness van de cards op de detailpagina gekeken en de problemen opgelost.
+* Dev naar de Main gemerged :)
 
 
 ## Bronnen  
