@@ -4,6 +4,7 @@
 1. [Inleiding](#inleiding)
 2. [Taal Specifieke Richtlijnen](#richtlijnen)
 3. [Root](#root)
+4. [Versie beheer](#versiebeheer)
 
 ## Taal Specifieke Richtlijnen
 ### JavaScript
@@ -21,3 +22,8 @@
 ### :Root
 We maken gebruik van de root voor verschillende variabelen die worden herhaald in het project. Hierdoor blijft onze website consistent en kan je makkelijk wijzigingen maken. De root helpt ook bij het wisselen tussen light en dark mode.
 ![Root](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
+
+### Versiebeheer
+- **Branches**: Wij maken gebruik van branches om de code op te splitsen zodat mensen lokaal aan hun functionaliteiten kunnen werken
+- **Commits**: Commits zijn altijd voorzien van een titel om aan te geven wat er in die commit gebeurt
+- **Pull Requests**: Pull requests worden altijd door iemand toegestaan om problemen te reduceren.
