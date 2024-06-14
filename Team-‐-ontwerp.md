@@ -117,7 +117,7 @@ De resultaten laten zien dat concerten vooral aantrekkelijk zijn vanwege de sfee
 
 
 
-# Onderzoek naar vergelijkbare sites
+# Onderzoek
 ![Concert Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/concert-sfeerbeelden.png)
 ![Webdesign Sfeerbeelden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/webdesign-sfeerbeelden.png)
 ![Animation Ideeën & Sfeerwoorden](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/animation-sfeerwoorden.png)
