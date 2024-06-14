@@ -149,10 +149,47 @@ Ook de login pagina was na afgelopen week gefixt. Door de merging in github kwam
 <img width="849" alt="Screenshot 2024-06-13 at 23 58 30" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/02e9633d-6e2b-448c-9958-cf95baeb43e0">
 <img width="917" alt="Screenshot 2024-06-13 at 23 58 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/e2a136b7-c3e0-4663-b777-b3014c0342a8">
 
+Ook heb ik deze week met een testpersoon een test afgenomen op de voorlopige site die wij hebben. Hierin zijn een heleboel punten gekomen doordat ik de testpersoon hardop liet praten waar zij tegen aan kwam:
+Profile wanneer je nog niet ingelogd
+
+Sterretje bij update password
+
+Is voor en achternaam nodig om te veranderen
+
+Update profile veranderen naar change 
+
+Pop up elke keer miss overbodig en niet zo groot
+
+Remove item van favorites maakt gekke stap
+
+Segment is raar woord
+
+3D lijkt niet op een ticket
+
+Sterretjes bij contact pagina
+
+Footer alignen
+
+Zoek volgorde wijzigen
+
+Yt video niet full screen door zwarte balken
+
+Hovers bij cards
+
+Register confirm password 
+
+Hoofdletters
+
+About us in nl
+
+Change name moet sterretjes bij!
+
+
 Feedback: 
 De responsiveness pak je goed op. De content is goed aangevuld zodat we lekker aan de slag kunnen nu.
 
 Een andere feedback punt op mijn samenwerking was dat ik wat meer moest tonen waar ik mee bezig was en meer moet durven vragen.
+<img width="636" alt="Screenshot 2024-06-14 at 10 41 07" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/396cb91d-4ac1-4e70-a24a-7ddf79b61811">
 
 
 ## Week 7
@@ -177,6 +214,8 @@ Uiteraard was dit niet de bedoeling en heb ik de volgende code geschreven:
 Hierin maak je gebruik van de async, await en fetch functie waardoor je in de tijd dat de API gefetched wordt je het laad scherm toont.
 
 Feedback:
+Deze week heb ik specifiek gevraagd of mijn feedback van vorige week enige verbetering had, daar kwam het volgende uit:
+
 Lekker bezig geweest, profiel pagina en inlog en registratie is top.
 Overzicht gecreëerd, en getest.
 Meer actiever dan afgelopen week. Goed feedback opgepakt ook met classes veranderen. 
