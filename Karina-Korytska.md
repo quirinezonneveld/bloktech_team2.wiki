@@ -237,7 +237,7 @@ Eindtest uitgevoerd met de doelgroepgebruiker.
 
 
 # Technisch onderzoek
-## Naam onderwerp
+## 3D op de websites
 
 Beschrijf het volgende:
 
@@ -256,7 +256,7 @@ Ik heb wat informatie over Three.js opgezocht, maar ik ontdekte snel dat dit nie
 Ik heb gekozen om in Spline te werken. Hiervoor heb ik een model in Blender moeten maken om mijn werk efficienter te doen. Modelleren in Spline was niet zo makkelijk als ik dacht.
 
 
-## Naam onderwerp
+## api
 Beschrijf het volgende:
 
 * Welk technisch onderwerp heb je onderzocht?
@@ -273,6 +273,37 @@ Ik heb naar andere api's gekeken. Het blijkt dat zij erg van elkaar kunnen versc
 Ik heb naar andere api's gekeken en aangezien de groep graag Ticketmaster wilde gebruiken, heb ik onderzocht of deze gratis is, genoeg informatie biedt en genoeg vrijheid heeft (voldoende verzoeken).
 * Welke oplossing heb je gekozen en waarom?
 Ik heb Ticketmaster api gecontroleerd en ingestemd met de groep.
+
+
+## postman
+Beschrijf het volgende:
+
+* Welk technisch onderwerp heb je onderzocht?
+api op bruikbaarheid checken m.b.v. postman
+* Welke bronnen heb je geraadpleegd?
+https://learning.postman.com/docs/introduction/overview/
+* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
+Ik heb geleerd dat ik m.b.v. postman veel tijd kan besparen als ik bruikbaarheid van een api wil controleren. Ik hoef alleen een nieuw project aan te maken, de link en de key daarin te plaatsen en dan kan ik results fetchen.
+* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, * verschillende manieren om je data te organiseren etc.
+Ik heb alleen gekeken naar het fetchen van data via client side js.
+* Welke oplossing heb je gekozen en waarom?
+Ik heb gekozen om voor Postman, omdat ik geen functie hoef te schrijven om aan data te komen.
+
+## axios
+Beschrijf het volgende:
+
+* Welk technisch onderwerp heb je onderzocht?
+axios bibliotheek gebruiken ipv common http requests
+* Welke bronnen heb je geraadpleegd?
+https://axios-http.com/docs/intro
+ChatGPT voor korte uitleg over axios en een voorbeeld
+* Wat heb je geleerd over het onderwerp, welke conclusies heb je getrokken?
+Ik heb geleerd dat ik m.b.v. axios beter leesbare code kan schrijven en makkelijk verzoeken kan sturen naar de database.
+* Welke alternatieve oplossingen heb je onderzocht? Denk bv aan verschillende libraries of modules, frontend of backend oplossingen, * verschillende manieren om je data te organiseren etc.
+Ik heb alleen gekeken naar vanilla js en geen aanvullend onderzoek verricht, omdat mijn docent axios heeft aangeraden.
+* Welke oplossing heb je gekozen en waarom?
+Ik heb gekozen om voor axios, omdat mijn docent zei dat deze handig en relatief makkelijk is te gebruiken binnen dit project.
+
 
 
 # Evaluatie
