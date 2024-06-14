@@ -70,6 +70,7 @@ Spline animatie maken en de viewer implementeren.
 
 Api aansluiten & data doorgeven aan de kaartjes. 
 <img width="954" alt="Screenshot 2024-06-14 at 01 57 36" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/d502a3d8-b171-497f-92b3-5dab073261b6">
+<img width="918" alt="Screenshot 2024-06-14 at 02 08 35" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/e598cf08-c4fb-446e-abc5-d59658f62be3">
 
 
 Functie Id ophalen van een evenement. 
@@ -111,7 +112,12 @@ De groep vindt dat ik voldoende hulp bied en genoeg feedback geef, dus ik ga de 
 
 Orienteren en begrijpen:
 
-Filters toegevoegd; routing (server) aangepast. Css classes naamgeving aangepast. Responsiviteit en layout zoekbalk aangepast.
+Filters toegevoegd; routing (server) aangepast. 
+<img width="929" alt="Screenshot 2024-06-14 at 02 04 16" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/848a98b7-00da-4f5b-8877-80b623228a34">
+<img width="700" alt="Screenshot 2024-06-14 at 02 06 21" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/76824dcb-f95b-4df3-9829-b2ff30710c6b">
+
+
+Css classes naamgeving aangepast (loadingDiv -> feedback: camelcase niet geschikt voor css & niet informatief). Responsiviteit en layout navigatie aangepast.
 
 
 ### Feedbacksessie
@@ -136,11 +142,17 @@ Volgende week zal ik de groep meer laten weten wat ik aan het doen ben.
 
 Verbeelden en maken:
 Hamburgermenu ontwerp (verticale sectie) + sluitknop.
+<img width="342" alt="Screenshot 2024-06-14 at 02 11 08" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/a8169f49-25e9-403a-b228-5b9a63dd1791">
+<img width="342" alt="Screenshot 2024-06-14 at 02 11 31" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/05d4600a-baf1-4317-b0f7-1c9da369409a">
+
 
 
 Prototypen en uitwerken:
 
 Hamburgermenu werkend gemaakt
+<img width="684" alt="Screenshot 2024-06-14 at 02 09 22" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/e9d6c745-1b44-4e83-9779-84951e66fd9e">
+<img width="936" alt="Screenshot 2024-06-14 at 02 09 56" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/7d7ce22b-6476-476b-9bc8-cecd00c24e37">
+<img width="909" alt="Screenshot 2024-06-14 at 02 10 19" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/854059b5-0180-4667-8ff7-656e552681b5">
 
 Zoekfunctie toegevoegd.
 
