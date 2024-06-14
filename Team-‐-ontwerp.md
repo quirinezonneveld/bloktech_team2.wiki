@@ -224,6 +224,48 @@ Ik zou zelf op de home knop drukken of op het logo links boven om terug te gaan 
 
 Het zoeken op de home pagina valt het meeste op, daardoor heb ik wat minder opgelet als ik naar beneden scroll.
 
+
+
+Na een aantal weken wanneer onze site steeds meer vorm begon te krijgen hebben we nog een test uitgevoerd:
+
+De testpersoon heeft een kleine uitleg gekregen van wat de site is en is verder vrij gelaten om de site te ontdekken zonder aanwijzingen.
+Hierbij is de testpersoon ook hardop gevraagd om te denken en daar kwamen de volgende verbeterpunten uit:
+
+Profile wanneer je nog niet ingelogd
+
+Sterretje bij update password
+
+Is voor en achternaam nodig om te veranderen
+
+Update profile veranderen naar change 
+
+Pop up elke keer miss overbodig en niet zo groot
+
+Remove item van favorites maakt gekke stap
+
+Segment is raar woord
+
+3D lijkt niet op een ticket
+
+Sterretjes bij contact pagina
+
+Footer alignen
+
+Zoek volgorde wijzigen
+
+Yt video niet full screen door zwarte balken
+
+Hovers bij cards
+
+Register confirm password 
+
+Hoofdletters
+
+About us in nl
+
+Change name moet sterretjes bij!
+
+
 # Bronnen
 * CMD methods. (z.d.). https://cmdmethods.nl/cards/stepping-stones/concept
 * CMD methods. (z.d.-b). https://cmdmethods.nl/cards/stepping-stones/empathy-map
