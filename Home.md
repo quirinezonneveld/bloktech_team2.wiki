@@ -2,6 +2,10 @@
 
 ### Inhoudsopgave
 1. Persoonlijke Wiki's
+   [Karina Korytska](https://github.com/quirinezonneveld/bloktech_team2/wiki/Karina-Korytska)
+   Melvin Vermast
+   Mischa Melkert
+   Quirine Zonneveld
 2. Code Standards
 3. Git Strategie
 4. Ontwerp
