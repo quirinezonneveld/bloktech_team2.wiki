@@ -129,6 +129,9 @@ Prototypen en uitwerken:
 Filters toegevoegd; routing (server) aangepast. 
 <img width="929" alt="Screenshot 2024-06-14 at 02 04 16" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/848a98b7-00da-4f5b-8877-80b623228a34">
 <img width="700" alt="Screenshot 2024-06-14 at 02 06 21" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/76824dcb-f95b-4df3-9829-b2ff30710c6b">
+Prettierrc aangemaakt
+<img width="289" alt="Screenshot 2024-06-14 at 10 48 06" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/38b4d9d8-6132-4fca-ad1b-7c74e1766e2d">
+
 
 Samen ontwerpen: 
 
