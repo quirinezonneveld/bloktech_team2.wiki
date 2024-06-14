@@ -1,5 +1,3 @@
-Elk teamlid maakt een eigen persoonlijke pagina.
-
 # Verslag per week
 ## Week 4
 Herhaal deze structuur voor elke projectweek
