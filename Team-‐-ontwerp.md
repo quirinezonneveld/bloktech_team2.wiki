@@ -158,6 +158,7 @@ Deze Job Story richt zich op het bieden van sorteeropties waarmee gebruikers eve
 
 
 ![Wireframes](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/wireframes.png)
+<img width="751" alt="Screenshot 2024-06-13 at 23 42 24" src="https://github.com/quirinezonneveld/bloktech_team2/assets/144112915/3b0972b9-9d10-49df-adf0-ba20fa9c4885">
 
 
 
