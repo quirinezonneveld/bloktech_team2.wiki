@@ -202,7 +202,12 @@ Ik moet groepsgenoten vaker vragen of zij uitleg willen over mijn gedeelte.
 
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
-Deze week heb ik de laatste wijzigingen doorgevoerd. Functionaliteitstest gezamenlijk met de groep uitgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed. Opmerkingen css-bestand en naamgeving.
+Deze week heb ik de laatste wijzigingen doorgevoerd. Functionaliteitstest gezamenlijk met de groep uitgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed.
+Lazy loading aan de plaatjes toegevoegd.
+<img width="891" alt="Screenshot 2024-06-14 at 10 37 13" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/f8a3a4a9-bb0d-4c6a-bbf2-7326df78a34d">
+
+Samen ontwerpen:
+Opmerkingen css-bestand en naamgeving.
 <img width="359" alt="Screenshot 2024-06-12 at 21 09 58" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/fb7e84b4-3d58-44ad-85d3-6ed5b9323132">
 
 Evalueren: 
