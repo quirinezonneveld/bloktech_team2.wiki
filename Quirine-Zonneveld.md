@@ -104,7 +104,9 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 ## ✨ Week 6
 
 ### Waar ben ik mee bezig geweest?
-* Ik heb een route aangemaakt voor de detailpagina en deze opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)
+* Ik heb een route aangemaakt voor de detailpagina en deze opgezet. Naast het uitwerken van deze pagina, heb ik iets nieuws uitgeprobeerd, namelijk de nodige data inladen uit de API :)  
+Ik heb hiervoor onderzoek gedaan naar dynamische data van de TicketMaster API:  
+https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/#event-details-v2.  
 ![Detailpagina gegevens ingeladen](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/detail-api.png)
 * Like animation, ik heb een animation gemaakt voor wanneer de gebruiker een evenement wilt opslaan. Het hartje beweegt en kleurt in -> gebruiker krijgt feedback.  
 * Footer (animation with ShaderGradient), dit was voor mij de eerste keer om met deze PlugIn te werken. Maar na verschillende effecten uitgetest te hebben, ben ik erg blij met het resultaat!  
