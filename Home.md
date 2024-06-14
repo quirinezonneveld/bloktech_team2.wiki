@@ -1,4 +1,4 @@
-# Welkom op onze GitHub pagina van **Ticket+**  
+# Welkom op de GitHub pagina van **Ticket+**  
 
 ### Inhoudsopgave
 1. Persoonlijke Wiki's
