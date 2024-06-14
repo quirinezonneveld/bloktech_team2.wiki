@@ -176,6 +176,12 @@ Zoekfunctie toegevoegd.
 <img width="871" alt="Screenshot 2024-06-14 at 02 13 10" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/c70bfac8-36a8-4e17-aace-be50dbbc0b96">
 <img width="594" alt="Screenshot 2024-06-14 at 02 13 47" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/5b8ff672-c771-41ba-9075-7311ee75203c">
 
+In eigen branches gewerkt, gepushed, gereviewd en gemerged.
+<img width="540" alt="Screenshot 2024-06-14 at 10 50 13" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/36c68917-8262-4627-a3e5-9e1356014e1e">
+
+<img width="923" alt="Screenshot 2024-06-14 at 10 51 01" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/6f4e70cc-d5c3-4387-98e5-c6773f691006">
+
+
 
 Evalueren:
 Functionaliteitstest uitgevoerd met de groep.
