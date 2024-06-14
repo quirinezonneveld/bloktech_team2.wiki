@@ -18,17 +18,25 @@ Deze week waren wij nog bezig met de theorie en hebben alleen een api gekozen.
 
 Orienteren en begrijpen:
 
-Functionele-en niet-functionele eisen opgesteld. 
+Klein onderzoek verricht naar inspiratie voor het ontwerp. 
+
+<img width="695" alt="Screenshot 2024-06-14 at 01 48 29" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/e338ea49-6049-4cb2-b56f-11c3cfd192ca">
+
+
+Idee om 3d elementen te gebruiken uitgewerkt. Onderzoek naar 3d in browser verricht (Three.js vs Spline). Three.js vind ik moeilijk en ik ben niet bereid om daar moeite in te stoppen vanwege de grootte van het project. Spline in tegendeel bevat nauwelijks code en is relatief makkelijk aan te sluiten.
+
+Ticketmaster api aan de praat gekregen, beoordeeld of deze werkt en voldoende informatie geeft, zoals type evenement, artiest, locatie etc. (Postman). 
+<img width="1435" alt="Screenshot 2024-06-14 at 01 52 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b2a059dc-67f6-4d30-b237-5549a4d7506e">
+
+Verbeelden en conceptualiseren: 
+
+Functionele-en niet-functionele eisen voor de webapp opgesteld. 
+
 <img width="777" alt="Screenshot 2024-06-14 at 01 46 56" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/3b20a461-af03-4c5a-b207-ddad19053bfc">
 <img width="802" alt="Screenshot 2024-06-14 at 01 47 23" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b9aecba9-cdd4-4f2f-a09d-6712a687cd3e">
 
-Klein onderzoek verricht naar inspiratie voor het ontwerp. 
-<img width="695" alt="Screenshot 2024-06-14 at 01 48 29" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/e338ea49-6049-4cb2-b56f-11c3cfd192ca">
 
-Idee om 3d elementen te gebruiken uitgewerkt. Onderzoek naar 3d in browser verricht (Three.js vs Spline). Three.js vind ik moeilijk en ik ben niet bereid om daar moeite in te stoppen vanwege de grootte van het project. Spline in tegendeel bevat nauwelijks code en is relatief makkelijk aan te sluiten.
-Ticketmaster api aan de praat gekregen, beoordeeld of deze werkt en voldoende informatie geeft, zoals type evenement, artiest, locatie etc. (Postman). 
-<img width="1435" alt="Screenshot 2024-06-14 at 01 52 18" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b2a059dc-67f6-4d30-b237-5549a4d7506e">
-Frames met grid in Figma opgezet voor consistentie van het ontwerp. Structuur van de homepagina en elementen op papier uitgetekend voor de frontend.
+Frames met grid in Figma opgezet voor consistentie van het ontwerp. De rerste test met potentiele gebruikers voor orientatiefase besproken met Quirine. Structuur van de homepagina en elementen op papier uitgetekend voor de frontend.
 ![20240614_003358](https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b74de7e3-2faf-4ef8-b2d4-5d93aee8eb06)
 
 
@@ -57,11 +65,12 @@ Ik kreeg te horen dan ik het goed doe: ik neem voldoende initiatief en houd geno
 
 ### Wat heb ik deze week gedaan per competentie?
 
-Orienteren en begrijpen:
+Samen ontwerpen:
 
-Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volledige breedte geven.
+Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volledige breedte geven. Feedback geven en helpen met de code.
 <img width="957" alt="Screenshot 2024-06-02 at 23 33 01" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/507e2599-dd0a-40ad-a891-70d6f0ff0567">
 
+Prototypen en uitwerken:
  
 Spline animatie maken en de viewer implementeren.
 <img width="914" alt="Screenshot 2024-06-14 at 01 55 38" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/46844bc3-964d-45c8-a57d-ab1ced125a32">
@@ -80,6 +89,7 @@ Functie Id ophalen van een evenement.
 Feedback gegeven op de vragenlijst voor de doelgroepgebruikers en aangevuld met extra verduidelijkende en relevante voor ons product vragen.
 ![Screenshot_20240614_015949_WhatsApp](https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b478272e-b41c-4396-8b58-d5bf25421965)
 
+Samen ontwerpen:
 
 Planning in Trello aangemaakt die wij vervolgens naar Issues hebben verplaatst.
 <img width="1101" alt="Screenshot 2024-06-14 at 02 01 03" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/1772738c-b460-4860-b43a-a498273a26b4">
@@ -110,14 +120,15 @@ De groep vindt dat ik voldoende hulp bied en genoeg feedback geef, dus ik ga de 
 
 ### Wat heb ik deze week gedaan per competentie?
 
-Orienteren en begrijpen:
+Prototypen en uitwerken:
 
 Filters toegevoegd; routing (server) aangepast. 
 <img width="929" alt="Screenshot 2024-06-14 at 02 04 16" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/848a98b7-00da-4f5b-8877-80b623228a34">
 <img width="700" alt="Screenshot 2024-06-14 at 02 06 21" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/76824dcb-f95b-4df3-9829-b2ff30710c6b">
 
+Samen ontwerpen: 
 
-Css classes naamgeving aangepast (loadingDiv -> feedback: camelcase niet geschikt voor css & niet informatief). Responsiviteit en layout navigatie aangepast.
+Css classes naamgeving aangepast/feedback gegeven (loadingDiv -> feedback: camelcase niet geschikt voor css & niet informatief). Feedback over gebruik margins & responsiviteit. Responsiviteit en layout navigatie aangepast.
 
 
 ### Feedbacksessie
@@ -140,7 +151,7 @@ Volgende week zal ik de groep meer laten weten wat ik aan het doen ben.
 
 ### Wat heb ik deze week gedaan per competentie?
 
-Verbeelden en maken:
+Verbeelden en conceptualiseren:
 Hamburgermenu ontwerp (verticale sectie) + sluitknop.
 <img width="342" alt="Screenshot 2024-06-14 at 02 11 08" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/a8169f49-25e9-403a-b228-5b9a63dd1791">
 <img width="342" alt="Screenshot 2024-06-14 at 02 11 31" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/05d4600a-baf1-4317-b0f7-1c9da369409a">
@@ -187,7 +198,12 @@ Ik moet groepsgenoten vaker vragen of zij uitleg willen over mijn gedeelte.
 
 ## Week 8
 ### Wat heb ik deze week gedaan per competentie?
-Deze week heb ik de laatste wijzigingen doorgevoerd. Functionaliteitstest gezamenlijk met de groep uitgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed. 
+Deze week heb ik de laatste wijzigingen doorgevoerd. Functionaliteitstest gezamenlijk met de groep uitgevoerd. Samen met Quirine naar responsiviteit van de kaartjes op de detailpagina gekeken en gefixed. Opmerkingen css-bestand en naamgeving.
+<img width="359" alt="Screenshot 2024-06-12 at 21 09 58" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/fb7e84b4-3d58-44ad-85d3-6ed5b9323132">
+
+Evalueren: 
+
+Eindtest uitgevoerd met de doelgroepgebruiker.
 
 <img width="305" alt="Screenshot 2024-06-14 at 01 44 08" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/27e63587-d600-4fb0-9279-befaa30d075c">
 <img width="296" alt="Screenshot 2024-06-14 at 01 44 20" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/58436168-440b-4dff-86c0-e47b9affc696">
