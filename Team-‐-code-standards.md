@@ -27,7 +27,7 @@ We maken gebruik van de root voor verschillende variabelen die worden herhaald i
 ## Versiebeheer
 - **Branches**: Wij maken gebruik van branches om de code op te splitsen zodat mensen lokaal aan hun functionaliteiten kunnen werken
 - **Commits**: Commits zijn altijd voorzien van een titel om aan te geven wat er in die commit gebeurt
-- **Pull Requests**: Pull requests worden altijd door iemand toegestaan om problemen te reduceren.
+- **Pull Requests**: Pull requests worden altijd door iemand anders toegestaan om problemen te reduceren.
 
 ## Documentatie
 - **Inline comments**: Comments worden gebruikt om blokken code aan te duiden
