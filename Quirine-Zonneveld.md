@@ -85,9 +85,9 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 * Deze week ben ik begonnen met het coderen van de homepage, ik begon hierbij met de navigatiebalk.
 * Card sliders met behulp van buttons gemaakt.  
 ![Card](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/card.png)
-* Animatie event slider.  
-![Event Slider](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/slider.png)
 * Background image: oranje gradient op de pagina's geplaatst.
+* Een animatie voor de event slider ontworpen en gemaakt, waardoor gebruikers soepel een aantal verschillende evenementen kunnen bekijken.
+![Event Slider](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/slider.png)
 
 
 
@@ -127,7 +127,8 @@ Dit is de week dat ons groepje werd opgesteld (Karina, Melvin, Mischa & ik), en 
 
 ### Waar ben ik mee bezig geweest?
 
-* Scroll animation toegevoegd op alle pagina's (slide-in animation & fade-in animation).
+* Scroll animation toegevoegd op alle pagina's (slide-in animation & fade-in animation).  
+![Scroll Animation](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/scroll-animation.png)
 * Review animation gemaakt. Aan de hand van text content, heb ik er voor gezorgd dat je verschillende reviews te zien krijgt op de detail pagina.  
 ![Review](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/review.png)
 * Favicon ontworpen en toegevoegd.
