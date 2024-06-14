@@ -59,13 +59,33 @@ Ik kreeg te horen dan ik het goed doe: ik neem voldoende initiatief en houd geno
 
 Orienteren en begrijpen:
 
-Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volledige breedte geven. 
+Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volledige breedte geven.
+<img width="957" alt="Screenshot 2024-06-02 at 23 33 01" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/507e2599-dd0a-40ad-a891-70d6f0ff0567">
+
+ 
 Spline animatie maken en de viewer implementeren.
+<img width="914" alt="Screenshot 2024-06-14 at 01 55 38" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/46844bc3-964d-45c8-a57d-ab1ced125a32">
+<img width="902" alt="Screenshot 2024-06-14 at 01 56 00" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/1a8519e5-060e-4b5a-9e54-0e54a6a09c16">
+
+
 Api aansluiten & data doorgeven aan de kaartjes. 
-onClick Id ophalen als basis voor de backend. 
+<img width="954" alt="Screenshot 2024-06-14 at 01 57 36" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/d502a3d8-b171-497f-92b3-5dab073261b6">
+
+
+Functie Id ophalen van een evenement. 
+<img width="499" alt="Screenshot 2024-06-14 at 01 58 28" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/95136ffa-686b-467f-8e9a-73981a50c634">
+
+
 Feedback gegeven op de vragenlijst voor de doelgroepgebruikers en aangevuld met extra verduidelijkende en relevante voor ons product vragen.
+![Screenshot_20240614_015949_WhatsApp](https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b478272e-b41c-4396-8b58-d5bf25421965)
+
+
 Planning in Trello aangemaakt die wij vervolgens naar Issues hebben verplaatst.
+<img width="1101" alt="Screenshot 2024-06-14 at 02 01 03" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/1772738c-b460-4860-b43a-a498273a26b4">
+
+
 De thema van de website ter discussie gebracht. Witte tekst op zwarte achtergrond kan moeilijk leesbaar en vermoeiend zijn voor de ogen.
+https://schakelmarketeers.nl/waarom-je-moet-stoppen-met-het-gebruik-van-zwart-in-webontwerp/
 
 
 ### Feedbacksessie
