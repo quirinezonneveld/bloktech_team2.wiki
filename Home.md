@@ -4,6 +4,7 @@
 1. Persoonlijke Wiki's
 2. Code Standards
 3. Git Strategie
+4. Ontwerp
 
 ### Wat is Ticket+ ?
 >Een platform om gebruikers te matchen met concerten op basis van hun voorkeuren.  
