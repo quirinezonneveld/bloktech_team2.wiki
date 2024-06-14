@@ -204,66 +204,66 @@ Waarom: Dan weten we of we al willen filteren op de homepagina.
 
 Daar kwamen de volgende punten uit:
 
-Op de homepagina denk ik een uitleg te krijgen over de website en een aantal producten.
+* Op de homepagina denk ik een uitleg te krijgen over de website en een aantal producten.
 
-De namen spreken opzich wel voor zich, er zijn niet veel keuzes bovenaan de pagina dus houdt het simpel
+* De namen spreken opzich wel voor zich, er zijn niet veel keuzes bovenaan de pagina dus houdt het simpel
 
-Toen ik op de homepagina kwam zag ik al een optie om meteen te zoeken. Als ik naar een specifiek evenement zoek dan zoek ik bovenaan de pagina in de zoekbalk.
+* Toen ik op de homepagina kwam zag ik al een optie om meteen te zoeken. Als ik naar een specifiek evenement zoek dan zoek ik bovenaan de pagina in de zoekbalk.
 
-Dan ga ik naar de about us pagina.
+* Dan ga ik naar de about us pagina.
 
-Ik verwachtte een duidelijker beeld van de evenement pagina te krijgen.
+* Ik verwachtte een duidelijker beeld van de evenement pagina te krijgen.
 
-In mijn account staan niet heel veel gegevens maar zo veel heb je ook niet nodig lijkt mij.
+* In mijn account staan niet heel veel gegevens maar zo veel heb je ook niet nodig lijkt mij.
 
-Inloggen is gemakkelijk aangegeven.
+* Inloggen is gemakkelijk aangegeven.
 
-Nee de nodige informatie voor een account is gevraagd. Misschien is achternaam ook nog overbodig.
+* Nee de nodige informatie voor een account is gevraagd. Misschien is achternaam ook nog overbodig.
 
-Ik zou zelf op de home knop drukken of op het logo links boven om terug te gaan naar home.
+* Ik zou zelf op de home knop drukken of op het logo links boven om terug te gaan naar home.
 
-Het zoeken op de home pagina valt het meeste op, daardoor heb ik wat minder opgelet als ik naar beneden scroll.
+* Het zoeken op de home pagina valt het meeste op, daardoor heb ik wat minder opgelet als ik naar beneden scroll.
 
 
 
-Na een aantal weken wanneer onze site steeds meer vorm begon te krijgen hebben we nog een test uitgevoerd:
+* Na een aantal weken wanneer onze site steeds meer vorm begon te krijgen hebben we nog een test uitgevoerd:
 
-De testpersoon heeft een kleine uitleg gekregen van wat de site is en is verder vrij gelaten om de site te ontdekken zonder aanwijzingen.
-Hierbij is de testpersoon ook hardop gevraagd om te denken en daar kwamen de volgende verbeterpunten uit:
+* De testpersoon heeft een kleine uitleg gekregen van wat de site is en is verder vrij gelaten om de site te ontdekken zonder aanwijzingen.
+* Hierbij is de testpersoon ook hardop gevraagd om te denken en daar kwamen de volgende verbeterpunten uit:
 
-Profile wanneer je nog niet ingelogd
+* Profile wanneer je nog niet ingelogd
 
-Sterretje bij update password
+* Sterretje bij update password
 
-Is voor en achternaam nodig om te veranderen
+* Is voor en achternaam nodig om te veranderen
 
-Update profile veranderen naar change 
+* Update profile veranderen naar change 
 
-Pop up elke keer miss overbodig en niet zo groot
+* Pop up elke keer miss overbodig en niet zo groot
 
-Remove item van favorites maakt gekke stap
+* Remove item van favorites maakt gekke stap
 
-Segment is raar woord
+* Segment is raar woord
 
-3D lijkt niet op een ticket
+* 3D lijkt niet op een ticket
 
-Sterretjes bij contact pagina
+* Sterretjes bij contact pagina
 
-Footer alignen
+* Footer alignen
 
-Zoek volgorde wijzigen
+* Zoek volgorde wijzigen
 
-Yt video niet full screen door zwarte balken
+* Yt video niet full screen door zwarte balken
 
-Hovers bij cards
+* Hovers bij cards
 
-Register confirm password 
+* Register confirm password 
 
-Hoofdletters
+* Hoofdletters
 
-About us in nl
+* About us in nl
 
-Change name moet sterretjes bij!
+* Change name moet sterretjes bij!
 
 
 # Bronnen
