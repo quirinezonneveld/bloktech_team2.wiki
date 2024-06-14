@@ -38,6 +38,8 @@ Functionele-en niet-functionele eisen voor de webapp opgesteld.
 
 Frames met grid in Figma opgezet voor consistentie van het ontwerp. De rerste test met potentiele gebruikers voor orientatiefase besproken met Quirine. Structuur van de homepagina en elementen op papier uitgetekend voor de frontend.
 ![20240614_003358](https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/b74de7e3-2faf-4ef8-b2d4-5d93aee8eb06)
+<img width="490" alt="Screenshot 2024-06-14 at 10 18 29" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/32f80d97-a8b3-4ac3-87ca-b0fb405ac135">
+
 
 
 
