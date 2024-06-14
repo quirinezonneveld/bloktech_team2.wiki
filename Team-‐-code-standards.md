@@ -19,4 +19,5 @@
 
 
 ### :Root
+We maken gebruik van de root voor verschillende variabelen die worden herhaald in het project. Hierdoor blijft onze website consistent en kan je makkelijk wijzigingen maken. De root helpt ook bij het wisselen tussen light en dark mode.
 ![Root](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/root.png)
