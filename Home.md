@@ -1,9 +1,9 @@
 # Welkom op de GitHub pagina van **Ticket+**  
 
 ### Inhoudsopgave
-1. Persoonlijke Wiki's
-   [Karina Korytska](https://github.com/quirinezonneveld/bloktech_team2/wiki/Karina-Korytska)
-   Melvin Vermast
+1. Persoonlijke Wiki's<br>
+   [Karina Korytska](https://github.com/quirinezonneveld/bloktech_team2/wiki/Karina-Korytska)<br>
+   Melvin Vermast<br>
    Mischa Melkert
    Quirine Zonneveld
 2. Code Standards
