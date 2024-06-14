@@ -43,7 +43,6 @@ Nadat het definitieve concept vaststaat, is het tijd om onderzoek te doen naar d
 Zo hebben wij gekeken naar de 'say & do, hear, see, think & feel en de pains & gains' van de doelgroep:  
 ![Empathy Map](https://github.com/quirinezonneveld/bloktech_team2/blob/main/static/assets/empathy-map.png)
 
-### is online meer informatie over onderzoek over deze doelgroep te vinden?  
 
 ### kun je een aantal mensen uit de doelgroep interviewen om een beter beeld te krijgen? 
 CMD Method https://cmdmethods.nl/cards/field/interview  
