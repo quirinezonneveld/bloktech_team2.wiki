@@ -65,10 +65,11 @@ Ik kreeg te horen dan ik het goed doe: ik neem voldoende initiatief en houd geno
 
 ### Wat heb ik deze week gedaan per competentie?
 
-Samen ontwerpen:
+Verbeelden en conceptualiseren:
+Relevante gegevens van de api verzameld en doorgegevens aan de ontwerpers, zodat zij weten welke informatie er is en de kaartjes kunnen ontwerpen.
+<img width="1035" alt="Screenshot 2024-06-14 at 02 45 23" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/2790ec5a-8a0e-4db2-9f62-ab14682c73e7">
 
-Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volledige breedte geven. Feedback geven en helpen met de code.
-<img width="957" alt="Screenshot 2024-06-02 at 23 33 01" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/507e2599-dd0a-40ad-a891-70d6f0ff0567">
+
 
 Prototypen en uitwerken:
  
@@ -93,6 +94,9 @@ Samen ontwerpen:
 
 Planning in Trello aangemaakt die wij vervolgens naar Issues hebben verplaatst.
 <img width="1101" alt="Screenshot 2024-06-14 at 02 01 03" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/1772738c-b460-4860-b43a-a498273a26b4">
+
+Corrigeren van de homepagina, container voor de kaartjes corrigeren, video volledige breedte geven. Feedback geven en helpen met de code.
+<img width="957" alt="Screenshot 2024-06-02 at 23 33 01" src="https://github.com/quirinezonneveld/bloktech_team2/assets/150820185/507e2599-dd0a-40ad-a891-70d6f0ff0567">
 
 
 De thema van de website ter discussie gebracht. Witte tekst op zwarte achtergrond kan moeilijk leesbaar en vermoeiend zijn voor de ogen.
